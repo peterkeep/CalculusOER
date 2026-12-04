@@ -196,6 +196,17 @@
                     <m>\displaystyle\sum_{k=1}^\infty \left(\frac{(-1)^{k+1}(k)}{k^2+1}\right)</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        \lim_{k\to\infty} \frac{k}{k^2+1} = 0
+                    </md>
+                    The alternating series converges by the Alternating Series Test. Also, we found earlier that <m>\displaystyle \sum_{k=1}^\infty \frac{k}{k^2+1}</m> diverged by the Integral Test.
+                </p>
+                <p>
+                    This means that <m>\displaystyle\sum_{k=1}^\infty \left(\frac{(-1)^{k+1}(k)}{k^2+1}\right)</m> converges conditionally.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -203,6 +214,19 @@
                     <m>\displaystyle\sum_{k=1}^\infty \left(\frac{(-1)^{k+1}(k)}{e^k}\right)</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>\lim_{k\to\infty} \frac{k}{e^k} \amp \stackrel{?}{\to} \frac{\infty}{\infty}</mrow>
+                        <mrow> \amp = \lim_{k\to\infty} \frac{1}{e^k}</mrow>
+                        <mrow> \amp = 0</mrow>
+                    </md>
+                    The alternating series converges by the Alternating Series Test. Also, we found earlier that <m>\displaystyle\sum_{k=1}^\infty \left( \frac{k}{e^k}\right)</m> converged by the Integral Test.
+                </p>
+                <p>
+                    This means that <m>\displaystyle\sum_{k=1}^\infty \left(\frac{(-1)^{k+1}(k)}{e^k}\right)</m> converges absolutely.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -210,6 +234,17 @@
                     <m>\displaystyle\sum_{k=2}^\infty \left( \frac{(-1)^{k}}{k\ln(k)} \right)</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        \lim_{k\to\infty} \frac{1}{k\ln(k)} = 0
+                    </md>
+                    The alternating series converges by the Alternating Series Test. Also, we found earlier that <m>\displaystyle\sum_{k=2}^\infty \left( \frac{1}{k\ln(k)}\right)</m> diverged by the Integral Test.
+                </p>
+                <p>
+                    This means that <m>\displaystyle\sum_{k=2}^\infty \left(\frac{(-1)^{k}}{k\ln(k)}\right)</m> converges conditionally.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -217,6 +252,19 @@
                     <m>\displaystyle\sum_{k=1}^\infty \left( \frac{(-1)^{k+1}(k^2+k)}{e^k} \right)</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>\lim_{k\to\infty} \frac{k^2+k}{e^k} \amp \stackrel{?}{\to} \frac{\infty}{\infty}</mrow>
+                        <mrow> \amp = \lim_{k\to\infty} \frac{2k+1}{e^k} \stackrel{?}{\to} \frac{\infty}{\infty}</mrow>
+                        <mrow> \amp = \lim_{k\to\infty}\frac{2}{e^k} = 0</mrow>
+                    </md>
+                    The alternating series converges by the Alternating Series Test. Also, we found earlier that <m>\displaystyle\sum_{k=1}^\infty \left( \frac{k^2+k}{e^k} \right)</m> converged by the Integral Test.
+                </p>
+                <p>
+                    This means that <m>\displaystyle\sum_{k=1}^\infty \left( \frac{(-1)^{k+1}(k^2+k)}{e^k} \right)</m> converges absolutely.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -224,6 +272,17 @@
                     <m>\displaystyle\sum_{k=1}^\infty \left( \frac{(-1)^{k+1}}{k^2+1} \right)</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        \lim_{k\to\infty} \frac{1}{k^2+1} = 0
+                    </md>
+                    The alternating series converges by the Alternating Series Test. Also, we found earlier that <m>\displaystyle\sum_{k=1}^\infty \left( \frac{1}{k^2+1} \right)</m> converged by the Integral Test.
+                </p>
+                <p>
+                    This means that <m>\displaystyle\sum_{k=1}^\infty \left( \frac{(-1)^{k+1}}{k^2+1} \right)</m> converges absolutely.
+                </p>
+            </solution>
         </task>
     </exercise>
     <exercise>
