@@ -1,0 +1,46 @@
+<setup>
+  <!-- Factor -->
+  <selectFromSequence name="c1" from="-5" to="5" exclude="0"/>
+  <selectFromSequence name="c2" from="1" to="5" exclude="0"/>
+  <math name="factor" simplify>x - $a</math>
+  <math name="irrational"><sum><math simplify>sqrt(x - $c1)</math> <math simplify>  -$c2</math></sum></math>
+  <number name="a">$c1 + $c2^2</number>
+  <!-- Randomly select num/denom -->
+  <select name="choice">0 1</select>
+  <conditionalContent name="num">
+    <case condition="$choice = 1">
+      $irrational
+    </case>
+    <else>
+      $factor
+    </else>
+  </conditionalContent>
+  <conditionalContent name="denom">
+    <case condition="$choice = 1">
+      $factor    </case>
+    <else>
+      $irrational
+    </else>
+  </conditionalContent>
+</setup>
+
+<p>
+  Consider the limit:
+  <me>
+    \lim_{x\to $a}\left(\dfrac{$num}{$denom}\right)
+  </me>
+</p>
+
+<answer name="submit">
+  <label>Evaluate: </label>
+  <award>
+    <conditionalContent>
+      <case condition="$choice = 0">
+        1/(sqrt($a - $c1) + abs($c2))
+      </case>
+      <else>
+        sqrt($a - $c1) + abs($c2)
+      </else>
+    </conditionalContent>
+  </award>
+</answer>

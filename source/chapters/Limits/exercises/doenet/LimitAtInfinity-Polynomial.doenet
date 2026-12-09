@@ -1,0 +1,73 @@
+<setup>
+  <!-- x \to +/- infinity -->
+  <select name="sign">0 1</select>
+  <math name="a">
+    <conditionalContent>
+      <case condition="$sign = 0">
+        <m>-\infty</m>
+      </case>
+      <case condition="$sign = 1">
+        <m>\infty</m>
+      </case>
+    </conditionalContent>
+  </math>
+  <boolean name="degEven">$deg = 4</boolean>
+  <!-- Function -->
+  <selectFromSequence name="deg" from="3" to="5"/>
+  <selectFromSequence name="leadC" from="-3" to="3"exclude="0"/>
+  <selectFromSequence name="constC" from="-3" to="3"exclude="0"/>
+  <selectFromSequence name="c" numToSelect="$deg"from="-3" to="3" />
+  <repeatForSequence name="terms" valueName="n" from="1" to="$deg-1">
+    <math simplify>$c[$n] * x^($n)</math>
+  </repeatForSequence>
+  <math name="func" simplify>
+    $leadC*x^($deg) + <sum>$terms</sum> + $constC
+  </math>
+  <!-- Answer -->
+  <math name="limitIndex">
+    <conditionalContent>
+      <case condition="$sign = 1 && $leadC < 0">
+        1
+      </case> 
+      <case condition="$sign = 1 && $$leadC > 0">
+        2
+      </case>
+      <case condition="$sign = 0 && $$leadC < 0 && $degEven">
+        1
+      </case>
+      <case condition="$sign = 0 && $$leadC > 0 && $degEven">
+        2
+      </case>
+      <case condition="$sign = 0 && $leadC < 0 && !$degEven">
+        2
+      </case>
+      <case condition="$sign = 0 && $leadC > 0 && !$degEven">
+        1
+      </case>
+    </conditionalContent>
+  </math>
+</setup>
+
+<p>
+  Consider the limit:
+  <me>
+    \lim_{x\to $a}\left($func\right)
+  </me>
+</p>
+
+<choiceInput name="ans">
+  <label>Select the appropriate behavior for the limit.</label>
+  <choice name="negInf"><label><m>f(x)\to-\infty</m></label></choice>
+  <choice name="inf"><label><math><m>f(x)\to\infty</m></math></label></choice>
+  <choice><label>The limit exists. </label>
+  <mathInput name="limNum" disabled="!$ans.selectedIndex = 3"><label><m>f(x)\to</m></label></mathInput></choice>
+</choiceInput>
+
+
+<answer name="submit">
+  <award>
+    <when>
+      $ans.selectedIndex = $limitIndex
+    </when>
+  </award>
+</answer>

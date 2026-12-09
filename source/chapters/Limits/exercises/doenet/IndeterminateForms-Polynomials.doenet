@@ -1,0 +1,29 @@
+<setup>
+  <selectFromSequence name="a" from="-5" to="5" exclude="0"/>
+  <!-- Other coefficients -->
+  <select name="c1">1 1 2</select>
+  <selectFromSequence name="c2" from="-5" to="5" exclude="0"/>
+  <select name="c3">1 1 2</select>
+  <selectFromSequence name="c4" from="-5" to="5" exclude="0 2 $c2/$c1 $a/$c3"/>
+  <!-- Rational Function -->
+  <math name="num" expand>
+    ($c1 x - $c2)(x - $a)
+  </math>
+  <math name="denom" expand>
+    ($c3 x - $c4)(x - $a)
+  </math>
+</setup>
+
+<p>
+  Consider the limit:
+  <me>
+    \lim_{x\to $a}\left(\dfrac{$num}{$denom}\right)
+  </me>
+</p>
+
+<answer name="submit">
+  <label>Evaluate: </label>
+  <award>
+    ($c1 * $a - $c2) / ($c3 * $a - $c4)
+  </award>
+</answer>

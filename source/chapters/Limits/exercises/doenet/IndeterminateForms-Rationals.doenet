@@ -1,0 +1,44 @@
+<setup>
+  <select name="order">0 1</select>
+  <!-- Numerator -->
+  <selectFromSequence name="c1" from="-3" to="3"/>
+  <selectFromSequence name="c2" from="1" to="8"/>
+  <selectFromSequence name="c3" from="1" to="5"/>
+  <math simplify name="fracExp">$c2 / (x-$c1)</math>
+  <!-- Denominator -->
+  <math name="a" simplify>$c2/$c3 +$c1</math>
+  <math name="denom" simplify>$c3 x  - ($c2 + $c3*$c1)</math>
+</setup>
+
+<conditionalContent>
+  <case condition="$order = 0">
+    <p>
+      Consider the limit:
+      <me>
+        \lim_{x\to $a} \left(\dfrac{$fracExp - $c3}{$denom}\right)
+      </me>
+    </p>
+  </case>
+  <case condition="$order = 1">
+    <p>
+      Consider the limit:
+      <me>
+        \lim_{x\to $a} \left(\dfrac{$c3 - $fracExp}{$denom}\right)
+      </me>
+    </p>
+  </case>
+</conditionalContent>
+
+<answer name="submit">
+  <label>Evaluate: </label>
+  <award>
+    <conditionalContent>
+      <case condition="$order = 0">
+        -$c3/$c2
+      </case>
+      <else>
+        $c3/$c2
+      </else>
+    </conditionalContent>
+  </award>
+</answer>

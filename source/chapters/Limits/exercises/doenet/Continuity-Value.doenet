@@ -1,0 +1,94 @@
+<setup>
+  <selectFromSequence name="a" from="-5" to="5" exclude="0"/>
+  <select name="varSetup">lin quad</select>
+  <!-- Function -->
+  <selectFromSequence name="cLin" from="-3" to="3" exclude="0"/>
+  <selectFromSequence name="cQuad" from="-3" to="3" exclude="0"/>
+  <selectFromSequence name="linConst" from="-5" to="5"/>
+  <selectFromSequence name="quadConst" from="-5" to="5" exclude="$linConst - $cQuad $a^2"/>
+  <math name="funcLeft" simplify>
+    <conditionalContent>
+      <case condition="$varSetup = quad">
+        a x^2 + $quadConst
+      </case>
+      <else>
+        $cQuad x ^2+ $quadConst
+      </else>
+    </conditionalContent>
+  </math>
+  <math name="funcRight" simplify>
+    <conditionalContent>
+      <case condition="$varSetup = lin">
+        a x + $linConst
+      </case>
+      <else>
+        $cLin x + $linConst
+      </else>
+    </conditionalContent>
+  </math>
+  <!-- Point -->
+  <selectFromSequence name="offset" from="-1" to="1"/>
+  <math name="point" simplify>
+    <conditionalContent>
+      <case condition="$varSetup = quad">
+        $cLin * $a + $linConst + $offset
+      </case>
+      <case condition="$varSetup = lin">
+        $cQuad * $a^2 + $quadConst + $offset
+      </case>
+    </conditionalContent>
+  </math>
+</setup>
+
+<p>
+  Consider the function:
+  <me>
+    f(x)=
+    \begin{cases}
+      $funcLeft \amp \text{if } x\lt $a\\
+      $point \amp \text{if } x = $a\\
+      $funcRight \amp \text{if } x\gt $a
+    \end{cases}
+  </me>
+</p>
+
+<p>Find a value of <m>a</m> to make <m>f(x)</m> continuous at <m>x=$a</m>.</p>
+
+<p>
+  <mathInput name="contValue" disabled="$notCont" forAnswer="$submit"><label><m>f(x)</m> is continuous at <m>x=$a</m> when <m>a = </m></label></mathInput>.
+</p>
+<p>
+  <booleanInput name="notCont" forAnswer="$submit"><label>There is no value of <m>a</m> to make <m>f(x)</m> continuous at <m>x=$a</m>.</label></booleanInput>
+</p>
+<p hide="!$notCont">
+  <choiceInput name="side" inline forAnswer="$submit">
+    <label><m>f(x)</m> is continuous on the</label>
+    <choice>left</choice>
+    <choice>right</choice>
+  </choiceInput>
+  at <m>x=$a</m>
+  <mathInput name="contValueOneSide" forAnswer="$submit"><label> when <m>a = </m></label></mathInput>.
+</p>
+
+<answer name="submit">
+  <award>
+    <when>
+      <conditionalContent>
+        <case condition="$offset = 0 && $varSetup = lin">
+          $contValue = ($point - $linConst) / $a && !$notCont
+        </case>
+        <case condition="$offset = 0 && $varSetup = quad">
+          $contValue = ($point - $quadConst) / ($a^2) && !$notCont
+        </case>
+        <case condition="$offset !=0 && $varSetup = lin">
+          $notCont && $side.selectedValue = right &&
+          $contValueOneSide = ($point - $linConst) / $a
+        </case>
+        <case condition="$offset !=0 && $varSetup = quad">
+          $notCont && $side.selectedValue = left &&
+          $contValueOneSide = ($point - $quadConst) / $a^2
+        </case>
+      </conditionalContent>
+    </when>
+  </award>
+</answer>

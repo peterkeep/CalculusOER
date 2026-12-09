@@ -1,4 +1,4 @@
-<exercises xml:id="ex-LimitsInvolvingInfinity">
+<exercises xml:id="ex-LimitsInvolvingInfinity" xmlns:xi="http://www.w3.org/2001/XInclude">
     <exercise>
         <introduction>
             <p>
@@ -157,6 +157,7 @@
             </solution>
         </task>
     </exercise>
+
     <exercise>
         <introduction>
             <p>
@@ -399,6 +400,48 @@
                 </p>
             </solution>
         </task>
+    </exercise>
+    <exercise>
+        <statement>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/LimitAtInfinity-Polynomial.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
+    </exercise>
+    <exercise>
+        <statement>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/LimitAtInfinity-Rational.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
+    </exercise>
+    <exercise>
+        <statement>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/InfniteLimits.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
     <exercise>
         <introduction>

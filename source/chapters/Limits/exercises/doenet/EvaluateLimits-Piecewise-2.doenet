@@ -1,0 +1,78 @@
+<setup>
+  <!-- Functions -->
+  <function name="fLeft"><math simplify>$c3 x + $b</math></function>
+  <function name="fRight"><math simplify>$c1 x - $c2</math></function>
+  <!-- Random coefficients -->
+  <selectFromSequence from="-3" to="3" exclude="0" step="1" name="a"/>
+  <selectFromSequence from="-3" to="3" exclude="0 1" step="1" name="c1"/>
+  <selectFromSequence from="1" to="5" step="1" name="c2"/>
+  <selectFromSequence from="-3" to="3" exclude="0 1" step="1" name="c3"/>
+  <select name="diff">0 0 0 0 -2 -1 1 2 </select>
+  <!-- Constrained constants -->
+  <number name="fRightLim">$$fRight($a)</number>
+  <number name="fLeftLim">$$fRight($a) - $diff</number>
+  <number name="b">$fLeftLim - $c3 * $a</number>
+  <selectFromSequence name="fMid" from="-4" to="4" exclude="$fLeftLim"/>
+</setup>
+
+<p>
+  Let 
+  <m>f(x) = 
+    \begin{cases}
+      $fLeft \amp \text{if } x\lt $a \\
+      $fMid \amp \text{if } x=$a \\
+      $fRight \amp \text{if } x\geq $a
+    \end{cases}
+  </m>.
+</p>
+<ul>
+  <li>
+    <p>
+      <mathInput name="leftAns" forAnswer="$submit" disabled="$leftNoLim">
+        <label><m>\displaystyle\lim_{x\to $a^-} f(x) = </m></label>
+      </mathInput>
+    </p>
+    <p>
+      <booleanInput name="leftNoLim" forAnswer="$submit">
+        <label>This limit does not exist.</label>
+      </booleanInput>
+    </p>
+  </li>
+  <li>
+    <p>
+      <mathInput name="rightAns" forAnswer="$submit" disabled="$rightNoLim">
+        <label><m>\displaystyle\lim_{x\to $a^+} f(x) = </m></label>
+      </mathInput>
+    </p>
+    <p>
+      <booleanInput name="rightNoLim" forAnswer="$submit">
+        <label>This limit does not exist.</label>
+      </booleanInput>
+    </p>
+  </li>
+  <li>
+    <p>
+      <mathInput name="Ans" forAnswer="$submit" disabled="$NoLim">
+        <label><m>\displaystyle\lim_{x\to $a} f(x) = </m></label>
+      </mathInput>
+    </p>
+    <p>
+      <booleanInput name="NoLim" forAnswer="$submit">
+        <label>This limit does not exist.</label>
+      </booleanInput>
+    </p>
+  </li>
+</ul>
+
+<answer name="submit">
+  <award>
+    <when> 
+      $leftAns = $fLeftLim and !$leftNoLim
+      $rightAns = $fRightLim and !$rightNoLim
+      <conditionalContent>
+        <case condition="$fLeftLim = $fRightLim">$fLeftLim and !$NoLim</case>
+        <else>$NoLim</else>
+      </conditionalContent>
+    </when>
+  </award>
+</answer>
