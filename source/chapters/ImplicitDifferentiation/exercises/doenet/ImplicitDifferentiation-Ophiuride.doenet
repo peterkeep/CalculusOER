@@ -1,0 +1,28 @@
+<setup>
+  <selectFromSequence name="a" from="1" to="10" numToSelect="1"/>
+  <selectFromSequence name="b" from="1" to="10" numToSelect="1"/>
+  <selectFromSequence name="t0" from="-1" to="1" step="1/2"/>
+  <math name="curve" simplify>x(x^2+y^2)+($a x - $b y)y</math>
+  <selectFromSequence name="xTan"></selectFromSequence>
+  <math name="yTan" simplify>($b sin($t0) - $a cos($t0)) tan($t0) sin($t0)</math>
+</setup>
+
+<p>
+  Consider the curve defined by:
+  <me>
+    $curve =0.
+  </me>
+  Find <m>y'</m> or <m>\frac{dy}{dx}</m>.
+</p>
+
+<p>
+  <mathInput name="dy" forAnswer="$dySubmit" disabled="$dySubmit.creditAchieved"><label><m>\dfrac{dy}{dx}=</m></label></mathInput>
+
+  <answer name="dySubmit">
+    <award>
+      <when>
+        $dy = (-$a y - 3x^2 - y^2) / ($a x - 2 $b y + 2xy)
+      </when>
+    </award>
+  </answer>
+</p>

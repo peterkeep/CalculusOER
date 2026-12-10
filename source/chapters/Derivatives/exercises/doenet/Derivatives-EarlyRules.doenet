@@ -1,0 +1,37 @@
+<setup>
+  <selectFromSequence name="p" from="-5" to="5" exclude="0" numToSelect="2"/>
+  <select name="funcs" numToSelect="2">
+    sin(x)
+    cos(x)
+    e^x
+    sqrt(x)
+    cbrt(x)
+    1/sqrt(x)
+    1/cbrt(x)
+  </select>
+  <selectFromSequence name="c" from="-10" to="10" exclude="0 1" numToSelect="5"/>
+  <function name="f">
+    <math simplify>$c[1]x^($p[1]) + $c[2]x^($p[2]) + $c[3]*$funcs[1] + $c[4]*$funcs[2] + $c[5]</math>
+  </function>
+  <derivative name="df">
+    $f
+  </derivative>
+</setup>
+
+<p>
+  Consider the function:
+  <me>f(x) = $f</me>
+</p>
+<p>
+  <mathInput name="dfAns">
+    <label>Find the derivative, <m>f'(x)</m>.</label>
+  </mathInput>
+</p>
+
+<answer>
+  <award>
+    <when>
+      $dfAns = $df
+    </when>
+  </award>
+</answer>

@@ -1,4 +1,4 @@
-<exercises xml:id="ex-ChainRule">
+<exercises xml:id="ex-ChainRule" xmlns:xi="http://www.w3.org/2001/XInclude">
     <exercise>
         <p>
             For functions <m>f(x)</m> and <m>g(x)</m>, explain how to use the Chain Rule to find <m>\ddx{f(g(x))}</m>.
@@ -133,6 +133,23 @@
                 </p>
             </solution>
         </task>
+    </exercise>
+    <exercise>
+        <statement>
+            <p>
+                Let's practice applying the Chain Rule.
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/Derivatives-ChainRule.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
     <exercise>
         <introduction>
@@ -393,5 +410,22 @@
                 </p>
             </hint>
         </task>
+    </exercise>
+    <exercise>
+        <statement>
+            <p>
+                In this problem, you'll need to decide between using the Product, Quotient, or Chain Rule.
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/Derivatives-ProductQuotientChainRule.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
 </exercises>

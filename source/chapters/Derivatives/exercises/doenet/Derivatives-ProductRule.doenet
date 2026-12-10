@@ -1,0 +1,77 @@
+<setup>
+  <selectFromSequence name="p" from="2" to="6"/>
+  <select name="fs" numToSelect="2">
+    sin(x)
+    cos(x)
+    e^x
+    sec(x)
+    tan(x)
+    sqrt(x)
+    cbrt(x)
+    x^$p
+  </select>
+  <selectFromSequence name="c" from="-4" to="7" exclude="0" numToSelect="4"/>
+  <function name="u">($c[1]$fs[1] + $c[2])</function>
+  <function name="v">($c[3]$fs[2] + $c[4])</function>
+  <function name="f">$u * $v</function>
+  <derivative name="du">$uCheck</derivative>
+  <derivative name="dv">$vCheck</derivative>
+  <derivative name="df">$f</derivative>
+</setup>
+
+<p>
+  Consider the function:
+  <me><math>f(x)=$u*$v</math></me>
+  
+  Find the derivative, <m>f'(x)</m>.
+</p>
+
+
+<!-- Steps -->
+<aside>
+  <title>Hint: show work</title>
+  <sideBySide>
+    <p>
+      In this function, what is <m>u</m>? <br/>
+      <mathInput name="uCheck"><label><m>u=</m></label></mathInput>
+    </p>
+  
+    <p>
+      In this function, what is <m>v</m>? <br/>
+      <mathInput name="vCheck"><label><m>v=</m></label></mathInput>
+    </p>
+  </sideBySide>
+  
+  <feedback condition="($uCheck = $u or $uCheck = $v) and ($vCheck = $u or $vCheck = $v) and $vCheck != $uCheck">
+    Good! Now that we know which expressions are being multiplied together in this function, we can think about the derivative of each.
+  </feedback>
+  
+  <sideBySide>
+    <p>
+      What is <m>u'</m>? <br/>
+      <mathInput name="duCheck"><label><m>u'=</m></label></mathInput>
+    </p>
+  
+    <p>
+      What is <m>v'</m>? <br/>
+      <mathInput name="dvCheck"><label><m>v'=</m></label></mathInput>
+    </p>
+  </sideBySide>
+  
+  <feedback condition="($duCheck = $du) and ($dvCheck = $dv)">
+    Got it! Now, go ahead and use the product rule:
+    <me>
+      \frac{d}{dx}\left(uv\right) = u'v+uv'
+    </me>
+  </feedback>
+</aside>
+
+<mathInput name="dfCheck" forAnswer="$submit"><label><m>f'(x) = </m></label></mathInput>
+
+<answer name="submit">
+  <award>
+    <when>
+      $dfCheck = <math>$df</math>
+    </when>
+  </award>
+</answer>

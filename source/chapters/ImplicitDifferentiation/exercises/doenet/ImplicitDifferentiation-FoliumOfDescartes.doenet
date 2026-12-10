@@ -1,0 +1,60 @@
+<setup>
+  <selectFromSequence name="a" from="-5" to="5" numToSelect="1" exclude="0"/>
+  <selectFromSequence name="t0" from="-4" to="4" exclude="-1"/>
+  <math name="curve" simplify>x^3+y^3 = 3$a xy</math>
+  <math name="xTan" simplify>3$a $t0/(1+$t0^3)</math>
+  <math name="yTan" simplify>3$a $t0^2/(1+$t0^3)</math>
+</setup>
+
+<cascade>
+  <p>
+    Consider the curve defined by:
+    <me>
+      $curve .
+    </me>
+    Find <m>y'</m> or <m>\frac{dy}{dx}</m>.
+  </p>
+  
+  <p>
+    <mathInput name="dy" forAnswer="$dySubmit" disabled="$dySubmit.creditAchieved"><label><m>\dfrac{dy}{dx}=</m></label></mathInput>
+  
+    <answer name="dySubmit">
+      <award>
+        <when>
+          $dy = (x^2 - $a y)/($a x - y^2)
+        </when>
+      </award>
+    </answer>
+  </p>
+  <div>
+  <p>
+    Now, find the equation of the line tangent to the curve at the point: 
+  <m>
+    \left( <math simplify>3$a $t0/(1+$t0^3)</math>, <math simplify>3$a $t0^2/(1+$t0^3)</math>\right)
+  </m>
+  </p>
+  
+  <mathInput name="tan" forAnswer="$tanSubmit"><label><m>y=</m></label></mathInput>
+  <answer name="tanSubmit">
+    <award>
+      <when>
+        $tan = <math>($xTan^2 - $a * $yTan) / ($a * $xTan - $yTan^2) (x-$xTan) + $yTan</math>
+      </when>
+    </award>
+  </answer>
+  
+  <p>
+    Feel free to use the graph of the curve below as a reference. 
+  </p>
+  
+  <graph size="small">
+    <shortDescription>The implicitly defined curve, which looks like a negatively sloped linear function with a loop in it around the origin, plotted with a point highlighted. The tangent line that the user inputs appears.</shortDescription>
+    <curve variable="t">
+      (3$a t/(1+t^3), 3$a t^2/(1+t^3))
+    </curve>
+    <point>($xTan, $yTan)</point>
+    <function styleNumber="2">$tan</function>
+  </graph>
+  </div>
+
+</cascade>

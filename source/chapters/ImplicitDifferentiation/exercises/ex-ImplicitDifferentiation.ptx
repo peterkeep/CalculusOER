@@ -1,4 +1,4 @@
-<exercises xml:id="ex-ImplicitDifferentiation">
+<exercises xml:id="ex-ImplicitDifferentiation" xmlns:xi="http://www.w3.org/2001/XInclude">
     <exercise>
         <p>
             Explain the difference between <m>\ddx{x^2}</m> and <m>\ddx{y^2}</m>. How is the differentiation process different in each? Why?
@@ -9,6 +9,7 @@
             Explain why we need to use the product rule to differentiate <m>\ddx{ye^x}</m>.
         </p>
     </exercise>
+    
     <exercise>
         <introduction>
             <p>
@@ -265,6 +266,34 @@
                 </p>
             </solution>
         </task>
+    </exercise>
+    <exercise>
+        <statement>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/ImplicitDifferentiation-Ophiuride.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
+    </exercise>
+    <exercise>
+        <statement>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/ImplicitDifferentiation-FoliumOfDescartes.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
     <exercise>
         <statement>

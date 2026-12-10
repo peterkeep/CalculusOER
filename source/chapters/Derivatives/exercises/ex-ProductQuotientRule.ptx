@@ -1,4 +1,4 @@
-<exercises xml:id="ex-ProductQuotientRule">
+<exercises xml:id="ex-ProductQuotientRule" xmlns:xi="http://www.w3.org/2001/XInclude">
     <exercise>
         <p>
             A student encounters the problem <m>\ddx{e^x(x^2+1)}</m> and notes that since <m>\ddx{e^x} = e^x</m> and <m>\ddx{x^2+1}=2x</m>, then <m>\ddx{e^x(x^2+1)} = 2xe^x</m>. Explain not only why the student is incorrect, but also what kinds of pitfalls can occur if we use this <q>the derivative of a product is the product of the derivatives</q> method. Differentiate correctly, explaining your process for the student's benefit.
@@ -107,6 +107,40 @@
                 </p>
             </solution>
         </task>
+    </exercise>
+    <exercise>
+        <statement>
+            <p>
+                We'll practice applying the Product Rule.
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/Derivatives-ProductRule.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
+    </exercise>
+    <exercise>
+        <statement>
+            <p>
+                Now we'll practice applying the Quotient Rule.
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/Derivatives-QuotientRule.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
     <exercise>
         <introduction>
@@ -330,6 +364,20 @@
                 </p>
             </answer>
         </task>
+    </exercise>
+    <exercise>
+        <statement>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/Derivatives-ProductQuotientRule.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
     <exercise>
         <introduction>

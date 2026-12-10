@@ -1,0 +1,77 @@
+<setup>
+  <selectFromSequence name="p" from="4" to="6"/>
+  <select name="fs" numToSelect="2">
+    sin(x)
+    cos(x)
+    e^x
+    sec(x)
+    tan(x)
+    sqrt(x)
+    x^$p
+  </select>
+  <selectFromSequence name="c" from="-4" to="7" exclude="0" numToSelect="3"/>
+  <function name="f"><math simplify>|$c[1]|*$$fs[1]($c[2]*$$fs[2]+$c[3])</math></function>
+  <derivative name="df">$f</derivative>
+  <function name="y" variable="u">|$c[1]|*$$fs[1](u)</function>
+  <derivative name="dy" variable="u">$y</derivative>
+  <function name="u">$c[2]*$$fs[2]+$c[3]</function>
+  <derivative name="du">$u</derivative>
+</setup>
+
+<p>
+  Consider the function:
+  <me><math>f(x)=$f</math></me>
+  
+  Find the derivative, <m>f'(x)</m>.
+</p>
+
+<!-- Steps -->
+<aside>
+  <title>Hint: show work</title>
+  <sideBySide>
+    <p>
+      What is the <q>inner</q> function, <m>u</m>?<br/>
+       Write it as a function of <m>x</m>. <br/>
+      <mathInput name="uCheck"><label><m>u=</m></label></mathInput>
+    </p>
+  
+    <p>
+      What is the <q>outer</q> function, <m>y</m>?<br/> 
+      Write it as a function of <m>u</m>.<br/>
+      <mathInput name="yCheck"><label><m>y=</m></label></mathInput>
+    </p>
+  </sideBySide>
+  
+  <feedback condition="($uCheck = $u) and ($yCheck = $y)">
+    Good! Now that we have the inner and outer functions labeled, we can find the derivatives of each.
+  </feedback>
+  
+  <sideBySide>
+    <p>
+      What is <m>\frac{du}{dx}</m>? <br/>
+      <mathInput name="duCheck"><label><m>\frac{du}{dx}=</m></label></mathInput>
+    </p>
+  
+    <p>
+      What is <m>\frac{dy}{du}</m>? <br/>
+      <mathInput name="dyCheck"><label><m>\frac{dy}{du}=</m></label></mathInput>
+    </p>
+  </sideBySide>
+  
+  <feedback condition="($duCheck = $du) and ($dyCheck = $dy)">
+    Got it! Now, go ahead and use the chain rule:
+    <me>
+      \frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx}
+    </me>
+  </feedback>
+</aside>
+
+<mathInput name="dfCheck" forAnswer="$submit"><label><m>f'(x) = </m></label></mathInput>
+
+<answer name="submit">
+  <award>
+    <when>
+      $dfCheck = <math>$df</math>
+    </when>
+  </award>
+</answer>
