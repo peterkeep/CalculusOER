@@ -1,0 +1,50 @@
+<setup>
+  <selectFromSequence name="p" from="-3" to="6" step="1" numToSelect="4" exclude="0" withReplacement/>
+  <selectFromSequence name="k" from="-5" to="5" step="1" numToSelect="4" withReplacement/>
+  <select name="c" numToSelect="4">
+    1
+    1
+    1
+    2
+    3
+  </select>
+  <function name="f">
+    ($c[1] x + $k[1])^($p[1]) * 
+    ($c[2] x + $k[2])^($p[2]) *
+    ($c[3] x + $k[3])^($p[3]) *
+    ($c[4] x + $k[4])^($p[4])
+  </function>
+  <derivative name="dy">$f</derivative>
+</setup>
+
+<p>
+  <me>
+    y = <math simplify>$f</math>.
+  </me>
+  Find the derivative, <m>y'</m> or <m>\frac{dy}{dx}</m>.
+</p>
+
+<hint>
+  <title>Hint: show work</title>
+  <p>
+    Try using logarithms to re-write this function into a friendlier, implicitly defined, curve.
+  </p>
+  <mathInput name="fLog"><label><m>\ln(y) = </m></label></mathInput>
+  <feedback 
+    condition="$fLog = $p[1] ln($c[1] x + $k[1]) + $p[2] ln($c[2] x + $k[2]) + $p[3] ln($c[3] x + $k[3]) + $p[4] ln($c[4] x + $k[4])">
+    Good! Now it should be relatively easy to differentiate each of these terms. Just make sure you're using the chain rule! Don't forget to solve for <m>y'</m> or <m>\frac{dy}{dx}</m> when you're done!
+  </feedback>
+</hint>
+
+
+<mathInput name="dyCheck" forAnswer="$submit">
+  <label><m>\dfrac{dy}{dx} = </m></label>
+</mathInput>
+
+<answer name="submit">
+  <award>
+    <when>
+      $dyCheck = $dy  
+    </when>
+  </award>
+</answer>
