@@ -1,14 +1,13 @@
 <setup>
   <selectFromSequence name="a" from="1" to="10" numToSelect="1"/>
   <selectFromSequence name="b" from="1" to="10" numToSelect="1"/>
-  <selectFromSequence name="t0" from="-1" to="1" step="1/2"/>
+  <selectFromSequence name="t0" from="-pi/4" to="pi/4" step="pi/4" exclude="0"/>
   <math name="curve" simplify>x(x^2+y^2)+($a x - $b y)y</math>
-  <selectFromSequence name="xTan"></selectFromSequence>
-  <math name="yTan" simplify>($b sin($t0) - $a cos($t0)) tan($t0) sin($t0)</math>
+  <math name="xTan" simplify>($b sin($t0)-$a cos($t0))tan($t0)cos($t0)</math>
+  <math name="yTan" simplify>($b sin($t0)-$a cos($t0))tan($t0)sin($t0)</math>
 </setup>
 
 <p>
-  Consider the curve defined by:
   <me>
     $curve =0.
   </me>
@@ -21,8 +20,37 @@
   <answer name="dySubmit">
     <award>
       <when>
-        $dy = (-$a y - 3x^2 - y^2) / ($a x - 2 $b y + 2xy)
+        $dy = -($a*y + 3x^2 + y^2)/($a*x - 2$b*y + 2xy)
       </when>
     </award>
   </answer>
 </p>
+
+<p>
+  Now, find the equation of the line tangent to the curve at the point: 
+<m>
+  \left( $xTan, $yTan\right)
+</m>
+</p>
+
+<mathInput name="tan" forAnswer="$tanSubmit" disabled="!$dySubmit.creditAchieved"><label><m>y=</m></label></mathInput>
+<answer name="tanSubmit">
+  <award>
+    <when>
+      $tan = <math>-($a*$yTan + 3$xTan^2 + $yTan^2)/($a$xTan - 2$b$yTan + 2$xTan$yTan)(x-$xTan) + $yTan</math>
+    </when>
+  </award>
+</answer>
+
+<p>
+  Feel free to use the graph of the curve below as a reference. 
+</p>
+
+<graph size="small">
+  <shortDescription>The implicitly defined curve, which looks like a negatively sloped linear function with a loop in it around the origin, plotted with a point highlighted. The tangent line that the user inputs appears.</shortDescription>
+  <curve variable="t">
+    (($b sin(t)-$a cos(t))tan(t)cos(t), ($b sin(t)-$a cos(t))tan(t)sin(t))
+  </curve>
+  <point>($xTan, $yTan)</point>
+  <function styleNumber="2">$tan</function>
+</graph>
