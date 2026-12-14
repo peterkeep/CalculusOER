@@ -1,4 +1,4 @@
-<exercises xml:id="ex-IncreasingDecreasing">
+<exercises xml:id="ex-IncreasingDecreasing" xmlns:xi="http://www.w3.org/2001/XInclude">
     <exercise>
         <p>
             Explain what a critical number of <m>f(x)</m> is. What are the things we're looking for?
@@ -139,6 +139,23 @@
             <p>
                 Sketch a graph of a function that increases everywhere, but has <m>f'(4)=0</m>. Explain what sign the derivative is when <m>x\neq 4</m>.
             </p>
+        </statement>
+    </exercise>
+    <exercise>
+        <statement>
+            <p>
+                Here, you'll interpret the first derivative of a function.
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/IncreasingDecreasing-Graph.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
         </statement>
     </exercise>
     <exercise>
@@ -1035,6 +1052,23 @@
                 </tabular>
             </solution>
         </task>
+    </exercise>
+        <exercise>
+        <statement>
+            <p>
+                Consider the function:
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/IncreasingDecreasing-Table.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
     <exercise>
         <statement>

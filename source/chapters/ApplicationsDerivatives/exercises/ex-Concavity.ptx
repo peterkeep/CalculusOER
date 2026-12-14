@@ -1,4 +1,4 @@
-<exercises xml:id="ex-Concavity">
+<exercises xml:id="ex-Concavity" xmlns:xi="http://www.w3.org/2001/XInclude">
     <exercise>
         <statement>
             <p>
@@ -18,6 +18,23 @@
             <p>
                 Explain (with words and/or sketches) why the Second Derivative Test requires <m>f'(a)=0</m> for the second derivative to classify the critical number <m>a</m> as a local maximum or minimum. Why can't the second derivative classify a critical point where <m>f'(a)</m> does not exist?
             </p>
+        </statement>
+    </exercise>
+    <exercise>
+        <statement>
+            <p>
+                Here, you'll interpret the second derivative of a function.
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/Concavity-Graph.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
         </statement>
     </exercise>
     <exercise>
@@ -96,6 +113,23 @@
                 </p>
             </statement>
         </task>
+    </exercise>
+    <exercise>  
+        <statement>
+            <p>
+                Consider the function:
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/Concavity-Table.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
     <exercise>
         <introduction>

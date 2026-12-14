@@ -1,0 +1,114 @@
+<setup>
+  <!-- Direction -->
+  <select name="sign">1 -1</select>
+  <text name="signText">
+    <conditionalContent>
+      <case condition="$sign = 1">
+        positive
+      </case>
+      <case condition="$sign = -1">
+        negative
+      </case>
+    </conditionalContent>
+  </text>
+  <!-- Setup zeros of f'(x) -->
+  <selectFromSequence name="z" from="-8" to="8" numToSelect="3"/>
+  <function name="df">
+    $sign ((x - $z[1])(x - $z[2])(x - $z[3]))
+  </function>
+  <number name="yScaleFactor">
+    5 / <max>
+      $df.maximumValues 
+      <math simplify>abs($df.minimumValues)</math>
+    </max>
+  </number>
+  <function name="dfScaled" styleNumber="2">
+    $yScaleFactor * $df
+  </function>
+  <point name="P" styleNumber="2" displayDecimals="1">
+    ($a,$$dfScaled($a))
+    <constrainTo>
+      $dfScaled
+    </constrainTo>
+    <attractToGrid/>
+  </point>
+  <intervalList name="ints1">
+    (-infinity, $z[1])
+    ($z[2], $z[3])
+  </intervalList>
+  <intervalList name="ints2">
+    ($z[1], $z[2])
+    ($z[3], infinity)
+  </intervalList>
+  <numberList name="ext1">
+    $z[1] $z[3]
+  </numberList>
+  <numberList name="ext2">
+    $z[2]
+  </numberList>
+</setup>
+
+<p>
+  Consider a function <m>f(x)</m>, with the first derivative, <m>f'(x)</m> graphed below.
+</p>
+
+<slider name="a" from="-10" to="10" step="0.01" initialValue="0"
+  showTicks="false" showValue="false">
+  <label>Move the slider to change the location of the point.</label>
+</slider>
+
+<figure suppressFigureNameInCaption>
+  <caption>Graph of the first derivative, <m>f'(x)</m>.</caption>
+  <graph yMax="6" yMin="-6" identicalAxisScales fixAxes displayYAxisTicks="false">
+    <shortDescription>
+      A polynomial function with a point displayed.
+    </shortDescription>
+    <description>
+      A polynomial function with a $signText leading coefficient and zeroes at <m>x= $z</m>. There is a point displayed at $P.
+    </description>
+    $dfScaled
+    $P
+  </graph>
+</figure>
+
+<p>
+  <ul>
+    <li>
+      <mathInput name="inc" forAnswer="$submit"><label>Find the intervals where <m>f(x)</m> is increasing:</label></mathInput>
+    </li>
+    <li>
+      <mathInput name="dec" forAnswer="$submit"><label>Find the intervals where <m>f(x)</m> is decreasing:</label></mathInput>
+    </li>
+    <li>
+      <mathInput name="max" forAnswer="$submit"><label>Find the <m>x</m>-values for any local maximums of <m>f(x)</m>:</label></mathInput>
+    </li>
+    <li>
+      <mathInput name="min" forAnswer="$submit"><label>Find the <m>x</m>-values for any local minimums of <m>f(x)</m>:</label></mathInput>
+    </li>
+  </ul>
+</p>
+
+<p>(You'll need to write your intervals and <m>x</m>-values in order, from least to greatest. Make sure to write your intervals and <m>x</m>-values with commas between them.)</p>
+
+<answer name="submit">
+  <award matchPartial>
+    <when>
+      <conditionalContent>
+        <case condition="$sign = -1">
+          $inc = $ints1 &&
+          $dec = $ints2 &&
+          $max = $ext1 &&
+          $min = $ext2
+        </case>
+        <case condition="$sign = 1">
+          $inc = $ints2 &&
+          $dec = $ints1 &&
+          $max = $ext2 &&
+          $min = $ext1
+        </case>
+      </conditionalContent>
+    </when>
+  </award>
+</answer>
+
+
