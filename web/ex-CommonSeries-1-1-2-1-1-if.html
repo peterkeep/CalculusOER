@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-0 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+</style>
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@doenet/standalone@latest/style.css">
+<script onload="onLoad()" type="module" src="https://cdn.jsdelivr.net/npm/@doenet/standalone@latest/doenet-standalone.js"></script><script>function onLoad() {window.renderDoenetViewerToContainer(document.querySelector(".doenetml-applet"))}</script>
+</head>
+<body class="ptx-content ignore-math">
+<div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N} \newcommand{\Z}{\mathbb Z} \newcommand{\Q}{\mathbb Q} \newcommand{\R}{\mathbb R} 
+\newcommand{\ddx}[1]{\frac{d}{dx}\left(#1\right)}
+\newcommand{\Ddx}[1]{\dfrac{d}{dx}\left(#1\right)}
+\newcommand{\dd}[2]{\frac{d#1}{d#2}}
+\newcommand{\Dd}[2]{\dfrac{d#1}{d#2}}
+\newcommand{\dydx}{\frac{dy}{dx}}
+\newcommand{\Dydx}{\dfrac{dy}{dx}}
+\newcommand{\blank}[1]{\underline{\hspace{#1}}} 
+\newcommand{\dint}{\displaystyle \int}
+\newcommand{\va}{┊}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div style="aspect-ratio: ;"><div class="doenetml-applet" data-doenet-add-virtual-keyboard="false" data-doenet-send-resize-events="true">
+<div class="doenetml-loading" style="text-align:center">
+<p><img src="https://www.doenet.org/Doenet_Logo_Frontpage.png"></p>
+<p>Waiting on the page to load...</p>
+</div>
+<script type="text/doenetml">
+                            <setup>
+  <select name="type">
+    g
+    p
+  </select>
+  <!-- Construct the p-series -->
+  <selectFromSequence name="pNum" from="1" to="10"/>
+  <selectPrimeNumbers name="pDenom"  from="1" to="10"/>
+  <number name="p">
+    $pNum/$pDenom
+  </number>
+  <boolean name="pInt">
+    <integer>$p</integer> = $p
+  </boolean>
+  <conditionalContent name="pSeries">
+    <case condition="$p=1">
+      <me>
+        \sum_{k=1}^\infty \frac{1}{k}
+      </me>
+    </case>
+    <case condition="$pInt">
+        <me>
+          \sum_{k=1}^\infty \frac{1}{k^{$p}}
+        </me>
+    </case>
+    <case condition="!$pInt">
+        <me>
+          \sum_{k=1}^\infty \frac{1}{k^{$pNum/$pDenom}}
+        </me>
+    </case>
+  </conditionalContent>
+  <!-- Construct the geometric series -->
+  <selectFromSequence name="rNum" from="-1" to="2" exclude="0 1"/>
+  <selectPrimeNumbers name="rDenom" from="3" to="10"/>
+  <selectFromSequence name="c" from="0" to="2" numToSelect="2"/>
+  <select name="k">-1 1</select>
+  <number name="b">$rDenom + $k</number>
+  <number name="r">$rNum/$rDenom</number>
+  <number name="a">
+    $rNum^(1+$c[1]) / ($b * $rDenom^(1+$c[2]))
+  </number>
+  <me name="geoSeries">
+    \sum_{k=1}^\infty \frac{($rNum)^{<math simplify>k+$c[1]</math>}}{($b)($rDenom)^{<math simplify>k+$c[2]</math>}}
+  </me>
+  <conditionalContent name="seriesDisplay">
+    <case condition="$type = p">
+      $pSeries
+    </case>
+    <case condition="$type = g">
+      $geoSeries
+    </case>
+  </conditionalContent>
+</setup>
+
+<p>
+$seriesDisplay
+
+  <choiceInput name="pGeo">
+    <label>Select the most appropriate answer from below:</label>
+    <choice name="pSelect">This is a <m>p</m>-series, with <mathInput name="pAns" disabled="!$pGeo.selectedIndex = 1"><label><m>p=</m></label></mathInput>.</choice>
+    <choice name="geoSelect">This is a geometric series, with <mathInput name="rAns" disabled="!$pGeo.selectedIndex = 2"><label><m>r=</m></label></mathInput>.</choice>
+  </choiceInput>
+</p>
+
+<conditionalContent>
+  <case condition="$type=p">
+    <answer name="seriesTypeAns">
+      <award>
+        <when>
+          $pGeo.selectedIndex = 1 and $pAns = $p
+        </when>
+      </award>
+    </answer>
+  </case>
+  <case condition="$type=g">
+    <answer name="seriesTypeAns">
+      <award>
+        <when>
+          $pGeo.selectedIndex = 2 and $rAns = $r
+        </when>
+      </award>
+    </answer>
+  </case>
+</conditionalContent>
+
+
+<choiceInput name="convergeDiverge">
+  <label>Based on this, we know that:</label>
+  <choice>This series converges, but we don't know what it converges to.</choice>
+  <choice><mathInput name="convergeTo" disabled="!$convergeDiverge.selectedIndex = 2"><label>This series converges to </label></mathInput>.</choice>
+  <choice>This series diverges.</choice>
+</choiceInput>
+
+<conditionalContent>
+  <case condition="$type=p and $p>1">
+    <answer name="seriesConvAns">
+      <award>
+        <when>
+          $convergeDiverge.selectedIndex = 1
+        </when>
+      </award>
+    </answer>
+  </case>
+  <case condition="$type=p and $p<=1">
+    <answer name="seriesConvAns">
+      <award>
+        <when>
+          $convergeDiverge.selectedIndex = 3
+        </when>
+      </award>
+    </answer>
+  </case>
+  <case condition="$type=g and abs($r)<1">
+    <answer name="seriesConvAns">
+      <award>
+        <when>
+          $convergeDiverge.selectedIndex = 2 and $convergeTo = $a/(1-$r)
+        </when>
+      </award>
+    </answer>
+  </case>
+  <case condition="$type=g and abs($r)>1">
+    <answer name="seriesConvAns">
+      <award>
+        <when>
+          $convergeDiverge.selectedIndex = 3
+        </when>
+      </award>
+    </answer>
+  </case>
+</conditionalContent>
+
+                        </script>
+</div></div>
+</body>
+</html>
