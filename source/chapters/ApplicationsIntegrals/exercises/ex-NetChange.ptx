@@ -1,4 +1,4 @@
-<exercises xml:id="ex-NetChange">
+<exercises xml:id="ex-NetChange" xmlns:xi="http://www.w3.org/2001/XInclude">
     <exercise>
         <introduction>
             <p>
@@ -234,6 +234,23 @@
         </task>
     </exercise>
     <exercise>
+        <statement>
+            <p>
+                We're going to calculate displacement and distance traveled for an object:
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/DisplacementDistance.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
+    </exercise>
+    <exercise>
         <introduction>
             <p>
                 Consider an object with velocity function <m>v(t)=t^2-4t+2</m> on the interval <m>[0,100]</m> with the initial position <m>s(0)=3</m>.
@@ -342,6 +359,23 @@
                 </p>
             </solution>
         </task>
+    </exercise>
+    <exercise>
+        <statement>
+            <p>
+                We're going to use some information to calculate a position function:
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/FuturePosition.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
     <exercise>
         <introduction>

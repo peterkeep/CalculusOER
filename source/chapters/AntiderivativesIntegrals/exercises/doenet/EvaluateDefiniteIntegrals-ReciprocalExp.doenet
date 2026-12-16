@@ -1,0 +1,41 @@
+<setup>
+  <selectFromSequence name="p" from="1" to="6" numToSelect="1"/>
+  <selectFromSequence name="c" from="-5" to="5" numToSelect="4" exclude="0"/>
+  <select name="FList" numToSelect="2">
+    $c[1]e^x/$c[2]
+    $c[3]/x^$p
+  </select>
+  <function name="F">
+   $FList[1] + $FList[2]
+  </function>
+  <derivative name="f">
+    $F
+  </derivative>
+  <selectFromSequence name="l" from="1" to="4" numToSelect="2"/>
+  <number name="a">
+    min($l)
+  </number>
+    <number name="b">
+    max($l)
+  </number>
+</setup>
+
+<p>
+  <me>
+    \int_{x=$a}^{x=$b} \left( <math simplify><m><substitute type="text" match="\exp" replacement="e^">$f.latex</substitute></m></math>\right)\;dx
+  </me>
+</p>
+
+<p>
+  <mathInput name="intAns">
+    <label>Answer:</label>
+  </mathInput>
+</p>
+
+<answer>
+  <award>
+    <when allowedErrorInNumbers="0.01">
+      $intAns = $$F($b) - $$F($a)
+    </when>
+  </award>
+</answer>

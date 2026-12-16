@@ -1,0 +1,81 @@
+<setup>
+  <selectFromSequence name="c" from="-10" to="10" exclude="0 1"/>
+  <select name="f">
+    x*ln(x)
+    -sqrt(x)-1/x
+    ln(x)-x
+    1/x+x/2
+  </select>
+  <number name="n">1</number>
+  <number name="xLoc">
+    <conditionalContent>
+      <case condition="$f = xln(x)">
+        1/e
+      </case>
+      <case condition="$f = -sqrt(x)-1/x">
+        2^(2/3)
+      </case>
+      <case condition="$f = ln(x)-x">
+        1
+      </case>
+      <case condition="$f = 1/x + x/2">
+        sqrt(2)
+      </case>
+    </conditionalContent>
+  </number>
+  <number name="yLoc">
+    $$f($xLoc) + $c
+  </number>
+  <number name="maxMinNum">
+    <!-- matches index on the selection, 1 for max and 2 for min -->
+    <conditionalContent>
+      <case condition="$f = xln(x)">
+        2
+      </case>
+      <case condition="$f = -sqrt(x)-1/x">
+        1
+      </case>
+      <case condition="$f = ln(x)-x">
+        1
+      </case>
+      <case condition="$f = 1/x + x/2">
+        2
+      </case>
+    </conditionalContent>
+  </number>
+</setup>
+
+<p>
+  Consider the function
+  <m>
+    f(x)=<math>$f + $c</math>
+  </m>
+  on the interval <m>(0,\infty)</m>.
+</p>
+
+<choiceInput name="YN" forAnswer="$ans">
+  <label>
+    Find any global/absolute maximums or minimums of <m>f</m>.
+  </label>
+  <choice preSelect>
+    <choiceInput name="maxMin" inline disabled="$YN.selectedIndex = 2" forAnswer="$ans">
+      <label>There is a global/absolute </label>
+      <choice>maximum</choice>
+      <choice>minimum</choice>
+    </choiceInput>
+    . It is <mathInput name="yInput" disabled="$YN.selectedIndex = 2" forAnswer="$ans"><label><m>y=</m></label></mathInput>
+    at <mathInput name="xInput" disabled="$YN.selectedIndex = 2" forAnswer="$ans"><label><m>x=</m></label></mathInput>.
+  </choice>
+  <choice name="none">There are no global/absolute maximums or minimums of <m>f(x)</m> on <m>(0,\infty)</m>.</choice>
+</choiceInput>
+
+<answer name="ans">
+  <award>
+    <when allowedErrorInNumbers="0.1">
+      $YN.selectedIndex = 1 and
+      $maxMin.selectedIndex = $maxMinNum and
+      $xInput = $xLoc and
+      $yInput = $yLoc
+    </when>
+  </award>
+</answer>

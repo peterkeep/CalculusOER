@@ -1,0 +1,63 @@
+<setup>
+  <select name="trig" numToSelect="2">
+    sin(x)
+    cos(x)
+    tan(x)
+    sec(x)
+  </select>
+  <selectFromSequence name="c" from="-4" to="4" exclude="0" numToSelect="2"/>
+  <function name="F">
+    $c[1] * $trig[1] + $c[2] * $trig[2]
+  </function>
+  <derivative name="f">
+    $F
+  </derivative>
+  <select name="l" numToSelect="2">
+    -1/3
+    -1/6
+    0
+    1/6
+    1/3
+  </select>
+  <number name="a">
+    min($l)*pi
+  </number>
+    <number name="b">
+    max($l)*pi
+  </number>
+
+  <math name="aNice">
+         <m>
+           <substitute type="text" match="1.05" replacement="\pi/3">
+             <substitute type="text" match="0.524" replacement="\pi/6">$a.text </substitute>
+           </substitute>
+         </m>
+  </math>
+    <math name="bNice">
+         <m>
+           <substitute type="text" match="1.05" replacement="\pi/3">
+             <substitute type="text" match="0.524" replacement="\pi/6">$b.text </substitute>
+           </substitute>
+         </m>
+  </math>
+</setup>
+
+<p>
+  <me>
+   \int_{x=$aNice}^{x=$bNice} \left( <math expand><m><substitute type="text" match="\sec\left(x\right)^{2}" replacement="\sec^2\left(x\right)">$f.latex </substitute></m></math>\right)\;dx
+  </me>
+</p>
+<p>
+  <mathInput name="intAns">
+    <label>Answer:</label>
+  </mathInput>
+</p>
+
+<answer>
+  <award>
+    <when  allowedErrorInNumbers="0.01">
+      $intAns = $$F($b) - $$F($a)
+    </when>
+  </award>
+</answer>
+

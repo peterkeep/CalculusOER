@@ -1,4 +1,4 @@
-<exercises xml:id="ex-GlobalMaxMins">
+<exercises xml:id="ex-GlobalMaxMins" xmlns:xi="http://www.w3.org/2001/XInclude">
     <exercise>
         <statement>
             <p>
@@ -66,5 +66,39 @@
                 </p>
             </statement>
         </task>
+    </exercise>
+    <exercise>
+        <statement>
+            <p>
+                Let's find more global/absolute extrema:
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/GlobalExtrema-EVT.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
+    </exercise>
+    <exercise>
+        <statement>
+            <p>
+                The following function is not defined on a closed interval, and so the Extreme Value Theorem doesn't apply.
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/GlobalExtrema-SinglePoint.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
 </exercises>

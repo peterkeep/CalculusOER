@@ -1,4 +1,4 @@
-<exercises xml:id="ex-IndefiniteIntegrals">
+<exercises xml:id="ex-IndefiniteIntegrals" xmlns:xi="http://www.w3.org/2001/XInclude">
     <exercise>
         <statement>
             <p>
@@ -191,6 +191,23 @@
         </task>
     </exercise>
     <exercise>
+        <statement>
+            <p>
+                Consider the function: 
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/Antiderivatives-EarlyRules.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
+    </exercise>
+    <exercise>
         <introduction>
             <p>
                 For each of the following indefinite integrals, rewrite the integrand (the function inside the integral) before finding a family of antiderivatives.
@@ -357,5 +374,22 @@
                 </p>
             </solution>
         </task>
+    </exercise>
+    <exercise>
+        <statement>
+            <p>
+                Consider the function: 
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/Antiderivatives-InitialValue.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
 </exercises>

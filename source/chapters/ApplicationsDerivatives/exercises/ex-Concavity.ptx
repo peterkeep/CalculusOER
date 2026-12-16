@@ -21,23 +21,6 @@
         </statement>
     </exercise>
     <exercise>
-        <statement>
-            <p>
-                Here, you'll interpret the second derivative of a function.
-            </p>
-            <dynamic>
-                <statement>
-                    <interactive  platform="doenetml">
-                        <slate surface="doenetml">
-                            <xi:include href="./doenet/Concavity-Graph.doenet" parse="text"/>
-                        </slate>   
-                    </interactive>  
-                </statement>
-            </dynamic>
-            <static/> 
-        </statement>
-    </exercise>
-    <exercise>
         <introduction>
             <p>
                 For each of the following functions, use the second derivative to find the intervals where the function is concave up or concave down, and find the location of any inflection points.
@@ -303,5 +286,22 @@
                 </p>
             </statement>
         </task>
+    </exercise>
+    <exercise>
+        <statement>
+            <p>
+                Consider a function <m>f(x)</m>, with the first derivative, <m>f'(x)</m> graphed below.
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/Concavity-Graph.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
 </exercises>
