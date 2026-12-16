@@ -1,0 +1,58 @@
+<setup>
+  <selectFromSequence from="-10" to="10" step="1" name="a"/>
+  <selectFromSequence from="-6" to="6" exclude="0 1" step="1" name="c1"/>
+  <selectFromSequence from="2" to="7" step="1" name="c2"/>
+  <selectFromSequence from="-6" to="6" exclude="0 1" step="1" name="c3"/>
+  <selectFromSequence from="2" to="7" step="1" name="c4"/>
+  <selectFromSequence from="2" to="4" step="1" name="exp"/>
+  <selectFromSequence from="-4" to="5" step="0.25" name="fLim"/>
+  <selectFromSequence from="-4" to="5" step="0.25" exclude="0 $fLim" name="gLim"/>
+</setup>
+
+<p>
+  Given <m>\displaystyle \lim_{x \to $a} f(x) = $fLim</m> and <m>\displaystyle \lim_{x\to $a} g(x) = $gLim</m>, evaluate the following limits. If the limit doesn't exist, select that as an option.
+</p>
+
+<ul>
+  <li>
+    <p>
+      <mathInput name="aAns" forAnswer="$submit" disabled="$aNoLim">
+        <label><m>\displaystyle\lim_{x\to $a}\left($c1 f(x) - \frac{g(x)}{$c2}\right) = </m></label>
+      </mathInput>
+    </p>
+    <p>
+      <booleanInput name="aNoLim" forAnswer="$submit"><label>The limit does not exist.</label>
+      </booleanInput>
+    </p>
+  </li>
+  <li>
+    <p>
+      <mathInput name="bAns" forAnswer="$submit" disabled="$bNoLim">
+        <label><m>\displaystyle\lim_{x\to $a}\left(f(x)\right)^{$exp}g(x)=</m></label>
+      </mathInput>
+    </p>
+    <p>
+      <booleanInput name="bNoLim" forAnswer="$submit"><label>The limit does not exist.</label></booleanInput>
+    </p>
+  </li>
+  <li>
+    <p>
+      <mathInput name="cAns" forAnswer="$submit" disabled="$cNoLim">
+        <label><m>\displaystyle \lim_{x\to $a} \left(\frac{$c3 g(x)}{f(x)} - $c4 f(x)\right)=</m></label>
+      </mathInput>
+    </p>
+    <p>
+      <booleanInput name="cNoLim" forAnswer="$submit"><label>The limit does not exist.</label></booleanInput>
+    </p>
+  </li>
+</ul>
+
+<answer name="submit">
+  <award>
+    <when> 
+      $aAns = $c1 * $fLim - $gLim / $c2 and !$aNoLim
+      $bAns = $fLim^$exp * $gLim and !$bNoLim
+      $cAns = $c3 * $gLim / $fLim - $c4 * $fLim and !$cNoLim
+    </when>
+  </award>
+</answer>

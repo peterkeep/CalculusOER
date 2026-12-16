@@ -1,0 +1,71 @@
+<setup>
+  <select name="a">
+    -2 -1 0 0 0 0 1 2
+  </select>
+  <function name="funcB">
+    <conditionalContent>
+      <case condition="$a = 0">
+        <select>
+          cos(x)
+          sin(x)
+          e^x
+        </select>
+      </case>
+      <case condition="$a = 1 or a = 4">
+        <select>
+          sqrt(x)
+          1/x
+          1/x^2
+        </select>
+      </case>
+      <else>
+        <select>
+          1/x
+          1/x^2
+        </select>
+      </else>
+    </conditionalContent>
+  </function>
+  <select name="p">
+    2 3
+  </select>
+  <selectFromSequence name="c" from="-3" to="3" numToSelect="3"/>
+  <function name="f">
+    <math simplify>$c[1] x^$p + $c[2] $funcB + $c[3] </math>
+  </function>
+  <derivative name="df">$f</derivative>
+  <!-- Graph -->
+  <number name="funcTop">$$f($a)+2</number>
+  <number name="ymaxGraph"><max>10 $funcTop</max></number>
+  <number name="funcBottom">$$f($a)-2</number>
+  <number name="yminGraph"><min>-10 $funcBottom</min></number>
+</setup>
+
+<p>Find the equation of the line tangent to the function <m>f(x) = $f</m> when <m>x=$a</m>.</p>
+
+<mathInput name="tanLine" forAnswer="$submit"><label>The equation of the tangent line is: <m>y=</m></label></mathInput>
+
+<answer name="submit">
+  <award>
+    <when>
+      $tanLine = $$df($a)(x- $a) + $$f($a)
+    </when>
+  </award>
+</answer>
+
+<aside>
+  <title>
+    Hint: Show graph
+  </title>
+  <p>Use this graph of <m>f(x)</m> with the point highlighted at <m>($a, $$f($a))</m> to visualize your tangent line. You can plot the tangent line by inputting an expression above.</p>
+  <graph yMax="$ymaxGraph" yMin="$yminGraph">
+    <shortDescription>
+      Graph of the function f(x) with a point highlighted at the x-value from the question. A tangent line is plotted when the user inputs an expression defining it.
+    </shortDescription>
+    $f
+    <point draggable="false">($a, $$f($a))</point>
+    <function styleNumber="2">$tanLine</function>
+  </graph>
+</aside>
+
+

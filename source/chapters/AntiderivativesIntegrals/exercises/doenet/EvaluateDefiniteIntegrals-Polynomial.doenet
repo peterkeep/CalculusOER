@@ -1,0 +1,37 @@
+<setup>
+  <selectFromSequence name="p" from="1" to="5" numToSelect="3"/>
+  <selectFromSequence name="c" from="-5" to="5" numToSelect="3"/>
+  <function name="F">
+    $c[1] * x^($p[1]) + $c[2] * x^($p[2]) + $c[3] * x^($p[3])
+  </function>
+  <derivative name="f">
+    $F
+  </derivative>
+  <selectFromSequence name="l" from="-3" to="3" numToSelect="2"/>
+  <number name="a">
+    min($l)
+  </number>
+    <number name="b">
+    max($l)
+  </number>
+</setup>
+
+<p>
+  <me>
+    \int_{x=$a}^{x=$b} \left( $f\right)\;dx
+  </me>
+</p>
+
+<p>
+  <mathInput name="intAns">
+    <label>Answer:</label>
+  </mathInput>
+</p>
+
+<answer>
+  <award>
+    <when  allowedErrorInNumbers="0.01">
+      $intAns = $$F($b) - $$F($a)
+    </when>
+  </award>
+</answer>

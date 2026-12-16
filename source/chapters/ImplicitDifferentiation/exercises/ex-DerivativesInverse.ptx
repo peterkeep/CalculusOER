@@ -1,4 +1,4 @@
-<exercises xml:id="ex-DerivativesInverse">
+<exercises xml:id="ex-DerivativesInverse" xmlns:xi="http://www.w3.org/2001/XInclude">
     <exercise>
         <introduction>
             <p>
@@ -383,6 +383,23 @@
                 </p>
             </solution>
         </task>
+    </exercise>
+    <exercise>
+        <statement>
+            <p>
+                Consider the function: 
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/ImplicitDifferentiation-Inverses.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
     <exercise>
         <introduction>

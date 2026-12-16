@@ -1,4 +1,4 @@
-<exercises xml:id="ex-DerivativeRules">
+<exercises xml:id="ex-DerivativeRules" xmlns:xi="http://www.w3.org/2001/XInclude">
     <exercise>
         <introduction>
             <p>
@@ -254,6 +254,23 @@
                 </p>
             </solution>
         </task>
+    </exercise>
+    <exercise>
+        <statement>
+            <p>
+                Calculate the derivative.
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/Derivatives-EarlyRules.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
     <exercise>
         <introduction>
@@ -522,6 +539,20 @@
                 </p>
             </solution>
         </task>
+    </exercise>
+    <exercise>
+        <statement>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/Derivatives-TangentLine.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
     <exercise>
         <introduction>

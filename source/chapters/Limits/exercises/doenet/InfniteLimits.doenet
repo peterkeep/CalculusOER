@@ -1,0 +1,81 @@
+<setup>
+  <!-- Function Creation -->
+  <selectFromSequence name="a" from="-4" to="4"/>
+  <selectFromSequence name="b" from="-4" to="4"/>
+  <selectFromSequence name="zeros" from="-4" to="4" exclude="$a $b" numToSelect="2"/>
+  <math name="num" expand>((x-$zeros[1])(x-$zeros[2]))</math>
+  <math name="denom" expand>((x-$b)(x-$a))</math>
+  <math name="numFactors" simplify>((x-$zeros[1])(x-$zeros[2]))</math>
+  <math name="denomFactos" simplify>((x-$b)(x-$a))</math>
+  <!-- Answer Checking -->
+  <boolean name="abMatch">$a = $b</boolean>
+  <boolean name="numNeg">($a-$zeros[1])($a-$zeros[2]) < 0</boolean>
+  <boolean name="denomNeg">($a-$b$) < 0</boolean>
+  <boolean name="signNeg"><xor>$numNeg $denomNeg</xor></boolean>
+</setup>
+
+<p>
+  Consider the function:
+  <me>f(x) = \frac{$num}{$denom} = \frac{$numFactors}{$denomFactos}</me>
+</p>
+
+<p>
+  Evaluate the following limits.
+</p>
+
+<choiceInput name="left">
+  <label><m>\displaystyle \lim_{x\to $a^-} f(x):</m></label>
+  <choice name="negInf"><label><m>f(x)\to-\infty</m></label></choice>
+  <choice name="inf"><label><math><m>f(x)\to\infty</m></math></label></choice>
+  <choice><label>The limit exists. </label>
+  <mathInput name="limNumL" forAnswer="$submit" disabled="!$left.selectedIndex = 3"><label><m>f(x)\to</m></label></mathInput></choice>
+  <choice><label>None of these options.</label></choice>
+</choiceInput>
+
+<choiceInput name="right">
+  <label><m>\displaystyle \lim_{x\to $a^+} f(x):</m></label>
+  <choice name="negInf"><label><m>f(x)\to-\infty</m></label></choice>
+  <choice name="inf"><label><math><m>f(x)\to\infty</m></math></label></choice>
+  <choice><label>The limit exists. </label>
+  <mathInput name="limNumR" forAnswer="$submit" disabled="!$right.selectedIndex = 3"><label><m>f(x)\to</m></label></mathInput></choice>
+  <choice><label>None of these options.</label></choice>
+</choiceInput>
+
+<choiceInput name="lim">
+  <label><m>\displaystyle \lim_{x\to $a} f(x):</m></label>
+  <choice name="negInf"><label><m>f(x)\to-\infty</m></label></choice>
+  <choice name="inf"><label><math><m>f(x)\to\infty</m></math></label></choice>
+  <choice><label>The limit exists. </label>
+  <mathInput name="limNum" forAnswer="$submit" disabled="!$lim.selectedIndex = 3"><label><m>f(x)\to</m></label></mathInput></choice>
+  <choice><label>None of these options.</label></choice>
+</choiceInput>
+
+<answer name="submit">
+  <award>
+    <when>
+      <conditionalContent>
+        <case condition="$abMatch && $numNeg">
+          $left.selectedIndex = 1 &&
+          $right.selectedIndex = 1 &&
+          $lim.selectedIndex = 1
+        </case>
+        <case condition="$abMatch && !$numNeg">
+          $left.selectedIndex = 2 &&
+          $right.selectedIndex = 2 &&
+          $lim.selectedIndex = 2
+        </case>
+        <case condition="!$abMatch && $signNeg">
+          $left.selectedIndex = 2 &&
+          $right.selectedIndex = 1 &&
+          $lim.selectedIndex = 4
+        </case>
+        <case condition="!$abMatch && !$signNeg">
+          $left.selectedIndex = 1 &&
+          $right.selectedIndex = 2 &&
+          $lim.selectedIndex = 4
+        </case>
+      </conditionalContent>
+    </when>
+  </award>
+</answer>
+

@@ -1,0 +1,147 @@
+<setup>
+  <selectFromSequence from="-3" to="5" name="c" exclude="0 1 -1" numToSelect="2"/>
+  <select name="f">
+    x^4-6x^2
+    1/(x^2+3)
+    x^(7/3)
+    x*e^x
+  </select>
+  <number name="n">1</number>
+  <math><m><substitute type="text" match="x^{\frac{7}{3}}" replacement="\sqrt[3]{x^7}">$f.latex</substitute></m></math>
+</setup>
+
+<p>
+  <me>
+    f(x)= <math><m><substitute type="text" match="x^{\frac{7}{3}}" replacement="\sqrt[3]{x^7}">$f.latex</substitute>+$c[1]x+$c[2]</m></math>
+  </me>
+  Find the intervals where <m>f(x)</m> is concave up or concave down and find the locations of any inflection points of <m>f(x)</m>. As you add intervals, write them in order (from least to greatest).
+</p>
+
+<updateValue target="$n" newValue="$n+1" disabled="$n>3">
+  <label>Add an interval</label>
+</updateValue>
+
+<updateValue target="$n" newValue="$n-1" disabled="$n<2">
+  <label>Remove an interval</label>
+</updateValue>
+
+<repeatForSequence valueName="k" from="1" to="$n" name="inputs">
+  <p>
+    <mathInput name="int"><label>On the interval</label></mathInput>, 
+    <choiceInput inline name="df2Sign">
+      <label><m>f''(x)</m> is </label>
+      <choice name="pos"><label>positive</label></choice>
+      <choice name="neg"><label>negative</label></choice>
+      <choice name="zero"><label><m>0</m></label></choice>
+    </choiceInput>
+        and so
+    <choiceInput inline name="fShape">
+      <label><m>f(x)</m> is </label>
+      <choice name="inc"><label>increasing</label></choice>
+      <choice name="dec"><label>decreasing</label></choice>
+      <choice name="cUp"><label>concave up</label></choice>
+      <choice name="cDown"><label>concave down</label></choice>
+      <choice name="const"><label>constant</label></choice>
+    </choiceInput>.
+  </p>
+</repeatForSequence>
+
+<p>List the <m>x</m>-values at which any inflection points of <m>f(x)</m> occur.</p>
+
+<p>
+  <mathInput name="inf" disabled="$noInf"><label>Inflection point(s) at <m>x=</m></label></mathInput>
+</p>
+<p>
+  <booleanInput name="noInf">
+    <label>There are no inflection points.</label>
+  </booleanInput>
+</p>
+
+<conditionalContent>
+  <case condition="$f=x^4-6x^2">
+    <answer>
+      <award matchPartial>
+        <when>
+          $n = 3
+          and 
+          $inputs[1].int = (-infinity,-1) and
+          $inputs[1].df2Sign.selectedValue = positive and
+          $inputs[1].fShape.selectedValue = concave up
+          and
+          $inputs[2].int = (-1,1) and
+          $inputs[2].dfSign.selectedValue = negative and
+          $inputs[2].fShape.selectedValue = concave down
+          and
+          $inputs[3].int = (1, infinity) and
+          $inputs[3].dfSign.selectedValue = positive and
+          $inputs[3].fShape.selectedValue = concave up
+          and
+          $inf = <math>-1, 1</math>
+        </when>
+      </award>
+    </answer>
+  </case>
+  <case condition="$f=1/(x^2+3)">
+    <answer>
+      <award matchPartial>
+        <when>
+          $n = 3
+          and 
+          $inputs[1].int = (-infinity,-1) and
+          $inputs[1].df2Sign.selectedValue = positive and
+          $inputs[1].fShape.selectedValue = concave up
+          and
+          $inputs[2].int = (-1,1) and
+          $inputs[2].dfSign.selectedValue = negative and
+          $inputs[2].fShape.selectedValue = concave down
+          and
+          $inputs[3].int = (1, infinity) and
+          $inputs[3].dfSign.selectedValue = positive and
+          $inputs[3].fShape.selectedValue = concave up
+          and
+          $inf = <math>-1, 1</math>
+        </when>
+      </award>
+    </answer>
+  </case>
+  <case condition="$f=x^(7/3)">
+    <answer>
+      <award matchPartial>
+        <when>
+          $n = 2
+          and 
+          $inputs[1].int = (-infinity,0) and
+          $inputs[1].df2Sign.selectedValue = negative and
+          $inputs[1].fShape.selectedValue = concave down
+          and
+          $inputs[2].int = (0,infinity) and
+          $inputs[2].df2Sign.selectedValue = positive and
+          $inputs[2].fShape.selectedValue = concave up
+          and
+          $inf = 0
+        </when>
+      </award>
+    </answer>
+  </case>
+  <case condition="$f=x e^x">
+    <answer>
+      <award matchPartial>
+        <when>
+          $n = 2
+          and 
+          $inputs[1].int = (-infinity,-2) and
+          $inputs[1].df2Sign.selectedValue = negative and
+          $inputs[1].fShape.selectedValue = concave down
+          and
+          $inputs[2].int = (-2,infinity) and
+          $inputs[2].df2Sign.selectedValue = positive and
+          $inputs[2].fShape.selectedValue = concave up
+          and
+          $inf = -2
+        </when>
+      </award>
+    </answer>
+  </case>
+</conditionalContent>
+
+

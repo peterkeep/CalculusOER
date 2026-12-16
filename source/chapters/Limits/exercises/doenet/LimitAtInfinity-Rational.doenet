@@ -1,0 +1,108 @@
+<setup>
+  <!-- x \to +/- infinity -->
+  <select name="sign">0 1</select>
+  <math name="a">
+    <conditionalContent>
+      <case condition="$sign = 0">
+        <m>-\infty</m>
+      </case>
+      <case condition="$sign = 1">
+        <m>\infty</m>
+      </case>
+    </conditionalContent>
+  </math>
+  <!-- Function: Numerator -->
+  <selectFromSequence name="degNum" from="2" to="5"/>
+  <selectFromSequence name="leadCNum" from="-10" to="10" exclude="0"/>
+  <selectFromSequence name="constCNum" from="10" to="10" exclude="0"/>
+  <selectFromSequence name="cNum" numToSelect="$degNum"from="-10" to="10" />
+  <repeatForSequence name="termsNum" valueName="n" from="1" to="$degNum-1">
+    <math simplify>$cNum[$n] * x^($n)</math>
+  </repeatForSequence>
+  <math name="funcNum" simplify>
+    $leadCNum*x^($degNum) + <sum>$termsNum</sum> + $constCNum
+  </math>
+  <!-- Function: Denominator -->
+  <selectFromSequence name="degDenom" from="2" to="5"/>
+  <selectFromSequence name="leadCDenom" from="-10" to="10"exclude="0"/>
+  <selectFromSequence name="constCDenom" from="-10" to="10"exclude="0"/>
+  <selectFromSequence name="cDenom" numToSelect="$degDenom"from="-10" to="10" />
+  <repeatForSequence name="termsDenom" valueName="n" from="1" to="$degDenom-1">
+    <math simplify>$cDenom[$n] * x^($n)</math>
+  </repeatForSequence>
+  <math name="funcDenom" simplify>
+    $leadCDenom*x^($degDenom) + <sum>$termsDenom</sum> + $constCDenom
+  </math>
+  <!-- Answer -->
+  <number name="degDiff">$degNum - $degDenom</number>
+  <number name="coefFrac">$leadCNum / $leadCDenom</number>
+  <boolean name="degDiffEven">$degDiff = 2</boolean>
+  <number name="limNumCheck">
+    <conditionalContent>
+      <case condition="$degDiff < 0">
+        0
+      </case>
+      <else>
+        $coefFrac
+      </else>
+    </conditionalContent>
+  </number>
+  <math name="limitIndex">
+    <conditionalContent>
+      <case condition="$degDiff <= 0">
+        3
+      </case>
+      <case condition="$sign = 1 && $coefFrac < 0">
+        1
+      </case> 
+      <case condition="$sign = 1 && $$coefFrac > 0">
+        2
+      </case>
+      <case condition="$sign = 0 && $$coefFrac < 0 && $degDiffEven">
+        1
+      </case>
+      <case condition="$sign = 0 && $$coefFrac > 0 && $degDiffEven">
+        2
+      </case>
+      <case condition="$sign = 0 && $coefFrac < 0 && !$degDiffEven">
+        2
+      </case>
+      <case condition="$sign = 0 && $coefFrac > 0 && !$degDiffEven">
+        1
+      </case>
+    </conditionalContent>
+  </math>
+</setup>
+
+<p>
+  Consider the limit:
+  <me>
+    \lim_{x\to $a}\left(\dfrac{$funcNum}{$funcDenom}\right)
+  </me>
+</p>
+
+<choiceInput name="ans">
+  <label>Select the appropriate behavior for the limit.</label>
+  <choice name="negInf"><label><m>f(x)\to-\infty</m></label></choice>
+  <choice name="inf"><label><math><m>f(x)\to\infty</m></math></label></choice>
+  <choice><label>The limit exists. </label>
+  <mathInput name="limNum" forAnswer="$submit" disabled="!$ans.selectedIndex = 3"><label><m>f(x)\to</m></label></mathInput></choice>
+</choiceInput>
+
+
+<answer name="submit">
+  <award>
+    <when>
+      <conditionalContent>
+        <case condition="$limitIndex = 3">
+          $ans.selectedIndex = $limitIndex && $limNum = $limNumCheck
+        </case>
+        <else>
+          $ans.selectedIndex = $limitIndex
+        </else>
+      </conditionalContent>      
+    </when>
+  </award>
+</answer>
+
+

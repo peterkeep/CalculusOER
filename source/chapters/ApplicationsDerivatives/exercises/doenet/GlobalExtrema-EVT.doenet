@@ -1,0 +1,35 @@
+<setup>
+  <selectFromSequence name="a" from="-3" to="0"/>
+  <selectFromSequence name="b" from="1" to="4"/>
+  <selectFromSequence name="c" from="1" to="5" numToSelect="2"/>
+  <function name="f" domain="[$a,$b]">
+    x^3 - 3*$c[1]^2*x + $c[2]
+  </function>
+  <point name="pMax">$f.globalMaximum</point>
+  <point name="pMin">$f.globalMinimum</point>
+</setup>
+
+<p>
+  Consider the function <math>f(x)=$f</math> on the interval <m>[$a, $b]</m>. Find any global or absolute maximums or minimums of <m>f(x)</m>.
+</p>
+
+<p>
+  <mathInput name="max" disabled="$noMax"><label>Global or absolute maximum: <m>y=</m></label></mathInput>
+  <br/>
+  <booleanInput name="noMax"><label>There is no global or absolute maximum.</label></booleanInput>
+</p>
+
+<p>
+  <mathInput name="min"><label>Global or absolute minimum: <m>y=</m></label></mathInput><br/>
+  <booleanInput name="noMin"><label>There is no global or absolute minimum.</label></booleanInput>
+</p>
+
+<answer>
+  <award matchPartial>
+    <when>
+      $max = $pMax.y
+      and
+      $min = $pMin.y
+    </when>
+  </award>
+</answer>

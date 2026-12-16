@@ -1,0 +1,84 @@
+<setup>
+  <boolean name="notCont">$contAns.selectedIndex = 2</boolean>
+  <!-- Continuous or not -->
+  <selectFromSequence name="contSetup" from="1" to="4"/>
+  <selectFromSequence name="a" from="-4" to="4"/>
+  <!-- Function -->
+  <selectFromSequence name="point" from="-5" to="5"/>
+  <selectFromSequence name="cLin" from="-3" to="3" exclude="0"/>
+  <selectFromSequence name="cQuad" from="-3" to="3" exclude="0"/>
+  <selectFromSequence name="linConst" from="-5" to="5" exclude="$point - $cLin * $a"/>
+  <selectFromSequence name="quadConst" from="-5" to="5" exclude="$linConst - $cQuad $a^2"/>
+  <math name="funcLeft" simplify>
+    <conditionalContent>
+      <case condition="$contSetup = 1 or $contSetup = 2">
+        $cLin x + ($point - $cLin * $a)
+      </case>
+      <else>
+        $cLin x + $linConst
+      </else>
+    </conditionalContent>
+  </math>
+  <math name="funcRight" simplify>
+    <conditionalContent>
+      <case condition="$contSetup = 4">
+        $cQuad x^2 + ($cLin $a + $linConst) - $cQuad $a^2
+      </case>
+      <case condition="$contSetup = 2">
+        $cQuad x^2 + $quadConst
+      </case>
+      <else>
+        $cQuad x^2 + $point - $cQuad $a^2
+      </else>
+    </conditionalContent>
+  </math>
+</setup>
+
+<p>
+  Consider the function:
+  <me>
+    f(x) = \begin{cases}
+      $funcLeft \amp \text{if } x\lt $a\\
+      $point \amp \text{if } x=$a\\
+      $funcRight \amp \text{if } x\gt $a
+    \end{cases}
+  </me>
+</p>
+
+<choiceInput name="contAns">
+  <label>Is <m>f(x)</m> continuous at <m>x=$a</m>?</label>
+  <choice>Yes, <m>f(x)</m> is continuous at <m>x=$a</m>.</choice>
+  <choice>No, <m>f(x)</m> is not continuous at <m>x=$a</m>.</choice>
+</choiceInput>
+
+<choiceInput name="oneSideAns" hide="!$notCont">
+  <label>Is <m>f(x)</m> one-sided continuous at <m>x=$a</m>?</label>
+  <choice>Yes, <m>f(x)</m> is continuous on the left at <m>x=$a</m>.</choice>
+  <choice>Yes, <m>f(x)</m> is continuous on the right at <m>x=$a</m>.</choice>
+  <choice>No, <m>f(x)</m> is not continuous on either side at <m>x=$a</m>.</choice>
+</choiceInput>
+
+<answer name="submit">
+  <award>
+    <when>
+      <conditionalContent>
+        <case condition="$contSetup = 1">
+          $contAns.selectedIndex = 1
+        </case>
+        <case condition="$contSetup = 2">
+          $contAns.selectedIndex = 2 &&
+          $oneSideAns.selectedIndex = 1
+        </case>
+        <case condition="$contSetup = 3">
+          $contAns.selectedIndex = 2 &&
+          $oneSideAns.selectedIndex = 2
+        </case>
+        <case condition="$contSetup = 4">
+          $contAns.selectedIndex = 2 &&
+          $oneSideAns.selectedIndex = 3
+        </case>
+      </conditionalContent>
+    </when>
+  </award>
+</answer>
+
