@@ -1,0 +1,105 @@
+<setup>
+  <!-- Direction -->
+  <select name="sign">1 -1</select>
+  <text name="signText">
+    <conditionalContent>
+      <case condition="$sign = 1">
+        positive
+      </case>
+      <case condition="$sign = -1">
+        negative
+      </case>
+    </conditionalContent>
+  </text>
+  <!-- Setup zeros of f''(x) -->
+  <selectFromSequence name="a" from="-6" to="-3"/>
+  <selectFromSequence name="b" from="3" to="6"/>
+  <function name="df">
+    (x^3/3 - ($a+$b)*x^2/2 + $a*$b*x)
+  </function>
+  <number name="shift">
+    ($df.maximumValues[1] + $df.minimumValues[1])/2
+  </number>
+  <number name="yScaleFactor">
+    5 / <max>
+      $df.maximumValues 
+      <math simplify>abs($df.minimumValues)</math>
+    </max>
+  </number>
+  <function name="dfScaled" styleNumber="2">
+    $sign * $yScaleFactor * $df
+  </function>
+  <point name="P" styleNumber="2" displayDecimals="1">
+    ($p, $$dfScaled($p))
+    <constrainTo>
+      $dfScaled
+    </constrainTo>
+    <attractToGrid/>
+  </point>
+  <intervalList name="ints1">
+    (-infinity, $a)
+    ($b, infinity)
+  </intervalList>
+  <intervalList name="ints2">
+    ($a, $b)
+  </intervalList>
+  <numberList name="infCheck">
+    $a $b
+  </numberList>
+  <solveEquations name="zeros">$df = 0</solveEquations>
+</setup>
+
+<slider name="p" from="-10" to="10" step="0.01" initialValue="0"
+  showTicks="false" showValue="false">
+  <label>Move the slider to change the location of the point.</label>
+</slider>
+
+<figure suppressFigureNameInCaption>
+  <caption>Graph of the first derivative, <m>f'(x)</m>.</caption>
+  <graph yMax="6" yMin="-6" identicalAxisScales displayYAxisTicks="false">
+    <shortDescription>
+      A polynomial function with a point displayed.
+    </shortDescription>
+    <description>
+      A third degree polynomial function with a $signText leading coefficient and zeroes at <m>x\approx $zeros.solutions</m>. There is a point displayed at $P.
+    </description>
+    $dfScaled
+    $P
+  </graph>
+</figure>
+
+<p>
+  <ul>
+    <li>
+      <mathInput name="cu" forAnswer="$submit"><label>Find the intervals where <m>f(x)</m> is concave up:</label></mathInput>
+    </li>
+    <li>
+      <mathInput name="cd" forAnswer="$submit"><label>Find the intervals where <m>f(x)</m> is concave down:</label></mathInput>
+    </li>
+    <li>
+      <mathInput name="inf" forAnswer="$submit"><label>Find the <m>x</m>-values for any inflection points of <m>f(x)</m>:</label></mathInput>
+    </li>
+  </ul>
+</p>
+
+<p>(You'll need to write your intervals and <m>x</m>-values in order, from least to greatest. Make sure to write your intervals and <m>x</m>-values with commas between them.)</p>
+
+<answer name="submit">
+  <award matchPartial>
+    <when>
+      <conditionalContent>
+        <case condition="$sign = -1">
+          $cd = $ints1 &&
+          $cu = $ints2 &&
+          $inf = $infCheck
+        </case>
+        <case condition="$sign = 1">
+          $cd = $ints2 &&
+          $cu = $ints1 &&
+          $inf = $infCheck
+        </case>
+      </conditionalContent>
+    </when>
+  </award>
+</answer>
+

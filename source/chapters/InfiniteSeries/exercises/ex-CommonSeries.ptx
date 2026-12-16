@@ -1,4 +1,21 @@
-<exercises xml:id="ex-CommonSeries">
+<exercises xml:id="ex-CommonSeries" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <exercise>
+        <statement>
+            <p>
+                Consider the series: 
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/CommonSeries.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
+    </exercise>
     <exercise>
         <introduction>
             <p>

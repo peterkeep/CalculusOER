@@ -1,10 +1,18 @@
-<exercises xml:id="ex-Concavity">
+<exercises xml:id="ex-Concavity" xmlns:xi="http://www.w3.org/2001/XInclude">
     <exercise>
         <statement>
             <p>
                 Consider a function <m>f(x)</m> that is continuous on <m>(-\infty, \infty)</m> with <m>f''(x) \gt 0</m> on <m>(-\infty, 5)</m> and <m>f''(x)\lt 0</m> on <m>(5,\infty)</m>. What do we know about <m>f'(x)</m> on these intervals? What do we know about <m>f(x)</m> on these intervals?
             </p>
         </statement>
+        <solution>
+            <p>
+                We know that <m>f'(x)</m> is increasing on <m>(-\infty,5)</m> and decreasing on <m>(5,\infty)</m>.
+            </p>
+            <p>
+                This means that <m>f(x)</m>is concave up on <m>(-\infty,5)</m> and concave down on <m>(5,\infty)</m>.
+            </p>
+        </solution>
     </exercise>
     <exercise>
         <statement>
@@ -12,6 +20,11 @@
                 Consider a function <m>g(x)</m> that is continuous on <m>(-\infty, \infty)</m> that is concave down on <m>(-\infty, -2)</m>, concave up on <m>(-2,4)</m>, and concave down on <m>(4,\infty)</m>. Where are the inflection points of <m>g(x)</m>? What is happening to <m>g'(x)</m> at these points?
             </p>
         </statement>
+        <solution>
+            <p>
+                There are inflection points located at <m>x=2</m> and <m>x=4</m>. At <m>x=2</m>, <m>g'(x)</m> has a local minimum, and at <m>x=4</m>, <m>g'(x)</m> has a local maximum.
+            </p>
+        </solution>
     </exercise>
     <exercise>
         <statement>
@@ -32,6 +45,46 @@
                     <m>f(x) = e^x - x^2</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp = e^x-2x</mrow>
+                        <mrow>f''(x) \amp = e^x - 2 </mrow>
+                        <mrow> 0 \amp = e^x-2</mrow>
+                        <mrow>x \amp = \ln(2)</mrow>
+                    </md>
+                </p>
+                <tabular halign="center" top="medium">
+                    <col width="25%" top="medium"/>
+                    <col width="25%" top="medium"/>
+                    <col width="25%" top="medium"/>
+                    <col width="25%" top="medium"/>
+                    <row bottom="minor">
+                        <cell><p><m>x</m></p></cell>
+                        <cell><p><m>(-\infty, \ln(2))</m></p></cell>
+                        <cell><p><m>\ln(2)</m></p></cell>
+                        <cell><p><m>(\ln(2),\infty)</m></p></cell>
+                    </row>
+                    <row bottom="minor">
+                        <cell><p><m>f''</m></p></cell>
+                        <cell><p><m>\ominus</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>\oplus</m></p></cell>
+                    </row>
+                    <row>
+                        <cell><p><m>f</m></p></cell>
+                        <cell><p><m>\frown</m></p></cell>
+                        <cell><p><m>(\ln(2), 2-2\ln(2))</m></p></cell>
+                        <cell><p><m>\smile</m></p></cell>
+                    </row>
+                    <row bottom="medium">
+                        <cell><p></p></cell>
+                        <cell><p>concave down</p></cell>
+                        <cell><p>inflection point</p></cell>
+                        <cell><p>concave up</p></cell>
+                    </row>
+                </tabular>
+            </solution>
         </task>
         <task>
             <statement>
@@ -39,6 +92,54 @@
                     <m>f(x) = \ln(x^2+1)</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp = \frac{2x}{x^2+1}</mrow>
+                        <mrow>f''(x)' \amp = -\frac{2(x-1)(x+1)}{(x^2+1)^2}</mrow>
+                    </md>
+                </p>
+                <tabular halign="center" top="medium">
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <row bottom="minor">
+                        <cell><p><m>x</m></p></cell>
+                        <cell><p><m>(-\infty, -1)</m></p></cell>
+                        <cell><p><m>-1</m></p></cell>
+                        <cell><p><m>(-1,1)</m></p></cell>
+                        <cell><p><m>1</m></p></cell>
+                        <cell><p><m>(1,\infty)</m></p></cell>
+                    </row>
+                    <row bottom="minor">
+                        <cell><p><m>f''</m></p></cell>
+                        <cell><p><m>\ominus</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>\oplus</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>\ominus</m></p></cell>
+                    </row>
+                    <row>
+                        <cell><p><m>f</m></p></cell>
+                        <cell><p><m>\frown</m></p></cell>
+                        <cell><p><m>(-1, \ln(2))</m></p></cell>
+                        <cell><p><m>\smile</m></p></cell>
+                        <cell><p><m>(1 ,\ln(2))</m></p></cell>
+                        <cell><p><m>\frown</m></p></cell>
+                    </row>
+                    <row bottom="medium">
+                        <cell><p></p></cell>
+                        <cell><p>concave down</p></cell>
+                        <cell><p>inflection point</p></cell>
+                        <cell><p>concave up</p></cell>
+                        <cell><p>inflection point</p></cell>
+                        <cell><p>concave down</p></cell>
+                    </row>
+                </tabular>
+            </solution>
         </task>
         <task>
             <statement>
@@ -46,6 +147,54 @@
                     <m>f(x) = e^{-x^2}</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp =-2xe^{-x^2}</mrow>
+                        <mrow>f''(x) \amp e^{-x^2}(2x^2-1)</mrow>
+                    </md>
+                    <tabular halign="center" top="medium">
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <row bottom="minor">
+                        <cell><p><m>x</m></p></cell>
+                        <cell><p><m>\left(-\infty, -\frac{1}{\sqrt{2}}\right)</m></p></cell>
+                        <cell><p><m>-\frac{1}{\sqrt{2}}</m></p></cell>
+                        <cell><p><m>\left(-\frac{1}{\sqrt{2}},\frac{1}{\sqrt{2}}\right)</m></p></cell>
+                        <cell><p><m>\frac{1}{\sqrt{2}}</m></p></cell>
+                        <cell><p><m>\left(\frac{1}{\sqrt{2}},\infty\right)</m></p></cell>
+                    </row>
+                    <row bottom="minor">
+                        <cell><p><m>f''</m></p></cell>
+                        <cell><p><m>\oplus</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>\ominus</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>\oplus</m></p></cell>
+                    </row>
+                    <row>
+                        <cell><p><m>f</m></p></cell>
+                        <cell><p><m>\smile</m></p></cell>
+                        <cell><p><m>\left(-\frac{1}{\sqrt{2}}, \frac{1}{\sqrt{e}}\right)</m></p></cell>
+                        <cell><p><m>\frown</m></p></cell>
+                        <cell><p><m>\left(\frac{1}{\sqrt{2}} ,\frac{1}{\sqrt{e}}\right)</m></p></cell>
+                        <cell><p><m>\smile</m></p></cell>
+                    </row>
+                    <row bottom="medium">
+                        <cell><p></p></cell>
+                        <cell><p>concave up</p></cell>
+                        <cell><p>inflection point</p></cell>
+                        <cell><p>concave down</p></cell>
+                        <cell><p>inflection point</p></cell>
+                        <cell><p>concave up</p></cell>
+                    </row>
+                </tabular>
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -53,6 +202,55 @@
                     <m>f(x) = 1-2x+\dfrac{x^{5}}{20}-\dfrac{x^{4}}{12}</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp = -2+\frac{x^4}{4}-\frac{x^3}{3}</mrow>
+                        <mrow>f''(x) \amp = x^3-x^2</mrow>
+                        <mrow> \amp = x^2(x-1)</mrow>
+                    </md>
+                </p>
+                <tabular halign="center" top="medium">
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <row bottom="minor">
+                        <cell><p><m>x</m></p></cell>
+                        <cell><p><m>(-\infty, 0)</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>(0,1)</m></p></cell>
+                        <cell><p><m>1</m></p></cell>
+                        <cell><p><m>(1,\infty)</m></p></cell>
+                    </row>
+                    <row bottom="minor">
+                        <cell><p><m>f''</m></p></cell>
+                        <cell><p><m>\ominus</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>\ominus</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>\oplus</m></p></cell>
+                    </row>
+                    <row>
+                        <cell><p><m>f</m></p></cell>
+                        <cell><p><m>\frown</m></p></cell>
+                        <cell><p><m>(0, 1)</m></p></cell>
+                        <cell><p><m>\frown</m></p></cell>
+                        <cell><p><m>\left(1 ,-\frac{31}{30}\right)</m></p></cell>
+                        <cell><p><m>\smile</m></p></cell>
+                    </row>
+                    <row bottom="medium">
+                        <cell><p></p></cell>
+                        <cell><p>concave down</p></cell>
+                        <cell><p></p></cell>
+                        <cell><p>concave down</p></cell>
+                        <cell><p>inflection point</p></cell>
+                        <cell><p>concave up</p></cell>
+                    </row>
+                </tabular>
+            </solution>
         </task>
         <task>
             <statement>
@@ -60,6 +258,49 @@
                     <m>f(x) = \dfrac{4x^{5/2}}{15}-x^2</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp = \frac{3x^{3/2}}{2} - 2x</mrow>
+                        <mrow>f''(x) \amp = \sqrt{x} - 2</mrow>
+                    </md>
+                </p>
+                <tabular halign="center" top="medium">
+                    <col width="20%" top="medium"/>
+                    <col width="20%" top="medium"/>
+                    <col width="20%" top="medium"/>
+                    <col width="20%" top="medium"/>
+                    <col width="20%" top="medium"/>
+                    <row bottom="minor">
+                        <cell><p><m>x</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>(0, 4)</m></p></cell>
+                        <cell><p><m>4</m></p></cell>
+                        <cell><p><m>(4,\infty)</m></p></cell>
+                    </row>
+                    <row bottom="minor">
+                        <cell><p><m>f''</m></p></cell>
+                        <cell><p>doesn't exist</p></cell>
+                        <cell><p><m>\ominus</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>\oplus</m></p></cell>
+                    </row>
+                    <row>
+                        <cell><p><m>f</m></p></cell>
+                        <cell><p><m>(0,0)</m></p></cell>
+                        <cell><p><m>\frown</m></p></cell>
+                        <cell><p><m>(-1, \ln(2))</m></p></cell>
+                        <cell><p><m>\smile</m></p></cell>
+                    </row>
+                    <row bottom="medium">
+                        <cell><p></p></cell>
+                        <cell><p></p></cell>
+                        <cell><p>concave down</p></cell>
+                        <cell><p>inflection point</p></cell>
+                        <cell><p>concave up</p></cell>
+                    </row>
+                </tabular>
+            </solution>
         </task>
         <task>
             <statement>
@@ -67,6 +308,54 @@
                     <m>f(x) = 5\cos(x)-2x+1</m> on <m>(0, 2\pi)</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp =-5\sin(x)-2</mrow>
+                        <mrow>f''(x) \amp = -5\cos(x)</mrow>
+                    </md>
+                </p>
+                <tabular halign="center" top="medium">
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <row bottom="minor">
+                        <cell><p><m>x</m></p></cell>
+                        <cell><p><m>\left(0, \frac{\pi}{2}\right)</m></p></cell>
+                        <cell><p><m>\frac{\pi}{2}</m></p></cell>
+                        <cell><p><m>\left(\frac{\pi}{2},\frac{3\pi}{2}\right)</m></p></cell>
+                        <cell><p><m>\frac{3\pi}{2}</m></p></cell>
+                        <cell><p><m>\left(\frac{3\pi}{2},2\pi\right)</m></p></cell>
+                    </row>
+                    <row bottom="minor">
+                        <cell><p><m>f''</m></p></cell>
+                        <cell><p><m>\ominus</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>\oplus</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>\ominus</m></p></cell>
+                    </row>
+                    <row>
+                        <cell><p><m>f</m></p></cell>
+                        <cell><p><m>\frown</m></p></cell>
+                        <cell><p><m>\left(\frac{\pi}{2}, 1-\pi\right)</m></p></cell>
+                        <cell><p><m>\smile</m></p></cell>
+                        <cell><p><m>\left(\frac{3\pi}{2} ,1-3\pi\right)</m></p></cell>
+                        <cell><p><m>\frown</m></p></cell>
+                    </row>
+                    <row bottom="medium">
+                        <cell><p></p></cell>
+                        <cell><p>concave down</p></cell>
+                        <cell><p>inflection point</p></cell>
+                        <cell><p>concave up</p></cell>
+                        <cell><p>inflection point</p></cell>
+                        <cell><p>concave down</p></cell>
+                    </row>
+                </tabular>
+            </solution>
         </task>
         <task>
             <statement>
@@ -74,6 +363,59 @@
                     <m>f(x) = x^2e^x</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp = 2xe^x + x^2e^x</mrow>
+                        <mrow>f''(x) \amp = 2e^x+4xe^x+x^2e^x</mrow>
+                        <mrow> \amp = e^x(x^2+4x+2)</mrow>
+                    </md>
+                    To save space, we'll call <m>x_1 = -2-\sqrt{2}</m> and <m>x_2 = -2+\sqrt{2}</m>
+                </p>
+                <tabular halign="center" top="medium">
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <row bottom="minor">
+                        <cell><p><m>x</m></p></cell>
+                        <cell><p><m>\left(-\infty, x_1 \right)</m></p></cell>
+                        <cell><p><m>x_1</m></p></cell>
+                        <cell><p><m>\left(x_1, x_2\right)</m></p></cell>
+                        <cell><p><m>x_2</m></p></cell>
+                        <cell><p><m>\left(x_2,\infty\right)</m></p></cell>
+                    </row>
+                    <row bottom="minor">
+                        <cell><p><m>f''</m></p></cell>
+                        <cell><p><m>\oplus</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>\ominus</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>\oplus</m></p></cell>
+                    </row>
+                    <row>
+                        <cell><p><m>f</m></p></cell>
+                        <cell><p><m>\smile</m></p></cell>
+                        <cell><p></p></cell>
+                        <cell><p><m>\frown</m></p></cell>
+                        <cell><p></p></cell>
+                        <cell><p><m>\smile</m></p></cell>
+                    </row>
+                    <row bottom="medium">
+                        <cell><p></p></cell>
+                        <cell><p>concave up</p></cell>
+                        <cell><p>inflection point</p></cell>
+                        <cell><p>concave down</p></cell>
+                        <cell><p>inflection point</p></cell>
+                        <cell><p>concave up</p></cell>
+                    </row>
+                </tabular>
+                <p>
+                    The inflection points are <m>\left(-2-\sqrt{2}, (-2 - \sqrt{2})^2 e^{-2-\sqrt{2}}\right)</m> and <m>\left(-2+\sqrt{2}, (-2 + \sqrt{2})^2 e^{-2+\sqrt{2}}\right)</m>.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -81,6 +423,44 @@
                     <m>f(x) = \tan^{-1}(x)</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp = \frac{1}{x^2+1}</mrow>
+                        <mrow>f''(x) \amp = -\frac{2x}{(x^2+1)^2}</mrow>
+                    </md>
+                </p>
+                <tabular halign="center" top="medium">
+                    <col width="25%" top="medium"/>
+                    <col width="25%" top="medium"/>
+                    <col width="25%" top="medium"/>
+                    <col width="25%" top="medium"/>
+                    <row bottom="minor">
+                        <cell><p><m>x</m></p></cell>
+                        <cell><p><m>(-\infty, 0)</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>(0,\infty)</m></p></cell>
+                    </row>
+                    <row bottom="minor">
+                        <cell><p><m>f''</m></p></cell>
+                        <cell><p><m>\oplus</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>\ominus</m></p></cell>
+                    </row>
+                    <row>
+                        <cell><p><m>f</m></p></cell>
+                        <cell><p><m>\smile</m></p></cell>
+                        <cell><p><m>(0, 0)</m></p></cell>
+                        <cell><p><m>\frown</m></p></cell>
+                    </row>
+                    <row bottom="medium">
+                        <cell><p></p></cell>
+                        <cell><p>concave up</p></cell>
+                        <cell><p>inflection point</p></cell>
+                        <cell><p>concave down</p></cell>
+                    </row>
+                </tabular>
+            </solution>
         </task>
         <task>
             <statement>
@@ -88,6 +468,55 @@
                     <m>f(x) = \dfrac{1}{(x-1)(x-2)}</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp = \frac{3-2x}{(x-1)^2(x-2)^2}</mrow>
+                        <mrow>f''(x) \amp = \frac{6x^2-18x+14}{(x-1)^3(x-2)^2}</mrow>
+                    </md>
+                    Note that <m>f''(x) \neq 0</m>, but we still have vertical asymptotes at <m>x=1</m> and <m>x=2</m>.
+                </p>
+                <tabular halign="center" top="medium">
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <row bottom="minor">
+                        <cell><p><m>x</m></p></cell>
+                        <cell><p><m>\left(-\infty, 1 \right)</m></p></cell>
+                        <cell><p><m>1</m></p></cell>
+                        <cell><p><m>\left(1, 2\right)</m></p></cell>
+                        <cell><p><m>2</m></p></cell>
+                        <cell><p><m>\left(2,\infty\right)</m></p></cell>
+                    </row>
+                    <row bottom="minor">
+                        <cell><p><m>f''</m></p></cell>
+                        <cell><p><m>\oplus</m></p></cell>
+                        <cell><p><m>\va</m></p></cell>
+                        <cell><p><m>\ominus</m></p></cell>
+                        <cell><p><m>\va</m></p></cell>
+                        <cell><p><m>\oplus</m></p></cell>
+                    </row>
+                    <row>
+                        <cell><p><m>f</m></p></cell>
+                        <cell><p><m>\smile</m></p></cell>
+                        <cell><p><m>\va</m></p></cell>
+                        <cell><p><m>\frown</m></p></cell>
+                        <cell><p><m>\va</m></p></cell>
+                        <cell><p><m>\smile</m></p></cell>
+                    </row>
+                    <row bottom="medium">
+                        <cell><p></p></cell>
+                        <cell><p>concave up</p></cell>
+                        <cell><p>asymptote</p></cell>
+                        <cell><p>concave down</p></cell>
+                        <cell><p>asymptote</p></cell>
+                        <cell><p>concave up</p></cell>
+                    </row>
+                </tabular>
+            </solution>
         </task>
         <task>
             <statement>
@@ -95,7 +524,62 @@
                     <m>f(x) = 2x^4+x</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp = 8x^3+1</mrow>
+                        <mrow>f''(x) \amp = 24x^2</mrow>
+                    </md>
+                </p>
+                <tabular halign="center" top="medium">
+                    <col width="25%" top="medium"/>
+                    <col width="25%" top="medium"/>
+                    <col width="25%" top="medium"/>
+                    <col width="25%" top="medium"/>
+                    <row bottom="minor">
+                        <cell><p><m>x</m></p></cell>
+                        <cell><p><m>(-\infty, 0)</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>(0,\infty)</m></p></cell>
+                    </row>
+                    <row bottom="minor">
+                        <cell><p><m>f''</m></p></cell>
+                        <cell><p><m>\oplus</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>\oplus</m></p></cell>
+                    </row>
+                    <row>
+                        <cell><p><m>f</m></p></cell>
+                        <cell><p><m>\smile</m></p></cell>
+                        <cell><p><m>(0, 0)</m></p></cell>
+                        <cell><p><m>\smile</m></p></cell>
+                    </row>
+                    <row bottom="medium">
+                        <cell><p></p></cell>
+                        <cell><p>concave up</p></cell>
+                        <cell><p></p></cell>
+                        <cell><p>concave up</p></cell>
+                    </row>
+                </tabular>
+            </solution>
         </task>
+    </exercise>
+    <exercise>  
+        <statement>
+            <p>
+                Consider the function:
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/Concavity-Table.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
     <exercise>
         <introduction>
@@ -109,6 +593,18 @@
                     <m>f(x) = 2x^4+x</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp = 8x^3+1</mrow>
+                        <mrow>0 \amp = 8x^3+1</mrow>
+                        <mrow>x \amp = -\frac{1}{2}</mrow>
+                        <mrow>f''(x) \amp = 24x^2</mrow>
+                        <mrow>f''\left(-\frac{1}{2}\right) \amp \gt 0</mrow>
+                    </md>
+                    So the function <m>f</m> has a local minimum at <m>x=\frac{1}{2}</m>.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -116,6 +612,19 @@
                     <m>f(x) = \dfrac{4}{x} + 3x</m> on <m>(0,\infty)</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp = -\frac{4}{x^2} + 3</mrow>
+                        <mrow>0 \amp = -\frac{4}{x^2}+3</mrow>
+                        <mrow>x^2 \amp = \frac{4}{3}</mrow>
+                        <mrow>x \amp = \frac{2}{\sqrt{3}}</mrow>
+                        <mrow>f''(x) \amp = \frac{8}{x^3}</mrow>
+                        <mrow> f''\left(\frac{2}{\sqrt{3}}\right) \amp \gt 0 </mrow>
+                    </md>
+                    So the function <m>f</m> has a local minimum at <m>x=\frac{2}{\sqrt{3}}</m>.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -123,6 +632,18 @@
                     <m>f(x) = (x-1)e^x</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp = xe^x</mrow>
+                        <mrow>0 \amp = xe^x</mrow>
+                        <mrow>x \amp = 0</mrow>
+                        <mrow>f''(x) \amp = xe^x+e^x</mrow>
+                        <mrow>f''(0) \amp \gt 0</mrow>
+                    </md>
+                    So the function <m>f</m> has a local minimum at <m>x=0</m>.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -130,6 +651,19 @@
                     <m>f(x) = \sqrt{x^3} - x</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp = \frac{3\sqrt{x}}{2} - 1</mrow>
+                        <mrow>0 \amp = \frac{3\sqrt{x}}{2} - 1</mrow>
+                        <mrow>\sqrt{x} \amp = \frac{2}{3}</mrow>
+                        <mrow>x \amp = \frac{4}{9}</mrow>
+                        <mrow>f''(x) \amp = \frac{3}{4\sqrt{x}}</mrow>
+                        <mrow>f''\left( \frac{4}{9} \right) \amp \gt 0</mrow>
+                    </md>
+                    So the function <m>f</m> has a local minimum at <m>x=\frac{4}{9}</m>.
+                </p>
+            </solution>
         </task>
     </exercise>
     <exercise>
@@ -199,6 +733,11 @@
                     Where is the function <m>f(x)</m> concave up?
                 </p>
             </statement>
+            <hint>
+                <p>
+                    Where is the graph of <m>f'(x)</m> increasing?
+                </p>
+            </hint>
         </task>
         <task>
             <statement>
@@ -206,6 +745,11 @@
                     Where is the function <m>f(x)</m> concave down?
                 </p>
             </statement>
+            <hint>
+                <p>
+                    Where is the graph of <m>f'(x)</m> decreasing?
+                </p>
+            </hint>
         </task>
         <task>
             <statement>
@@ -213,6 +757,11 @@
                     Where are the inflection points of <m>f(x)</m>? What do they correspond with on the graph of <m>f'(x)</m>? Explain.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    The inflection points are located at <m>x=b</m>, <m>x=d</m>, and <m>x=f</m>. They correspond with local max/mins of <m>f'(x)</m>.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -220,6 +769,11 @@
                     Explain whether <m>x=a</m> is the location of a local max of <m>f(x)</m>, a local min of <m>f(x)</m>, or neither. Reference both the First and Second Derivative Test.
                 </p>
             </statement>
+            <hint>
+                <p>
+                    Note that <m>f'</m> changes from negative to positive as <m>x</m> passes through <m>x=a</m>. Note also that <m>f'</m> is increasing through <m>x=a</m>.
+                </p>
+            </hint>
         </task>
         <task>
             <statement>
@@ -227,6 +781,11 @@
                      Where are the other local maximums/minimums of <m>f(x)</m>?
                 </p>
             </statement>
+            <solution>
+                <p>
+                    There are local minimums of <m>f</m> at <m>x=a</m> and <m>x=e</m>, and there are local maximums at <m>x=c</m> and <m>x=g</m>.
+                </p>
+            </solution>
         </task>
     </exercise>
     <exercise>
@@ -247,6 +806,11 @@
                     Where is the function <m>g(x)</m> concave up?
                 </p>
             </statement>
+            <hint>
+                <p>
+                    Where is <m>g''(x)</m> positive?
+                </p>
+            </hint>
         </task>
         <task>
             <statement>
@@ -254,6 +818,11 @@
                     Where is the function <m>g(x)</m> concave down?
                 </p>
             </statement>
+            <hint>
+                <p>
+                    Where is <m>g''(x)</m> negative?
+                </p>
+            </hint>
         </task>
         <task>
             <statement>
@@ -261,6 +830,11 @@
                     Where are the inflection points of <m>g(x)</m>? What do they correspond with on the graph of <m>g''(x)</m>? Explain.
                 </p>
             </statement>
+            <hint>
+                <p>
+                    These are the zeros where the graph of <m>g''</m> passes through the axis: <m>x=a, c, e, g</m>.
+                </p>
+            </hint>
         </task>
         <task>
             <statement>
@@ -268,6 +842,28 @@
                     If there is some <m>x</m>-value, (call it <m>x_0</m>) with <m>a\lt x_0\lt b</m> where we know that <m>g'(x_0)=0</m>, then what else can we say about this point on the graph of <m>g(x)</m>?
                 </p>
             </statement>
+            <solution>
+                <p>
+                    Since <m>g''(x_0)\gt 0</m>, then we know that the function is concave up, meaning that this would be the location of a local minimum.
+                </p>
+            </solution>
         </task>
+    </exercise>
+    <exercise>
+        <statement>
+            <p>
+                Consider a function <m>f(x)</m>, with the first derivative, <m>f'(x)</m> graphed below.
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/Concavity-Graph.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
 </exercises>

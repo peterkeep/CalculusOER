@@ -1,0 +1,42 @@
+<setup>
+  <selectFromSequence name="p" from="2" to="5" numToSelect="2"/>
+  <selectFromSequence name="c" from="-10" to="10" exclude="0 1" numToSelect="5"/>
+  <function name="s" variable="t">
+    <math simplify>$c[1]/$c[2]*t^($p[1]) + $c[3]/$c[4]t^($p[2]) + $c[5]t</math>
+  </function>
+  <derivative name="v">
+    $s
+  </derivative>
+  <selectFromSequence name="a" from="1" to="4"  numToSelect="1"/>
+  <selectFromSequence name="b" from="-10" to="10"  numToSelect="1"/>
+  <number name="C">
+    $b - $v(a)
+  </number>1
+</setup>
+
+<p>
+  An object moves with a velocity function, <m>v(t) = <math simplify>$v</math></m> on the interval <m>[0, 120]</m>.
+  Find the position function, <m>s(t)</m>, where <m>s($a) = $b</m>.
+</p>
+<p>
+  <mathInput name="posInput" forAnswer="$posAns">
+    <label><m>s(t)=</m></label>
+  </mathInput>
+</p>
+
+<answer name="posAns">
+  <award>
+    <when>
+      $posInput = $s + $C
+    </when>
+  </award>
+</answer>
+
+<setup>
+  <isNumber name="num">$posAns</isNumber>
+</setup>
+
+
+<feedback condition="$num">
+  Careful! Your answer should be a function of <m>t</m>, not a number.
+</feedback>

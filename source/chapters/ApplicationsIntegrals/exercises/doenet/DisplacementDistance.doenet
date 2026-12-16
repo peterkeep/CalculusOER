@@ -1,0 +1,68 @@
+<setup>
+  <select name="sign">
+    -1
+    1
+  </select>
+  <select name="numzeros">1 2</select>
+  <selectFromSequence name="z" numToSelect="$numzeros" from="1" to="9"/>
+  <selectFromSequence name="end" from="max($z)+1" to="10"/>
+  <repeat name="factors" for="$z" valueName="zero" indexName="a">
+    <math>(t-$z[$a])</math>
+  </repeat>
+  <function name="v" variable="t">
+    <math simplify>$sign<product>$factors</product></math>
+  </function>
+</setup>
+
+<p>Consider an object traveling along a straight line path with velocity <m>v(t) = $v</m> on the interval <m>[0,$end]</m>, where <m>t</m> is measured in seconds and <m>v</m> is measured in feet per second.</p>
+
+<p>
+  <mathInput name="disp" forAnswer="$dispAns">
+    <label>Calculate the displacement of the object on the interval.</label>
+  </mathInput>
+  <conditionalContent>
+    <case condition="$numzeros=1">
+      <answer name="dispAns">
+        <award>
+        <when>
+        $disp = $sign $end / 2 ($end - 2 $z[1])
+        </when>
+      </award>
+      </answer>
+    </case>
+    <case condition="$numzeros=2">
+      <answer name="dispAns">
+      <award>
+        <when>
+        $disp = $sign $end / 6 (6$z[1]$z[2] - 3$z[1] $end - 3$z[2] $end + 2($end)^2)
+        </when>
+      </award>
+      </answer>
+    </case>
+  </conditionalContent>
+</p>
+
+<p><mathInput name="dist" forAnswer="$distAns">
+  <label>Calculate the total distance traveled by the object on the interval.</label>
+</mathInput>
+ <conditionalContent>
+    <case condition="$numzeros=1">
+      <answer name="distAns">
+        <award>
+        <when>
+        $dist = $z[1]^2 /2 + |$end^2 / 2 + $z[1]($z[1] - $end) - $z[1]^2 /2|
+        </when>
+      </award>
+      </answer>
+    </case>
+    <case condition="$numzeros=2">
+      <answer name="distAns">
+      <award>
+        <when>
+        $dist = |min($z)^3 / 6 - min($z)^2 max($z) / 2 + min($z) max($z)^2 / 2 - max($z)^3 / 6| + |min($z)^2 max($z)/2 - min($z)^3/6| + |max($z)^3/6 - min($z) max($z)^2 / 2 - max($z) $end^2 / 2 + min($z) max($z) $end - min($z) $end^2 / 2 + $end^3 / 3|
+        </when>
+      </award>
+      </answer>
+    </case>
+  </conditionalContent>
+</p>

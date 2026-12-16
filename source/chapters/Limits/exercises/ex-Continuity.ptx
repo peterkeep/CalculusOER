@@ -1,4 +1,4 @@
-<exercises xml:id="ex-Continuity">
+<exercises xml:id="ex-Continuity" xmlns:xi="http://www.w3.org/2001/XInclude">
     <exercise>
         <p>
             Explain how the definition of continuity (<xref ref="def-ContinuousAtPoint"/>) describes a function being <q>connected to itself</q> at the point.
@@ -124,6 +124,20 @@
         </task>
     </exercise>
     <exercise>
+        <statement>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/Continuity-Point.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
+    </exercise>
+    <exercise>
         <introduction>
             <p>
                 Find the values of <m>a</m> that make the function continuous at the point that is listed. If no such value of <m>a</m> exists, say so and explain why.
@@ -161,6 +175,20 @@
                 </p>
             </solution>
         </task>
+    </exercise>
+    <exercise>
+        <statement>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/Continuity-Value.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
     <exercise>
         <introduction>

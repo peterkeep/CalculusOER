@@ -1,0 +1,114 @@
+<setup>
+  <select name="rule">P Q C</select>
+</setup>
+
+<conditionalContent>
+  <!-- Product Rule -->
+  <case condition="$rule = P">
+    <setup>
+      <selectFromSequence name="p" from="2" to="6"/>
+    <select name="fs" numToSelect="2">
+      sin(x)
+      cos(x)
+      e^x
+      sec(x)
+      tan(x)
+      sqrt(x)
+      cbrt(x)
+      x^$p
+    </select>
+    <selectFromSequence name="c" from="-4" to="7" exclude="0" numToSelect="4"/>
+    <function name="u">($c[1]$fs[1] + $c[2])</function>
+    <function name="v">($c[3]$fs[2] + $c[4])</function>
+    <function name="f">$u * $v</function>
+    <derivative name="df">$f</derivative>
+    </setup>
+
+    <p>
+      Consider the function:
+      <me><math>f(x)=$u*$v</math></me>
+      
+      Find the derivative, <m>f'(x)</m>.
+    </p>
+
+    <mathInput name="dfCheck" forAnswer="$submit"><label><m>f'(x) = </m></label></mathInput>
+    
+    <answer name="submit">
+      <award>
+        <when>
+          $dfCheck = <math>$df</math>
+        </when>
+      </award>
+    </answer>
+  </case>
+  <!-- Quotient Rule -->
+  <case condition="$rule = Q">
+    <setup>
+      <selectFromSequence name="p" from="2" to="6" numToSelect="3"/>
+      <select name="fs" numToSelect="2">
+        sin(x)
+        cos(x)
+        e^x
+        x^($p[1])
+        x^($p[2])
+        x^($p[3])
+      </select>
+      <selectFromSequence name="c" from="-4" to="7" exclude="0" numToSelect="4"/>
+      <function name="u">(|$c[1]|$fs[1] + $c[2])</function>
+      <function name="v">(|$c[3]|$fs[2] + $c[4])</function>
+      <function name="f">$u/$v</function>
+      <derivative name="df">$f</derivative>
+    </setup>
+    <p>
+      Consider the function:
+      <me><math>f(x)=$u/$v</math></me>
+      
+      Find the derivative, <m>f'(x)</m>.
+    </p>
+
+    <mathInput name="dfCheck" forAnswer="$submit"><label><m>f'(x) = </m></label></mathInput>
+    
+    <answer name="submit">
+      <award>
+        <when>
+          $dfCheck = <math>$df</math>
+        </when>
+      </award>
+    </answer>
+  </case>
+  <!-- Chain Rule -->
+  <case condition="$rule = C">
+    <setup>
+      <selectFromSequence name="p" from="4" to="6"/>
+      <select name="fs" numToSelect="2">
+        sin(x)
+        cos(x)
+        e^x
+        sec(x)
+        tan(x)
+        sqrt(x)
+        x^$p
+      </select>
+      <selectFromSequence name="c" from="-4" to="7" exclude="0" numToSelect="3"/>
+      <function name="f"><math simplify>|$c[1]|*$$fs[1]($c[2]*$$fs[2]+$c[3])</math></function>
+      <derivative name="df">$f</derivative>
+    </setup>
+
+    <p>
+      Consider the function:
+      <me><math>f(x)=$f</math></me>
+      
+      Find the derivative, <m>f'(x)</m>.
+    </p>
+
+    <mathInput name="dfCheck" forAnswer="$submit"><label><m>f'(x) = </m></label></mathInput>
+    
+    <answer name="submit">
+      <award>
+        <when>
+          $dfCheck = <math>$df</math>
+        </when>
+      </award>
+    </answer>
+  </case>
+</conditionalContent>

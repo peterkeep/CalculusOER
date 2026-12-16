@@ -1,0 +1,63 @@
+<setup>
+  <selectFromSequence name="p" from="-7" to="7" exclude="0" numToSelect="2"/>
+  <selectFromSequence name="c" from="2" to="9" withReplacement numToSelect="3"/>
+  <select name="inv">
+    arcsin(x)
+    arccos(x)
+    arctan(x)
+    arccot(x)
+    arcsec(x)
+    arccsc(x)
+    ln(x)
+    ln(x)
+    ln(x)
+  </select>
+  <function name="f">
+    <math simplify>$c[1] x^($p[1]) + $c[2] $inv + $c[3] x^($p[2])</math>
+  </function>
+  <derivative name="df">
+    $f
+  </derivative>
+  <text name="invText">
+    <conditionalContent>
+      <case condition="$inv = arcsin(x)">
+        \sin^{-1}(x)
+      </case>
+      <case condition="$inv = arccos(x)">
+        \cos^{-1}(x)
+      </case>
+      <case condition="$inv = arctan(x)">
+        \tan^{-1}(x)
+      </case>
+      <case condition="$inv = arccot(x)">
+        \cot^{-1}(x)
+      </case>
+      <case condition="$inv = arcsec(x)">
+        \sec^{-1}(x)
+      </case>
+      <case condition="$inv = arccsc(x)">
+        \csc^{-1}(x)
+      </case>
+      <else>
+        \ln(x)
+      </else>
+    </conditionalContent>
+  </text>
+</setup>
+
+<p>
+  <me>f(x) = <math simplify>$c[1] x^($p[1])</math> + $c[2]$invText + <math simplify>$c[3] x^($p[2])</math>.</me>
+</p>
+<p>Find the derivative, <m>f'(x)</m>.</p>
+
+<mathInput name="dfCheck" forAnswer="$submit">
+  <label><m>f'(x) = </m></label>
+</mathInput>
+
+<answer name="submit">
+  <award>
+    <when>
+      $dfCheck = $df
+    </when>
+  </award>
+</answer>

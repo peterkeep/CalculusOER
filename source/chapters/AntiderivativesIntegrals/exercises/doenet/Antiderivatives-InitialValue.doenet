@@ -1,0 +1,32 @@
+<setup>
+  <selectFromSequence name="p" from="2" to="5" numToSelect="2"/>
+  <selectFromSequence name="c" from="-10" to="10" exclude="0 1" numToSelect="5"/>
+  <function name="f">
+    <math simplify>$c[1]/$c[2]*x^($p[1]) + $c[3]/$c[4]x^($p[2]) + $c[5]x</math>
+  </function>
+  <derivative name="df">
+    $f
+  </derivative>
+  <selectFromSequence name="a" from="-2" to="3"  exclude="0" numToSelect="1"/>
+  <selectFromSequence name="b" from="-10" to="10"  numToSelect="1"/>
+  <number name="C">
+    $b - $f(a)
+  </number>
+</setup>
+
+<p>
+  <me><math simplify>f(x) = $df</math></me>
+</p>
+<p>
+  <mathInput name="dfAns" forAnswer="$dfSubmit">
+    <label>Find the antiderivative, <m>F(x)</m>, where <m>F($a) = $b</m>.</label>
+  </mathInput>
+</p>
+
+<answer name="dfSubmit">
+  <award>
+    <when>
+      $dfAns = $f + $C
+    </when>
+  </award>
+</answer>

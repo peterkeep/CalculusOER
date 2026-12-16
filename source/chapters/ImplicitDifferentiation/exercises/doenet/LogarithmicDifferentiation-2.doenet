@@ -1,0 +1,49 @@
+<setup>
+  <selectFromSequence name="c" from="1" to="3" step="1" numToSelect="2"/>
+  <selectFromSequence name="k" from="-5" to="5" step="1" numToSelect="2"/>
+  <select name="exp">
+    sin(x)
+    cos(x)
+    ($c[2] x + $k[2])
+  </select>
+  <function name="f">
+    ($c[1] x + $k[1])^($exp)
+  </function>
+  <derivative name="dy">$f</derivative>
+</setup>
+
+<p>
+  Consider the function,
+  <m>
+    y = <math simplify>$f</math>
+  </m>,
+  defined for <m>x \geq <math simplify> - $k[1]/$c[1]</math></m>.
+</p>
+<p>
+  Find the derivative, <m>y'</m> or <m>\frac{dy}{dx}</m>.
+</p>
+
+<hint>
+  <title>Hint: show work</title>
+  <p>
+    Try using logarithms to re-write this function into a friendlier, implicitly defined, curve.
+  </p>
+  <mathInput name="fLog"><label><m>\ln(y) = </m></label></mathInput>
+  <feedback 
+    condition="$fLog =$exp ln( $c[1] x + $k[1])">
+    Good! Now you should be able to differentiate the right side using the product rule. Don't forget to solve for <m>y'</m> or <m>\frac{dy}{dx}</m> when you're done!
+  </feedback>
+</hint>
+
+
+<mathInput name="dyCheck" forAnswer="$submit">
+  <label><m>\dfrac{dy}{dx} = </m></label>
+</mathInput>
+
+<answer name="submit">
+  <award>
+    <when>
+      $dyCheck = $dy  
+    </when>
+  </award>
+</answer>

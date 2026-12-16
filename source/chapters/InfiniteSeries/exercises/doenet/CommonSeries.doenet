@@ -1,0 +1,131 @@
+<setup>
+  <select name="type">
+    g
+    p
+  </select>
+  <!-- Construct the p-series -->
+  <selectFromSequence name="pNum" from="1" to="10"/>
+  <selectPrimeNumbers name="pDenom"  from="1" to="10"/>
+  <number name="p">
+    $pNum/$pDenom
+  </number>
+  <boolean name="pInt">
+    <integer>$p</integer> = $p
+  </boolean>
+  <conditionalContent name="pSeries">
+    <case condition="$p=1">
+      <me>
+        \sum_{k=1}^\infty \frac{1}{k}
+      </me>
+    </case>
+    <case condition="$pInt">
+        <me>
+          \sum_{k=1}^\infty \frac{1}{k^{$p}}
+        </me>
+    </case>
+    <case condition="!$pInt">
+        <me>
+          \sum_{k=1}^\infty \frac{1}{k^{$pNum/$pDenom}}
+        </me>
+    </case>
+  </conditionalContent>
+  <!-- Construct the geometric series -->
+  <selectFromSequence name="rNum" from="-1" to="2" exclude="0 1"/>
+  <selectPrimeNumbers name="rDenom" from="3" to="10"/>
+  <selectFromSequence name="c" from="0" to="2" numToSelect="2"/>
+  <select name="k">-1 1</select>
+  <number name="b">$rDenom + $k</number>
+  <number name="r">$rNum/$rDenom</number>
+  <number name="a">
+    $rNum^(1+$c[1]) / ($b * $rDenom^(1+$c[2]))
+  </number>
+  <me name="geoSeries">
+    \sum_{k=1}^\infty \frac{($rNum)^{<math simplify>k+$c[1]</math>}}{($b)($rDenom)^{<math simplify>k+$c[2]</math>}}
+  </me>
+  <conditionalContent name="seriesDisplay">
+    <case condition="$type = p">
+      $pSeries
+    </case>
+    <case condition="$type = g">
+      $geoSeries
+    </case>
+  </conditionalContent>
+</setup>
+
+<p>
+$seriesDisplay
+
+  <choiceInput name="pGeo">
+    <label>Select the most appropriate answer from below:</label>
+    <choice name="pSelect">This is a <m>p</m>-series, with <mathInput name="pAns" disabled="!$pGeo.selectedIndex = 1"><label><m>p=</m></label></mathInput>.</choice>
+    <choice name="geoSelect">This is a geometric series, with <mathInput name="rAns" disabled="!$pGeo.selectedIndex = 2"><label><m>r=</m></label></mathInput>.</choice>
+  </choiceInput>
+</p>
+
+<conditionalContent>
+  <case condition="$type=p">
+    <answer name="seriesTypeAns">
+      <award>
+        <when>
+          $pGeo.selectedIndex = 1 and $pAns = $p
+        </when>
+      </award>
+    </answer>
+  </case>
+  <case condition="$type=g">
+    <answer name="seriesTypeAns">
+      <award>
+        <when>
+          $pGeo.selectedIndex = 2 and $rAns = $r
+        </when>
+      </award>
+    </answer>
+  </case>
+</conditionalContent>
+
+
+<choiceInput name="convergeDiverge">
+  <label>Based on this, we know that:</label>
+  <choice>This series converges, but we don't know what it converges to.</choice>
+  <choice><mathInput name="convergeTo" disabled="!$convergeDiverge.selectedIndex = 2"><label>This series converges to </label></mathInput>.</choice>
+  <choice>This series diverges.</choice>
+</choiceInput>
+
+<conditionalContent>
+  <case condition="$type=p and $p>1">
+    <answer name="seriesConvAns">
+      <award>
+        <when>
+          $convergeDiverge.selectedIndex = 1
+        </when>
+      </award>
+    </answer>
+  </case>
+  <case condition="$type=p and $p<=1">
+    <answer name="seriesConvAns">
+      <award>
+        <when>
+          $convergeDiverge.selectedIndex = 3
+        </when>
+      </award>
+    </answer>
+  </case>
+  <case condition="$type=g and abs($r)<1">
+    <answer name="seriesConvAns">
+      <award>
+        <when>
+          $convergeDiverge.selectedIndex = 2 and $convergeTo = $a/(1-$r)
+        </when>
+      </award>
+    </answer>
+  </case>
+  <case condition="$type=g and abs($r)>1">
+    <answer name="seriesConvAns">
+      <award>
+        <when>
+          $convergeDiverge.selectedIndex = 3
+        </when>
+      </award>
+    </answer>
+  </case>
+</conditionalContent>
