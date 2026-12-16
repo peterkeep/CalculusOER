@@ -11,6 +11,11 @@
                     <m>a_k \lt \frac{1}{k^2}</m>  for all <m>k</m> .
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <m>\sum a_k</m> converges.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -18,6 +23,11 @@
                     <m>a_k \gt \frac{1}{k^2}</m>  for all <m>k</m> .
                 </p>
             </statement>
+            <solution>
+                <p>
+                    The comparison test is inconclusive.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -25,13 +35,20 @@
                     <m>a_k \lt \frac{1}{k}</m>  for all <m>k</m> .
                 </p>
             </statement>
+            <solution>
+                <p>
+                    The comparison test is inconclusive.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
                 <p>
-                    <m>a_k \gt \frac{1}{k}</m>  for all <m>k</m> .
+                    <m>a_k \gt \frac{1}{k}</m> for all <m>k</m> .
                 </p>
             </statement>
+            <solution>
+                <m>\sum a_k</m> diverges.
         </task>
         <task>
             <statement>
@@ -39,6 +56,11 @@
                     <m>a_k \lt 1</m>  for all <m>k</m> .
                 </p>
             </statement>
+            <solution>
+                <p>
+                    The comparison test is inconclusive.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -46,6 +68,11 @@
                     <m>a_k \gt 1</m>  for all <m>k</m> .
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <m>\sum a_k</m> diverges.
+                </p>
+            </solution>
         </task>
     </exercise>
     <exercise>
@@ -60,20 +87,35 @@
                     <m>\displaystyle \sum_{k=1}^\infty \left(\frac{1}{\sqrt{k^3+1}}\right)</m>  compared with <m>\displaystyle \sum_{k=1}^\infty \left(\frac{1}{k^{3/2}}\right)</m> 
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <m> \dfrac{1}{\sqrt{k^3+1}} \lt \dfrac{1}{k^{3/2}}</m> for <m>k\geq 1</m>.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
                 <p>
-                    <m>\displaystyle \sum_{k=1}^\infty \left(\frac{1}{k^24^k}\right)</m>  compared with <m>\displaystyle \sum_{k=1}^\infty \left( \frac{1}{4^k} \right)</m> 
+                    <m>\displaystyle \sum_{k=1}^\infty \left(\frac{1}{k^2 4^k}\right)</m>  compared with <m>\displaystyle \sum_{k=1}^\infty \left( \frac{1}{4^k} \right)</m> 
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <m>\dfrac{1}{k^2 4^k} \lt \dfrac{1}{4^k}</m> for <m>k\gt 1</m>
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
                 <p>
-                    <m>\displaystyle \sum_{k=2}^\infty \left(\frac{k+1}{(k-1)^2}\right)</m>  compared with <m>\displaystyle \sum_{k=2}^\infty\left(\frac{1}{k}\right)</m> 
+                    <m>\displaystyle \sum_{k=2}^\infty \left(\frac{k+1}{(k-1)^2}\right)</m>  compared with <m>\displaystyle \sum_{k=2}^\infty\left(\frac{1}{k^2}\right)</m> 
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <m>\dfrac{k+1}{(k-1)^2} \gt \frac{1}{k^2}</m> for <m>k\geq 2</m>.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -81,6 +123,11 @@
                     <m>\displaystyle \sum_{k=1}^\infty \left(\frac{1}{k!}\right)</m>  compared with <m>\displaystyle \sum_{k=1}^\infty \left( \frac{1}{k^2} \right)</m> 
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <m>\dfrac{1}{k!} \lt \frac{1}{k^2}</m> for <m>k\geq 4</m>.
+                </p>
+            </solution>
         </task>
     </exercise>
     <exercise>
@@ -102,6 +149,16 @@
                     <m>\displaystyle \sum_{k=1}^\infty \left(\frac{1}{\sqrt{k+1}}\right)</m>  compared with <m>\displaystyle \sum_{k=1}^\infty \left(\frac{1}{k^{1/2}}\right)</m> 
                 </p>
             </statement>
+            <solution>
+                <p>
+                    Unfortunately, <m>\dfrac{1}{\sqrt{k+1}} \gt \dfrac{1}{\sqrt{k}}</m> and so the Direct Comparison would fail, since our series is smaller than a diverging series. We'll apply the Limit Comparison Test instead:
+                    <md>
+                        <mrow>\lim_{k\to\infty} \frac{\left(\frac{1}{\sqrt{k+1}}\right)}{\left(\frac{1}{\sqrt{k}}\right)} \amp = \lim_{k\to\infty} \frac{\sqrt{k}}{\sqrt{k+1}}</mrow>
+                        <mrow> \amp = 1</mrow>
+                    </md>
+                    Since <m>\displaystyle \sum_{k=1}^\infty \frac{1}{k^{1/2}}</m> is a diverging <m>p</m>-series, we know that <m>\displaystyle \sum_{k=1}^\infty \left(\frac{1}{\sqrt{k+1}}\right)</m> diverges as well.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
