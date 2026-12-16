@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-0 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+</style>
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@doenet/standalone@latest/style.css">
+<script onload="onLoad()" type="module" src="https://cdn.jsdelivr.net/npm/@doenet/standalone@latest/doenet-standalone.js"></script><script>function onLoad() {window.renderDoenetViewerToContainer(document.querySelector(".doenetml-applet"))}</script>
+</head>
+<body class="ptx-content ignore-math">
+<div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N} \newcommand{\Z}{\mathbb Z} \newcommand{\Q}{\mathbb Q} \newcommand{\R}{\mathbb R} 
+\newcommand{\ddx}[1]{\frac{d}{dx}\left(#1\right)}
+\newcommand{\Ddx}[1]{\dfrac{d}{dx}\left(#1\right)}
+\newcommand{\dd}[2]{\frac{d#1}{d#2}}
+\newcommand{\Dd}[2]{\dfrac{d#1}{d#2}}
+\newcommand{\dydx}{\frac{dy}{dx}}
+\newcommand{\Dydx}{\dfrac{dy}{dx}}
+\newcommand{\blank}[1]{\underline{\hspace{#1}}} 
+\newcommand{\dint}{\displaystyle \int}
+\newcommand{\va}{┊}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div style="aspect-ratio: ;"><div class="doenetml-applet" data-doenet-add-virtual-keyboard="false" data-doenet-send-resize-events="true">
+<div class="doenetml-loading" style="text-align:center">
+<p><img src="https://www.doenet.org/Doenet_Logo_Frontpage.png"></p>
+<p>Waiting on the page to load...</p>
+</div>
+<script type="text/doenetml">
+                            <setup>
+  <!-- Direction -->
+  <select name="sign">1 -1</select>
+  <text name="signText">
+    <conditionalContent>
+      <case condition="$sign = 1">
+        positive
+      </case>
+      <case condition="$sign = -1">
+        negative
+      </case>
+    </conditionalContent>
+  </text>
+  <!-- Setup zeros of f''(x) -->
+  <selectFromSequence name="a" from="-6" to="-3"/>
+  <selectFromSequence name="b" from="3" to="6"/>
+  <function name="df">
+    (x^3/3 - ($a+$b)*x^2/2 + $a*$b*x)
+  </function>
+  <number name="shift">
+    ($df.maximumValues[1] + $df.minimumValues[1])/2
+  </number>
+  <number name="yScaleFactor">
+    5 / <max>
+      $df.maximumValues 
+      <math simplify>abs($df.minimumValues)</math>
+    </max>
+  </number>
+  <function name="dfScaled" styleNumber="2">
+    $sign * $yScaleFactor * $df
+  </function>
+  <point name="P" styleNumber="2" displayDecimals="1">
+    ($p, $$dfScaled($p))
+    <constrainTo>
+      $dfScaled
+    </constrainTo>
+    <attractToGrid/>
+  </point>
+  <intervalList name="ints1">
+    (-infinity, $a)
+    ($b, infinity)
+  </intervalList>
+  <intervalList name="ints2">
+    ($a, $b)
+  </intervalList>
+  <numberList name="infCheck">
+    $a $b
+  </numberList>
+  <solveEquations name="zeros">$df = 0</solveEquations>
+</setup>
+
+<slider name="p" from="-10" to="10" step="0.01" initialValue="0"
+  showTicks="false" showValue="false">
+  <label>Move the slider to change the location of the point.</label>
+</slider>
+
+<figure suppressFigureNameInCaption>
+  <caption>Graph of the first derivative, <m>f'(x)</m>.</caption>
+  <graph yMax="6" yMin="-6" identicalAxisScales displayYAxisTicks="false">
+    <shortDescription>
+      A polynomial function with a point displayed.
+    </shortDescription>
+    <description>
+      A third degree polynomial function with a $signText leading coefficient and zeroes at <m>x\approx $zeros.solutions</m>. There is a point displayed at $P.
+    </description>
+    $dfScaled
+    $P
+  </graph>
+</figure>
+
+<p>
+  <ul>
+    <li>
+      <mathInput name="cu" forAnswer="$submit"><label>Find the intervals where <m>f(x)</m> is concave up:</label></mathInput>
+    </li>
+    <li>
+      <mathInput name="cd" forAnswer="$submit"><label>Find the intervals where <m>f(x)</m> is concave down:</label></mathInput>
+    </li>
+    <li>
+      <mathInput name="inf" forAnswer="$submit"><label>Find the <m>x</m>-values for any inflection points of <m>f(x)</m>:</label></mathInput>
+    </li>
+  </ul>
+</p>
+
+<p>(You'll need to write your intervals and <m>x</m>-values in order, from least to greatest. Make sure to write your intervals and <m>x</m>-values with commas between them.)</p>
+
+<answer name="submit">
+  <award matchPartial>
+    <when>
+      <conditionalContent>
+        <case condition="$sign = -1">
+          $cd = $ints1 &&
+          $cu = $ints2 &&
+          $inf = $infCheck
+        </case>
+        <case condition="$sign = 1">
+          $cd = $ints2 &&
+          $cu = $ints1 &&
+          $inf = $infCheck
+        </case>
+      </conditionalContent>
+    </when>
+  </award>
+</answer>
+
+
+                        </script>
+</div></div>
+</body>
+</html>

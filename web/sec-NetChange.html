@@ -165,7 +165,7 @@ eBookConfig.runestone_version = '8.4.6';
 <ul id="ptx-toc-group-sec-IndeterminateForms" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IndeterminateForms.html#subsec-FirstIndeterminateForms" class="internal"><span class="title">A First Introduction to Indeterminate Forms</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IndeterminateForms.html#subsec-WhatIfIndeterminateForms" class="internal"><span class="title">What if There Is No Algebra Trick?</span></a></div></li>
-<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-IndeterminateForms.html#exercises-" class="internal"><span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-IndeterminateForms.html#ex-IndeterminateForms" class="internal"><span class="title">Practice Problems</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-section">
@@ -1406,76 +1406,17 @@ v(t) \amp = \frac{t^4}{10} - t^3 + \frac{27t^2}{10} - \frac{9t}{5}\\
 </article><div class="autopermalink" aria-hidden="true" data-description="Exercise 3"><a tabindex="-1" href="#ex-NetChange-3" title="Copy heading and permalink for Exercise 3" aria-label="Copy heading and permalink for Exercise 3">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ex-NetChange-4"><h3 class="heading"><span class="codenumber">4<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
-<div class="introduction" id="ex-NetChange-4-1">
-<div class="para" id="ex-NetChange-4-1-1">Consider an object with velocity function <span class="process-math">\(v(t)=t^2-4t+2\)</span> on the interval <span class="process-math">\([0,100]\)</span> with the initial position <span class="process-math">\(s(0)=3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-</div>
-<article class="task exercise-like" id="ex-NetChange-4-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
-<div class="para" id="ex-NetChange-4-2-1-1">Determine the position function, <span class="process-math">\(s(t)\text{,}\)</span> for <span class="process-math">\(0\leq t\leq 100\)</span> using the <a href="sec-NetChange.html#thm-FuturePosition" class="xref" data-knowl="./knowl/xref/thm-FuturePosition.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 6.1.8: Future Position of an Object">Future Position of an Object</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-4-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="solutions">
-<details id="ex-NetChange-4-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="solution solution-like knowl__content">
-<div class="para logical" id="ex-NetChange-4-2-2-1">
-<div class="displaymath process-math" id="ex-NetChange-4-2-2-1-1">
-\begin{align*}
-s(t) \amp = s(0) + \int_{x=0}^{x=t} v(x)\;dx \\
-\amp = 3 + \int_{x=0}^{x=t} x^2-4x+2\;dx\\
-\amp = 3 + \left(\frac{x^3}{3}-2x^2+2x\right)|_{x=0}^{x=t}\\
-\amp =\frac{t^3}{3}-2t^2+2t+3 \amp \text{on the interval }[0,100]
-\end{align*}
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-4-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 4.a.1"><a tabindex="-1" href="#ex-NetChange-4-2-2" title="Copy heading and permalink for Solution 4.a.1" aria-label="Copy heading and permalink for Solution 4.a.1">🔗</a></div>
-</div></details>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 4.a"><a tabindex="-1" href="#ex-NetChange-4-2" title="Copy heading and permalink for Task 4.a" aria-label="Copy heading and permalink for Task 4.a">🔗</a></div>
-</article>
-<article class="task exercise-like" id="ex-NetChange-4-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
-<div class="para" id="ex-NetChange-4-3-1-1">Determine the position function, <span class="process-math">\(s(t)\text{,}\)</span> for <span class="process-math">\(0\leq t\leq 100\)</span> using the <a href="sec-IndefiniteIntegrals.html#strat-InitialValueProblems" class="xref" data-knowl="./knowl/xref/strat-InitialValueProblems.html" data-reveal-label="Reveal" data-close-label="Close" title="Assemblage: Solving Initial Value Problems">Solving Initial Value Problems</a> strategy.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-4-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="solutions">
-<details id="ex-NetChange-4-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="solution solution-like knowl__content">
-<div class="para logical" id="ex-NetChange-4-3-2-1">
-<div class="para">We’ll find the family of antiderivatives, of which <span class="process-math">\(s(t)\)</span> is one.</div>
-<div class="displaymath process-math" id="ex-NetChange-4-3-2-1-2">
-\begin{align*}
-\int v(t)\;dt \amp = \int t^2-4t+2 \; dt  \\
-\amp = \frac{t^3}{3}-2t^2+2t + C
-\end{align*}
-</div>
-<div class="para">Now, <span class="process-math">\(s(t)\)</span> is the antiderivative where <span class="process-math">\(s(0)=3\text{.}\)</span>
-</div>
-<div class="displaymath process-math" id="ex-NetChange-4-3-2-1-5">
-\begin{align*}
-3 \amp \frac{0^3}{3}-2(0)^2 + 2(0)+C\\
-3 \amp = C
-\end{align*}
-</div>
-<div class="para">So <span class="process-math">\(s(t) =\dfrac{t^3}{3}-2t^2+2t +3\text{.}\)</span>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-4-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 4.b.1"><a tabindex="-1" href="#ex-NetChange-4-3-2" title="Copy heading and permalink for Solution 4.b.1" aria-label="Copy heading and permalink for Solution 4.b.1">🔗</a></div>
-</div></details>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 4.b"><a tabindex="-1" href="#ex-NetChange-4-3" title="Copy heading and permalink for Task 4.b" aria-label="Copy heading and permalink for Task 4.b">🔗</a></div>
-</article>
-<article class="task exercise-like" id="ex-NetChange-4-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
-<div class="para" id="ex-NetChange-4-4-1-1">Compare the results from both methods. Explain why these are equivalent.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-4-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 4.c"><a tabindex="-1" href="#ex-NetChange-4-4" title="Copy heading and permalink for Task 4.c" aria-label="Copy heading and permalink for Task 4.c">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 4"><a tabindex="-1" href="#ex-NetChange-4" title="Copy heading and permalink for Exercise 4" aria-label="Copy heading and permalink for Exercise 4">🔗</a></div>
+<div class="para" id="ex-NetChange-4-1-1">We’re going to calculate displacement and distance traveled for an object:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> <div class="interactive-iframe-container"><iframe id="ex-NetChange-4-1-2-1-1" style="width:600px; height:600px; display: block; " src="ex-NetChange-4-1-2-1-1-if.html" data-doenet-coordinate="true"></iframe></div>
+<div class="interactive-iframe-container__opener"><a href="ex-NetChange-4-1-2-1-1.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div> <div class="autopermalink" aria-hidden="true" data-description="Exercise 4"><a tabindex="-1" href="#ex-NetChange-4" title="Copy heading and permalink for Exercise 4" aria-label="Copy heading and permalink for Exercise 4">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ex-NetChange-5"><h3 class="heading"><span class="codenumber">5<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
 <div class="introduction" id="ex-NetChange-5-1">
-<div class="para" id="ex-NetChange-5-1-1">Consider an object with an acceleration function <span class="process-math">\(a(t) = t+\sin(2\pi t)\)</span> for <span class="process-math">\(t\geq 0\)</span> with <span class="process-math">\(v(0)=5\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-NetChange-5-1-1">Consider an object with velocity function <span class="process-math">\(v(t)=t^2-4t+2\)</span> on the interval <span class="process-math">\([0,100]\)</span> with the initial position <span class="process-math">\(s(0)=3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 <article class="task exercise-like" id="ex-NetChange-5-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
-<div class="para" id="ex-NetChange-5-2-1-1">Determine the velocity function, <span class="process-math">\(v(t)\text{,}\)</span> for <span class="process-math">\(t\geq 0\)</span> using the <a href="sec-NetChange.html#thm-FuturePosition" class="xref" data-knowl="./knowl/xref/thm-FuturePosition.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 6.1.8: Future Position of an Object">Future Position of an Object</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-5-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-NetChange-5-2-1-1">Determine the position function, <span class="process-math">\(s(t)\text{,}\)</span> for <span class="process-math">\(0\leq t\leq 100\)</span> using the <a href="sec-NetChange.html#thm-FuturePosition" class="xref" data-knowl="./knowl/xref/thm-FuturePosition.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 6.1.8: Future Position of an Object">Future Position of an Object</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-5-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
 <details id="ex-NetChange-5-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
@@ -1483,10 +1424,10 @@ s(t) \amp = s(0) + \int_{x=0}^{x=t} v(x)\;dx \\
 <div class="para logical" id="ex-NetChange-5-2-2-1">
 <div class="displaymath process-math" id="ex-NetChange-5-2-2-1-1">
 \begin{align*}
-a(t) \amp = v(0)+\int_{x=0}^{x=t} a(x)\;dx\\
-\amp = 5 + \int_{x=0}^{x=t} \left(x+\sin(2\pi x)\right)\;dx\\
-\amp = 5 + \left(\frac{x^2}{2} - \frac{\cos(2\pi x)}{2\pi} \right)\bigg|_{x=0}^{x=t}\\
-\amp = \frac{t^2}{2}- \frac{\cos(2\pi t)}{2\pi} + 5 + \frac{1}{2\pi} \amp \text{for } t\geq 0
+s(t) \amp = s(0) + \int_{x=0}^{x=t} v(x)\;dx \\
+\amp = 3 + \int_{x=0}^{x=t} x^2-4x+2\;dx\\
+\amp = 3 + \left(\frac{x^3}{3}-2x^2+2x\right)|_{x=0}^{x=t}\\
+\amp =\frac{t^3}{3}-2t^2+2t+3 \amp \text{on the interval }[0,100]
 \end{align*}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-5-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -1497,27 +1438,28 @@ a(t) \amp = v(0)+\int_{x=0}^{x=t} a(x)\;dx\\
 <div class="autopermalink" aria-hidden="true" data-description="Task 5.a"><a tabindex="-1" href="#ex-NetChange-5-2" title="Copy heading and permalink for Task 5.a" aria-label="Copy heading and permalink for Task 5.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-NetChange-5-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
-<div class="para" id="ex-NetChange-5-3-1-1">Determine the velocity function, <span class="process-math">\(v(t)\text{,}\)</span> for <span class="process-math">\(t\geq 0\)</span> using the <a href="sec-IndefiniteIntegrals.html#strat-InitialValueProblems" class="xref" data-knowl="./knowl/xref/strat-InitialValueProblems.html" data-reveal-label="Reveal" data-close-label="Close" title="Assemblage: Solving Initial Value Problems">Solving Initial Value Problems</a> strategy.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-5-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-NetChange-5-3-1-1">Determine the position function, <span class="process-math">\(s(t)\text{,}\)</span> for <span class="process-math">\(0\leq t\leq 100\)</span> using the <a href="sec-IndefiniteIntegrals.html#strat-InitialValueProblems" class="xref" data-knowl="./knowl/xref/strat-InitialValueProblems.html" data-reveal-label="Reveal" data-close-label="Close" title="Assemblage: Solving Initial Value Problems">Solving Initial Value Problems</a> strategy.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-5-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
 <details id="ex-NetChange-5-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
 <div class="para logical" id="ex-NetChange-5-3-2-1">
-<div class="displaymath process-math" id="ex-NetChange-5-3-2-1-1">
+<div class="para">We’ll find the family of antiderivatives, of which <span class="process-math">\(s(t)\)</span> is one.</div>
+<div class="displaymath process-math" id="ex-NetChange-5-3-2-1-2">
 \begin{align*}
-\int a(t)\;dt \amp = \int t+\sin(2\pi t)\;dt  \\
-\amp  =  \frac{t^2}{2}- \frac{\cos(2\pi t)}{2\pi} +C 
+\int v(t)\;dt \amp = \int t^2-4t+2 \; dt  \\
+\amp = \frac{t^3}{3}-2t^2+2t + C
 \end{align*}
 </div>
-<div class="para">We know that <span class="process-math">\(v(t)\)</span> is one of these antiderivatives, so we can use <span class="process-math">\(v(0)=5\)</span> to solve for <span class="process-math">\(C\text{.}\)</span>
+<div class="para">Now, <span class="process-math">\(s(t)\)</span> is the antiderivative where <span class="process-math">\(s(0)=3\text{.}\)</span>
 </div>
 <div class="displaymath process-math" id="ex-NetChange-5-3-2-1-5">
 \begin{align*}
-5 \amp = \frac{0^2}{2}-\frac{\cos(0)}{2\pi} + C \\
-5 + \frac{1}{2\pi} \amp = C
+3 \amp \frac{0^3}{3}-2(0)^2 + 2(0)+C\\
+3 \amp = C
 \end{align*}
 </div>
-<div class="para">So <span class="process-math">\(v(t)=\dfrac{t^2}{2}- \dfrac{\cos(2\pi t)}{2\pi} + 5 + \dfrac{1}{2\pi}\)</span> for <span class="process-math">\(t\geq 0\text{.}\)</span>
+<div class="para">So <span class="process-math">\(s(t) =\dfrac{t^3}{3}-2t^2+2t +3\text{.}\)</span>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-5-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -1527,26 +1469,18 @@ a(t) \amp = v(0)+\int_{x=0}^{x=t} a(x)\;dx\\
 <div class="autopermalink" aria-hidden="true" data-description="Task 5.b"><a tabindex="-1" href="#ex-NetChange-5-3" title="Copy heading and permalink for Task 5.b" aria-label="Copy heading and permalink for Task 5.b">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-NetChange-5-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
-<div class="para" id="ex-NetChange-5-4-1-1">Can you obtain the position function, <span class="process-math">\(s(t)\text{?}\)</span> Explain why or why not, based on the information given.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-5-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="solutions">
-<details id="ex-NetChange-5-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="solution solution-like knowl__content">
-<div class="para" id="ex-NetChange-5-4-2-1">No, we cannot obtain the position function <span class="process-math">\(s(t)\text{,}\)</span> since we do not know an initial (or any) position. We can only obtain the family of possible position functions.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-5-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 5.c.1"><a tabindex="-1" href="#ex-NetChange-5-4-2" title="Copy heading and permalink for Solution 5.c.1" aria-label="Copy heading and permalink for Solution 5.c.1">🔗</a></div>
-</div></details>
+<div class="para" id="ex-NetChange-5-4-1-1">Compare the results from both methods. Explain why these are equivalent.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-5-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 5.c"><a tabindex="-1" href="#ex-NetChange-5-4" title="Copy heading and permalink for Task 5.c" aria-label="Copy heading and permalink for Task 5.c">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Exercise 5"><a tabindex="-1" href="#ex-NetChange-5" title="Copy heading and permalink for Exercise 5" aria-label="Copy heading and permalink for Exercise 5">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ex-NetChange-6"><h3 class="heading"><span class="codenumber">6<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
 <div class="introduction" id="ex-NetChange-6-1">
-<div class="para" id="ex-NetChange-6-1-1">During a brake test for a heavy truck, the truck decelerates from an initial velocity of 88 ft/s with the acceleration function <span class="process-math">\(a(t) = -17\)</span> ft/s². Assume that the initial position of the truck is <span class="process-math">\(s(0)=0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-NetChange-6-1-1">Consider an object with an acceleration function <span class="process-math">\(a(t) = t+\sin(2\pi t)\)</span> for <span class="process-math">\(t\geq 0\)</span> with <span class="process-math">\(v(0)=5\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 <article class="task exercise-like" id="ex-NetChange-6-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
-<div class="para" id="ex-NetChange-6-2-1-1">Find the velocity function for the truck.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-6-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-NetChange-6-2-1-1">Determine the velocity function, <span class="process-math">\(v(t)\text{,}\)</span> for <span class="process-math">\(t\geq 0\)</span> using the <a href="sec-NetChange.html#thm-FuturePosition" class="xref" data-knowl="./knowl/xref/thm-FuturePosition.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 6.1.8: Future Position of an Object">Future Position of an Object</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-6-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
 <details id="ex-NetChange-6-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
@@ -1554,9 +1488,10 @@ a(t) \amp = v(0)+\int_{x=0}^{x=t} a(x)\;dx\\
 <div class="para logical" id="ex-NetChange-6-2-2-1">
 <div class="displaymath process-math" id="ex-NetChange-6-2-2-1-1">
 \begin{align*}
-v(t) \amp = v(0)+\int_{x=0}^{x=t} a(x)\;dx \\
-\amp 88 + \int_{x=0}^{x=t} -17\;dx\\
-\amp 88-17t
+a(t) \amp = v(0)+\int_{x=0}^{x=t} a(x)\;dx\\
+\amp = 5 + \int_{x=0}^{x=t} \left(x+\sin(2\pi x)\right)\;dx\\
+\amp = 5 + \left(\frac{x^2}{2} - \frac{\cos(2\pi x)}{2\pi} \right)\bigg|_{x=0}^{x=t}\\
+\amp = \frac{t^2}{2}- \frac{\cos(2\pi t)}{2\pi} + 5 + \frac{1}{2\pi} \amp \text{for } t\geq 0
 \end{align*}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-6-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -1567,21 +1502,27 @@ v(t) \amp = v(0)+\int_{x=0}^{x=t} a(x)\;dx \\
 <div class="autopermalink" aria-hidden="true" data-description="Task 6.a"><a tabindex="-1" href="#ex-NetChange-6-2" title="Copy heading and permalink for Task 6.a" aria-label="Copy heading and permalink for Task 6.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-NetChange-6-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
-<div class="para" id="ex-NetChange-6-3-1-1">When does the truck stop? In this situation, the truck won’t have a negative velocity (since it’s just braking and not eventually going in reverse). What time interval is the velocity function relevant on?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-6-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-NetChange-6-3-1-1">Determine the velocity function, <span class="process-math">\(v(t)\text{,}\)</span> for <span class="process-math">\(t\geq 0\)</span> using the <a href="sec-IndefiniteIntegrals.html#strat-InitialValueProblems" class="xref" data-knowl="./knowl/xref/strat-InitialValueProblems.html" data-reveal-label="Reveal" data-close-label="Close" title="Assemblage: Solving Initial Value Problems">Solving Initial Value Problems</a> strategy.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-6-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
 <details id="ex-NetChange-6-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
 <div class="para logical" id="ex-NetChange-6-3-2-1">
-<div class="para">The truck stops when <span class="process-math">\(v(t)=0\text{:}\)</span>
-</div>
-<div class="displaymath process-math" id="ex-NetChange-6-3-2-1-2">
+<div class="displaymath process-math" id="ex-NetChange-6-3-2-1-1">
 \begin{align*}
-0 \amp = 88-17t \\
-t \amp \frac{88}{17}
+\int a(t)\;dt \amp = \int t+\sin(2\pi t)\;dt  \\
+\amp  =  \frac{t^2}{2}- \frac{\cos(2\pi t)}{2\pi} +C 
 \end{align*}
 </div>
-<div class="para">This means that the velocity function is only relevant on the interval <span class="process-math">\(\left[0, \frac{88}{17}\right]\text{.}\)</span>
+<div class="para">We know that <span class="process-math">\(v(t)\)</span> is one of these antiderivatives, so we can use <span class="process-math">\(v(0)=5\)</span> to solve for <span class="process-math">\(C\text{.}\)</span>
+</div>
+<div class="displaymath process-math" id="ex-NetChange-6-3-2-1-5">
+\begin{align*}
+5 \amp = \frac{0^2}{2}-\frac{\cos(0)}{2\pi} + C \\
+5 + \frac{1}{2\pi} \amp = C
+\end{align*}
+</div>
+<div class="para">So <span class="process-math">\(v(t)=\dfrac{t^2}{2}- \dfrac{\cos(2\pi t)}{2\pi} + 5 + \dfrac{1}{2\pi}\)</span> for <span class="process-math">\(t\geq 0\text{.}\)</span>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-6-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -1591,13 +1532,82 @@ t \amp \frac{88}{17}
 <div class="autopermalink" aria-hidden="true" data-description="Task 6.b"><a tabindex="-1" href="#ex-NetChange-6-3" title="Copy heading and permalink for Task 6.b" aria-label="Copy heading and permalink for Task 6.b">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-NetChange-6-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
-<div class="para" id="ex-NetChange-6-4-1-1">What is the total displacement of the truck on this time interval?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-6-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-NetChange-6-4-1-1">Can you obtain the position function, <span class="process-math">\(s(t)\text{?}\)</span> Explain why or why not, based on the information given.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-6-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
 <details id="ex-NetChange-6-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
-<div class="para logical" id="ex-NetChange-6-4-2-1">
-<div class="displaymath process-math" id="ex-NetChange-6-4-2-1-1">
+<div class="para" id="ex-NetChange-6-4-2-1">No, we cannot obtain the position function <span class="process-math">\(s(t)\text{,}\)</span> since we do not know an initial (or any) position. We can only obtain the family of possible position functions.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-6-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 6.c.1"><a tabindex="-1" href="#ex-NetChange-6-4-2" title="Copy heading and permalink for Solution 6.c.1" aria-label="Copy heading and permalink for Solution 6.c.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.c"><a tabindex="-1" href="#ex-NetChange-6-4" title="Copy heading and permalink for Task 6.c" aria-label="Copy heading and permalink for Task 6.c">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 6"><a tabindex="-1" href="#ex-NetChange-6" title="Copy heading and permalink for Exercise 6" aria-label="Copy heading and permalink for Exercise 6">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ex-NetChange-7"><h3 class="heading"><span class="codenumber">7<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="ex-NetChange-7-1-1">We’re going to use some information to calculate a position function:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> <div class="interactive-iframe-container"><iframe id="ex-NetChange-7-1-2-1-1" style="width:600px; height:600px; display: block; " src="ex-NetChange-7-1-2-1-1-if.html" data-doenet-coordinate="true"></iframe></div>
+<div class="interactive-iframe-container__opener"><a href="ex-NetChange-7-1-2-1-1.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div> <div class="autopermalink" aria-hidden="true" data-description="Exercise 7"><a tabindex="-1" href="#ex-NetChange-7" title="Copy heading and permalink for Exercise 7" aria-label="Copy heading and permalink for Exercise 7">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ex-NetChange-8"><h3 class="heading"><span class="codenumber">8<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="ex-NetChange-8-1">
+<div class="para" id="ex-NetChange-8-1-1">During a brake test for a heavy truck, the truck decelerates from an initial velocity of 88 ft/s with the acceleration function <span class="process-math">\(a(t) = -17\)</span> ft/s². Assume that the initial position of the truck is <span class="process-math">\(s(0)=0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-8-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="ex-NetChange-8-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="ex-NetChange-8-2-1-1">Find the velocity function for the truck.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-8-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-NetChange-8-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-NetChange-8-2-2-1">
+<div class="displaymath process-math" id="ex-NetChange-8-2-2-1-1">
+\begin{align*}
+v(t) \amp = v(0)+\int_{x=0}^{x=t} a(x)\;dx \\
+\amp 88 + \int_{x=0}^{x=t} -17\;dx\\
+\amp 88-17t
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-8-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 8.a.1"><a tabindex="-1" href="#ex-NetChange-8-2-2" title="Copy heading and permalink for Solution 8.a.1" aria-label="Copy heading and permalink for Solution 8.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 8.a"><a tabindex="-1" href="#ex-NetChange-8-2" title="Copy heading and permalink for Task 8.a" aria-label="Copy heading and permalink for Task 8.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-NetChange-8-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="ex-NetChange-8-3-1-1">When does the truck stop? In this situation, the truck won’t have a negative velocity (since it’s just braking and not eventually going in reverse). What time interval is the velocity function relevant on?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-8-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-NetChange-8-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-NetChange-8-3-2-1">
+<div class="para">The truck stops when <span class="process-math">\(v(t)=0\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="ex-NetChange-8-3-2-1-2">
+\begin{align*}
+0 \amp = 88-17t \\
+t \amp \frac{88}{17}
+\end{align*}
+</div>
+<div class="para">This means that the velocity function is only relevant on the interval <span class="process-math">\(\left[0, \frac{88}{17}\right]\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-8-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 8.b.1"><a tabindex="-1" href="#ex-NetChange-8-3-2" title="Copy heading and permalink for Solution 8.b.1" aria-label="Copy heading and permalink for Solution 8.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 8.b"><a tabindex="-1" href="#ex-NetChange-8-3" title="Copy heading and permalink for Task 8.b" aria-label="Copy heading and permalink for Task 8.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-NetChange-8-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="ex-NetChange-8-4-1-1">What is the total displacement of the truck on this time interval?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-8-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-NetChange-8-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-NetChange-8-4-2-1">
+<div class="displaymath process-math" id="ex-NetChange-8-4-2-1-1">
 \begin{align*}
 \int_{t=0}^{t=88/17} v(t)\;dt \amp = \int_{t=0}^{t=88/17} 88-17t\;dt\\
 \amp = \left(88t-\frac{17t^2}{2}\right)\bigg|_{t=0}^{t=88/17}\\
@@ -1605,27 +1615,27 @@ t \amp \frac{88}{17}
 \end{align*}
 </div>
 <div class="para">So the truck moved approximately <span class="process-math">\(227.76\)</span> feet.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-6-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-8-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 6.c.1"><a tabindex="-1" href="#ex-NetChange-6-4-2" title="Copy heading and permalink for Solution 6.c.1" aria-label="Copy heading and permalink for Solution 6.c.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 8.c.1"><a tabindex="-1" href="#ex-NetChange-8-4-2" title="Copy heading and permalink for Solution 8.c.1" aria-label="Copy heading and permalink for Solution 8.c.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 6.c"><a tabindex="-1" href="#ex-NetChange-6-4" title="Copy heading and permalink for Task 6.c" aria-label="Copy heading and permalink for Task 6.c">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 8.c"><a tabindex="-1" href="#ex-NetChange-8-4" title="Copy heading and permalink for Task 8.c" aria-label="Copy heading and permalink for Task 8.c">🔗</a></div>
 </article>
-<article class="task exercise-like" id="ex-NetChange-6-5"><h4 class="heading"><span class="codenumber">(d)</span></h4>
-<div class="para" id="ex-NetChange-6-5-1-1">Safety standards say that for a truck like this, it needs to be able to stop (from a speed of 88ft/s) in, at most, 200 feet.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-6-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<article class="task exercise-like" id="ex-NetChange-8-5"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="para" id="ex-NetChange-8-5-1-1">Safety standards say that for a truck like this, it needs to be able to stop (from a speed of 88ft/s) in, at most, 200 feet.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-8-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
-<div class="para" id="ex-NetChange-6-5-1-2">Do we need to make changes to the braking mechanism, in order to have the acceleration function change? If so, what does the acceleration need to be (assuming it is constant and we are just replacing it with a new negative number)?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-6-5-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-NetChange-8-5-1-2">Do we need to make changes to the braking mechanism, in order to have the acceleration function change? If so, what does the acceleration need to be (assuming it is constant and we are just replacing it with a new negative number)?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-8-5-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
-<details id="ex-NetChange-6-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<details id="ex-NetChange-8-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
-<div class="para" id="ex-NetChange-6-5-2-1">Note that for an acceleration function <span class="process-math">\(a(t) = -k\)</span> for some positive number <span class="process-math">\(k\text{,}\)</span> the velocity function is <span class="process-math">\(v(t)=88-kt\)</span> and the truck stops at <span class="process-math">\(t=\frac{88}{k}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-6-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-NetChange-8-5-2-1">Note that for an acceleration function <span class="process-math">\(a(t) = -k\)</span> for some positive number <span class="process-math">\(k\text{,}\)</span> the velocity function is <span class="process-math">\(v(t)=88-kt\)</span> and the truck stops at <span class="process-math">\(t=\frac{88}{k}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-8-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para logical" id="ex-NetChange-6-5-2-2">
+<div class="para logical" id="ex-NetChange-8-5-2-2">
 <div class="para">Now we can set the displacement integral equal to 200 in order to solve for <span class="process-math">\(k\text{.}\)</span>
 </div>
-<div class="displaymath process-math" id="ex-NetChange-6-5-2-2-2">
+<div class="displaymath process-math" id="ex-NetChange-8-5-2-2-2">
 \begin{align*}
 200 \amp = \int_{t=0}^{t=88/k} 88-kt\;dt \\
 \amp = \left( 88t - \frac{kt^2}{2}\right)\bigg|_{t=0}^{t=88/k}\\
@@ -1636,13 +1646,13 @@ k \amp = \frac{484}{25} = 19.36
 \end{align*}
 </div>
 <div class="para">So the truck needs to have an acceleration function of <span class="process-math">\(a(t) = -19.36\)</span> ft/s<span class="process-math">\(^2\)</span> or more negative for it to stop in time.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-6-5-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-NetChange-8-5-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 6.d.1"><a tabindex="-1" href="#ex-NetChange-6-5-2" title="Copy heading and permalink for Solution 6.d.1" aria-label="Copy heading and permalink for Solution 6.d.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 8.d.1"><a tabindex="-1" href="#ex-NetChange-8-5-2" title="Copy heading and permalink for Solution 8.d.1" aria-label="Copy heading and permalink for Solution 8.d.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 6.d"><a tabindex="-1" href="#ex-NetChange-6-5" title="Copy heading and permalink for Task 6.d" aria-label="Copy heading and permalink for Task 6.d">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 6"><a tabindex="-1" href="#ex-NetChange-6" title="Copy heading and permalink for Exercise 6" aria-label="Copy heading and permalink for Exercise 6">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 8.d"><a tabindex="-1" href="#ex-NetChange-8-5" title="Copy heading and permalink for Task 8.d" aria-label="Copy heading and permalink for Task 8.d">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 8"><a tabindex="-1" href="#ex-NetChange-8" title="Copy heading and permalink for Exercise 8" aria-label="Copy heading and permalink for Exercise 8">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Practice Problems"><a tabindex="-1" href="#ex-NetChange" title="Copy heading and permalink for Practice Problems" aria-label="Copy heading and permalink for Practice Problems">🔗</a></div>
 </section><div class="autopermalink" aria-hidden="true" data-description="Section 6.1: Integrals as Net Change"><a tabindex="-1" href="#sec-NetChange" title="Copy heading and permalink for Section 6.1: Integrals as Net Change" aria-label="Copy heading and permalink for Section 6.1: Integrals as Net Change">🔗</a></div>
 </section>
