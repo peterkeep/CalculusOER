@@ -1,0 +1,65 @@
+<setup>
+  <select name="functions" numToSelect="2">
+    sqrt(x)
+    x
+    x^2
+    x^3
+    x^4
+    x^(3/2)
+    cbrt(x)
+  </select>
+  <function name="f">$functions[1]</function>
+  <function name="g">$functions[2]</function>
+  <conditionalContent name="top">
+    <case condition="$$f(0.5) > $$g(0.5)">
+        $f
+    </case>
+    <case condition="$$f(0.5) < $$g(0.5)">
+        $g
+    </case>
+  </conditionalContent>
+  <conditionalContent name="bottom">
+    <case condition="$$f(0.5) > $$g(0.5)">
+        $g
+    </case>
+    <case condition="$$f(0.5) < $$g(0.5)">
+        $f
+    </case>
+  </conditionalContent>
+</setup>
+
+<p>Consider the region bounded between <m>y=$f</m> and <m>y=$g</m> on the interval <m>[0,1]</m>.</p>
+
+<graph xmin="-0.5" xMax="1.5" yMin="-0.5" yMax="1.5" fixAxes size="medium">
+  <shortDescription>Region between two cuves.</shortDescription>
+  <regionBetweenCurves name="r" boundaryValues="0 1">
+    $f
+    $g
+  </regionBetweenCurves>
+  $f
+  $g
+  <description>
+    The graph of <m>y=$f</m> and <m>y=$g</m>, with the region between the two curves from <m>x=0</m> to <m>x=1</m> shaded in.
+  </description>
+</graph>
+
+<p>Construct an integral representing the volume of the solid formed by revolving the region around the <m>x</m>-axis.</p>
+
+<me>
+  <choiceInput inline name="pi">
+    <choice><m>\pi</m></choice>
+    <choice><m>2\pi</m></choice>
+  </choiceInput>
+  \int_{x=<mathInput name="a"/>}^{x=<mathInput name="b"/>} <mathInput name="integrand"/>\;dx
+</me>
+
+<answer>
+  <award>
+    <when>
+      $pi.selectedIndex = 1 and
+      $a = 0 and
+      $b = 1 and
+      $integrand = ($top)^2 - ($bottom)^2
+    </when>
+  </award>
+</answer>

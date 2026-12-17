@@ -1,4 +1,4 @@
-<exercises xml:id="ex-AreaBetweenCurves">
+<exercises xml:id="ex-AreaBetweenCurves" xmlns:xi="http://www.w3.org/2001/XInclude">
     <exercise>
         <p>
             Explain how we use the <q>slice and sum</q> method to build an integral formula for the area bounded between curves. Give some details, enough to make sure you understand how the Riemann sums are constructed and how they turn into our integral formula.
@@ -8,6 +8,23 @@
         <p>
             What are some changes/considerations that we need to make when we decide to set up our integral in terms of <m>y</m> instead of <m>x</m>?
         </p>
+    </exercise>
+    <exercise>
+        <statement>
+            <p>
+                We're to construct an integral representing an area between curves for the following region:
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/AreaBetweenCurves.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
     <exercise>
         <introduction>

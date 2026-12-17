@@ -1,4 +1,4 @@
-<exercises xml:id="ex-Volumes">
+<exercises xml:id="ex-Volumes" xmlns:xi="http://www.w3.org/2001/XInclude">
     <exercise>
         <p>
             We say that the volume of a solid can be thought of as <m>\displaystyle \int_{x=a}^{x=b}A(x)\;dx</m> where <m>A(x)</m> is a function describing the cross-sectional area of our solid at an <m>x</m>-value between <m>x=a</m> and <m>x=b</m>. Explain how this integral formula gets built, referencing the slice-and-sum (Riemann sum) method.
@@ -14,6 +14,7 @@
             When do we integrate with regard to <m>x</m> (using a <m>dx</m> in our integral and writing our functions with <m>x</m>-value inputs) and when do we integrate with regard to <m>y</m> (using a <m>dy</m> in our integral and writing our functions with <m>y</m>-value inputs) when we're finding volumes using disks and washers? How do we know?
         </p>
     </exercise>
+
     <exercise xml:id="problem-Washers">
         <introduction>
             <p>
@@ -278,6 +279,40 @@
         <p>
             Pick at least 2 integrals from <xref ref="problem-Shells" text="type-hybrid"/> to rewrite using disks/washers instead. What about those regions did you look for to choose which ones to rewrite and which ones to not?
         </p>
+    </exercise>
+    <exercise>
+        <statement>
+            <p>
+                For this problem, you'll set up an integral (with regards to <m>x</m>) representing a volume.
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/Washers.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
+    </exercise>
+    <exercise>
+        <statement>
+            <p>
+                For this problem, you'll set up an integral (with regards to <m>x</m>) representing a volume.
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/Shells.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
+        </statement>
     </exercise>
     <exercise>
         <introduction>
