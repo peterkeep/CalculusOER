@@ -1,4 +1,4 @@
-<exercises xml:id="ex-LinearApproximation">
+<exercises xml:id="ex-LinearApproximation" xmlns:xi="http://www.w3.org/2001/XInclude">
     <exercise>
         <statement>
             <p>
@@ -18,6 +18,23 @@
             <p>
                 Let's say that we have a function <m>f(x)</m> that is differentiable at <m>x=5</m> and a Linear Approximation <m>L(x) = f'(5)(x-5)+f(5)</m>. Give examples of two different <m>x</m>-values where <m>L(x)</m> does a good job of approximating <m>f(x)</m> accurately, and two examples of <m>x</m>-values where <m>L(x)</m> does not do a good job of approximating <m>f(x)</m> accurately.
             </p>
+        </statement>
+    </exercise>
+    <exercise>
+        <statement>
+            <p>
+            Think about a function <m>f(x)</m> that you can use to accomplish the following:
+            </p>
+            <dynamic>
+                <statement>
+                    <interactive  platform="doenetml">
+                        <slate surface="doenetml">
+                            <xi:include href="./doenet/LinearApproximation.doenet" parse="text"/>
+                        </slate>   
+                    </interactive>  
+                </statement>
+            </dynamic>
+            <static/> 
         </statement>
     </exercise>
     <exercise>

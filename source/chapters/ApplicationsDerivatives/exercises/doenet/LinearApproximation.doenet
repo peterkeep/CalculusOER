@@ -1,0 +1,82 @@
+<setup>
+  <select name="f">
+    sqrt(x)
+    cbrt(x)
+    1/x
+    ln(x)
+    x^2
+  </select>
+  <derivative name="df">
+    $f
+  </derivative>
+  <selectFromSequence name="inp" from="0.001" to="1.999" step="0.001" exclude="1"/>
+  <conditionalContent name="value">
+    <case condition="$f = sqrt(x)">
+      \sqrt{$inp}
+    </case>
+    <case condition="$f = cbrt(x)">
+      \sqrt[3]{$inp}
+    </case>
+    <case condition="$f = 1/x">
+      \frac{1}{$inp}
+    </case>
+    <case condition="$f = ln(x)">
+      \ln($inp)
+    </case>
+    <case condition="$f = (x)^2">
+      ($inp)^2
+    </case>
+  </conditionalContent>
+  <conditionalContent name="underOver">
+    <case condition="$$L($inp) < $$f($inp)">
+      1
+    </case>
+    <case condition="$$L($inp) > $$f($inp)">
+      2
+    </case>
+  </conditionalContent>
+</setup>
+
+<p>
+  Build a linear approximation to estimate <m>$value</m> centered at <m>x=1</m>.
+</p>
+
+<p>
+  Build the Linear Approximating function: <mathInput name="L" forAnswer="$ans"><label><m>L(x) =  </m></label></mathInput>
+</p>
+
+<p>
+  Use your linear apprximating function to estimate: <mathInput name="est" forAnswer="$ans"><label><m>$value \approx</m></label></mathInput>
+</p>
+
+<graph xMin="-0.05" xMax="2.05" yMin="-2" yMax="4.04" fixed size="small">
+  <shortDescription>Graph of f(x) with a point at (1,f(1)).</shortDescription>
+  <function>$f</function>
+  <point styleNumber="5">(1,$$f(1))</point>
+  <function styleNumber="2">$L</function>
+  <point styleNumber="2">($inp, $est)</point>
+  <point>($inp, $$f($inp))</point>
+  <description>
+    A graph of <m>f(x) = $f</m> with a point at <m>(1,$$f(1))</m> and a point at <m>($inp, $value)</m>.
+    There is a tangent line at $L, and a point on the tangent line at <m>x=$inp</m> when you input these into the answer boxes above.
+  </description>
+</graph>
+
+
+<choiceInput name="accuracy">
+  <label>
+  Based on this, is your estimation an overestime or underestimate of <m>$value</m>?
+  </label>
+  <choice><label><m>L($inp)</m> underestimates <m>$value</m>.</label></choice>
+  <choice><label><m>L($inp)</m> overestimates <m>$value</m>.</label></choice>
+</choiceInput>
+
+<answer name="ans" allowedErrorInNumbers="0.01">
+  <award>
+    <when>
+      $L = $$df(1)(x-1)+$$f(1) and
+      $est = $$df(1)($inp - 1) + $$f(1) and
+      $accuracy.selectedIndex = $underOver
+    </when>
+  </award>
+</answer>
