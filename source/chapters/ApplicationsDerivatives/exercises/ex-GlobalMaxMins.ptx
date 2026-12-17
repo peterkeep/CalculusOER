@@ -46,6 +46,19 @@
                     <m>f(x) = \sqrt[3]{x+4}</m> on <m>[-6,-2]</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    This function is continuous on the closed interval, so the Extreme Value Theorem applies.
+                    <md>
+                        <mrow>f'(x) \amp = \frac{1}{3\sqrt[3]{(x+4)^2}}</mrow>
+                        <mrow>x \amp = -4</mrow>
+                        <mrow>f(-6) \amp = -\sqrt[3]{2}</mrow>
+                        <mrow>f(-4) \amp = 0</mrow>
+                        <mrow>f(-2) \amp = \sqrt[3]{2}</mrow>
+                    </md>
+                    So <m>f(x)</m> has a global maximum of <m>\sqrt[3]{2}</m> and a global minimum of <m>-\sqrt[3]{2}</m>.  
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -53,6 +66,18 @@
                     <m>f(x) = |x-1|</m> on <m>[-4,0]</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    First, note that <m>f(x) = \begin{cases} -(x-1) \amp \text{for } x\lt 1\\ (x-1) \amp \text{for } x\geq 1 \end{cases}</m>. Now, since we are limiting to the interval <m>[-4,0]</m>, we can notice that <m>f(x)=-(x-1)</m>
+                    This function is continuous on the closed interval, so the Extreme Value Theorem applies. 
+                    <md>
+                        <mrow>f'(x) \amp =-1</mrow>
+                        <mrow>f(-4) \amp = 5</mrow>
+                        <mrow>f(0) \amp = 1</mrow>
+                    </md>
+                    So <m>f(x)</m> has a global maximum of <m>5</m> and a global minimum of <m>1</m>. 
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -60,6 +85,11 @@
                     <m>f(x) = \dfrac{1}{x^2}</m> on <m>[-3,1]</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    This function isn't continuous on this interval! The Extreme Value Theorem doesn't apply.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -67,17 +97,38 @@
                     <m>f(x) = x^{2/3}(2-x)^2</m> on <m>[-1,1]</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    This function is continuous on the closed interval, so the Extreme Value Theorem applies.
+                    <md>
+                        <mrow>f'(x) \amp = \frac{4(2x-1)(x-2)}{3\sqrt[3]{x}}</mrow>
+                        <mrow>x \amp = 0, \frac{1}{2}</mrow>
+                        <mrow>f(-1) \amp = 1</mrow>
+                        <mrow>f(0) \amp = 0</mrow>
+                        <mrow>f\left(\frac{1}{2}\right) \amp = \frac{9\sqrt[3]{2}}{8}</mrow>
+                        <mrow>f(1) \amp = 1</mrow>
+                    </md>
+                    So <m>f(x)</m> has a global maximum of <m>\dfrac{9\sqrt[3]{2}}{8}</m> and a global minimum of <m>0</m>. 
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
                 <p>
-                    <m>f(x) =
-      \begin{cases}
-        4x \amp \text{if } 0\leq x\lt 1\\
-        \sqrt{x} \amp \text{if } 1\leq x \leq 4
-      \end{cases}</m>
+                    <m>
+                        f(x) =
+                        \begin{cases}
+                            4x \amp \text{if } 0\leq x\lt 1\\
+                            \sqrt{x} \amp \text{if } 1\leq x \leq 4
+                        \end{cases}
+                    </m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    This function isn't continuous at <m>x=1</m>, and so the Extreme Value Theorem doesn't apply.
+                </p>
+            </solution>
         </task>
     </exercise>
     <exercise>
@@ -96,6 +147,120 @@
             </dynamic>
             <static/> 
         </statement>
+    </exercise>
+    <exercise>
+        <introduction>
+            <p>
+                For each of the following functions, find any critical points. Then, find any global maximums/minimums if possible.
+            </p>
+        </introduction>
+        <task>
+            <statement>
+                <p>
+                    <m>f(x)=x^4-x^3</m> on <m>(-\infty, \infty)</m>
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp = 4x^3-3x^2</mrow>
+                        <mrow> \amp = x^2(4x-3)</mrow>
+                        <mrow>x \amp = 0, \frac{3}{4}</mrow>
+                    </md>
+                </p>
+                <tabular halign="center" top="medium">
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <col width="16%" top="medium"/>
+                    <row bottom="minor">
+                        <cell><p><m>x</m></p></cell>
+                        <cell><p><m>(-\infty, 0)</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>\left(0,\frac{3}{4}\right)</m></p></cell>
+                        <cell><p><m>\frac{3}{4}</m></p></cell>
+                        <cell><p><m>\left(\frac{3}{4},\infty\right)</m></p></cell>
+                    </row>
+                    <row bottom="minor">
+                        <cell><p><m>f'</m></p></cell>
+                        <cell><p><m>\ominus</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>\ominus</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>\oplus</m></p></cell>
+                    </row>
+                    <row>
+                        <cell><p><m>f</m></p></cell>
+                        <cell><p><m>\searrow</m></p></cell>
+                        <cell><p><m>(0,0)</m></p></cell>
+                        <cell><p><m>\searrow</m></p></cell>
+                        <cell><p><m>\left(\frac{3}{4}, -\frac{27}{256}\right)</m></p></cell>
+                        <cell><p><m>\nearrow</m></p></cell>
+                    </row>
+                    <row bottom="medium">
+                        <cell><p></p></cell>
+                        <cell><p>decreasing</p></cell>
+                        <cell><p></p></cell>
+                        <cell><p>decreasing</p></cell>
+                        <cell><p>local minimum</p></cell>
+                        <cell><p>increasing</p></cell>
+                    </row>
+                </tabular>
+                <p>
+                    This function has a global minium at <m>y=-\frac{27}{256}</m>.
+                </p>
+            </solution>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    <m>f(x)=\dfrac{2}{x^4+1}</m> on <m>(-\infty, \infty)</m>
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp = \frac{8x^3}{(x^4+1)^2}</mrow>
+                        <mrow>x \amp = 0</mrow>
+                    </md>
+                </p>
+                <tabular halign="center" top="medium">
+                    <col width="25%" top="medium"/>
+                    <col width="25%" top="medium"/>
+                    <col width="25%" top="medium"/>
+                    <col width="25%" top="medium"/>
+                    <row bottom="minor">
+                        <cell><p><m>x</m></p></cell>
+                        <cell><p><m>(-\infty, 0)</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>(0,\infty)</m></p></cell>
+                    </row>
+                    <row bottom="minor">
+                        <cell><p><m>f'</m></p></cell>
+                        <cell><p><m>\oplus</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>\ominus</m></p></cell>
+                    </row>
+                    <row>
+                        <cell><p><m>f</m></p></cell>
+                        <cell><p><m>\nearrow</m></p></cell>
+                        <cell><p><m>(0,2)</m></p></cell>
+                        <cell><p><m>\searrow</m></p></cell>
+                    </row>
+                    <row bottom="medium">
+                        <cell><p></p></cell>
+                        <cell><p>increasing</p></cell>
+                        <cell><p>local max</p></cell>
+                        <cell><p>decreasing</p></cell>
+                    </row>
+                </tabular>
+                <p>
+                    This function has a global maximum at <m>y=2</m>.
+                </p>
+            </solution>
+        </task>
     </exercise>
     <exercise>
         <statement>
