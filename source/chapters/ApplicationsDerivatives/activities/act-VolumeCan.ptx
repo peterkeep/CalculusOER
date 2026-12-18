@@ -1,4 +1,4 @@
-<activity xml:id="act-VolumeCan">
+<activity xml:id="act-VolumeCan" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Constructing a Can</title>
     <introduction>
         <p>
@@ -7,6 +7,11 @@
         <p>
             Let's say we want to construct this can in the most efficient way, where we use the least amount of material. How could we do that? What are the dimensions of the can?
         </p>
+        <interactive  platform="doenetml">
+            <slate surface="doenetml">
+                <xi:include href="../doenet/Optimization-Can.doenet" parse="text"/>
+            </slate>   
+        </interactive>
     </introduction>
     <task>
         <statement>

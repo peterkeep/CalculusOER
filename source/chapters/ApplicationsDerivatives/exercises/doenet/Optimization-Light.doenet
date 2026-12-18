@@ -1,0 +1,51 @@
+<setup>
+  <styleDefinition styleNumber="10" 
+    fillColor="#DAA520" 
+    fillOpacity="0.1" 
+    markerSize="6" 
+    markerStyle="circle"
+    markerStyleWord="point"
+    markerColor="#DAA520" 
+    markerColorWord="yellow"
+    markerColorDarkMode="#FFEE8C"
+    markerColorWordDarkMode="yellow"
+    lineColor="#DAA520"
+    lineColorWord="yellow"
+    lineColorDarkMode="#FFEE8C"
+    markerColorWordDarkMode="yellow"
+    lineOpacity="0.7"  
+    lineWidth="4"
+    lineWidthWord="thick"
+    />
+</setup>
+
+<p>
+  <em>Instructions:</em> Move the slider to change the height of the lamppost and investigate the intensity of the light on the path.
+</p>
+
+<slider name="h" initialValue="5" from="0" to="100" step="0.01" showTicks="false">
+  <label>Height of lamppost</label>
+</slider>
+
+<graph xMin="-21" xMax="21" yMin="-2" yMax="40" displayXAxis="false" displayYAxis="false" identicalAxisScales fixAxes> 
+  <curve variable="t">
+    (20cos(t),sin(t))
+  </curve>
+  <lineSegment endpoints="(0,0) (0, $h)" draggable="false"/>
+  <point name="L" styleNumber="10" draggable="false" draggable="false">
+    (0, $h)
+  </point>
+  <lineSegment styleNumber="10" lineStyle="dashed" endpoints="$L (20,0)" draggable="false"/>
+  <label anchor="(10, $L.y/2+1)" maskLabel="true"><m>s</m></label>
+  <lineSegment styleNumber="5" lineStyle="dashed" endpoints="(0,0) (20,0)"/>
+  <label maskLabel anchor="(17,$h/15)"><m>\theta</m> </label>
+</graph>
+
+<p>
+  The light intensity is:
+  <md>
+    <mrow>I \amp = \frac{\sin(\theta)}{s}</mrow>
+    <mrow> \amp = <math simplify>$h / (400 + $h^2)</math></mrow>
+  </md>
+</p>
+

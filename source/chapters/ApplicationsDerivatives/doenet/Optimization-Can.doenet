@@ -1,0 +1,33 @@
+<setup>
+  <number name="h">23/(pi*$r^2)</number>
+</setup>
+
+<p><em>Instructions:</em> Move the slider to explore surface area of the resulting cylinder.</p>
+
+<slider name="r" initialValue="1"from="0.1" to="5" step="0.001" showTicks="false">
+  <label><m>r</m></label>
+</slider>
+<slider bindValueTo="$h" from="0.3" to="732" step="0.001" showTicks="false" disabled>
+  <label><m>h</m></label>
+</slider>
+
+<graph displayXAxis="false" displayYAxis="false"
+  xMax="4" xMin="-4" yMin="-1" yMax="10" identicalAxisScales size="small">
+  <shortDescription>
+    A cylinder with the dimensions from the slider.
+  </shortDescription>
+  <function styleNumber="1" lineStyle="dotted">1/10*sqrt(1 -x^2/$r^2) </function>
+  <function>-1/10*sqrt(1 -x^2/$r^2)</function>
+  <curve variable="t">
+    ($r cos(t), 1/10 sin(t)+$h)
+  </curve>
+  <lineSegment endpoints="(-$r,0) (-$r,$h)" endpointsDraggable="false"/>
+  <lineSegment endpoints="($r,0) ($r,$h)" endpointsDraggable="false"/>
+</graph>
+
+<md>
+  <mrow>A \amp= 2\pi($r)^2+\pi($r)($h)</mrow>
+  <mrow> \amp = <math simplify>2 pi ($r^2) + 2 pi ($r)($h)</math></mrow>
+</md>
+
+This cylinder has a surface area of <math simplify>2 pi ($r^2) + 2 pi ($r)($h)</math> in<m>^2</m>.

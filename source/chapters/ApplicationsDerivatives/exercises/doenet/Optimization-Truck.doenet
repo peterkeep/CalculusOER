@@ -1,0 +1,51 @@
+<setup>
+  <function name="f" domain="[0,3]">
+    4-4x^3/27
+  </function>
+  <function name="fReflect" domain="[-3,0]" lineStyle="dashed">
+    4+4x^3/27
+  </function>
+  <point name="P">(1.5,3)
+  <constrainTo>
+    $f
+  </constrainTo></point>
+</setup>
+
+<p>
+  <em>Instructions:</em> Move the slider to change the location of the point. Investigate the area of the corresponding rectangle.
+</p>
+
+<slider bindValueTo="$P.x" initialValue="1.5" from="0" to="3" step="0.001" showTicks="false">
+  <label><m>x</m></label>
+</slider>
+
+<slider bindValueTo="$P.y" from="0" to="4" step="0.001" showTicks="false" disabled>
+  <label><m>y</m></label>
+</slider>
+
+
+
+<graph xMin="-4" xMax="4" yMin="-1" yMax="5" fixAxes identicalAxisScales>
+  <shortDescription>
+    The graph of y=4-4x^3/27 from 0 to 3 with a rectangle underneath it, with a point at the origin and the opposite corner point on the graph.
+  </shortDescription>
+  $f
+  $fReflect
+  $P
+  <rectangle styleNumber="3" filled vertices="(0,0) $P" draggable="false"/>
+  <label anchor="(2,4)"><m>y =4 - \dfrac{4x^3}{27}</m></label>
+  <label anchor="($P.x/2, 0.2)" styleNumber="1">
+    <m>x</m>
+  </label>
+  <label anchor="($P.x-0.2, $P.y/2)" styleNumber="1">
+    <m>y</m>
+  </label>
+</graph>
+
+<p>
+  The area of the resulting rectangle is:
+  <md>
+    <mrow>A \amp = ($P.x)($P.y)</mrow>
+    <mrow> \amp = <math simplify> $P.x*$P.y</math></mrow>
+  </md>
+</p>

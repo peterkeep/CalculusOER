@@ -1,0 +1,23 @@
+<setup>
+  <number name="b">14-$a</number>
+</setup>
+
+<p>
+  <em>Instructions:</em> Move the sliders to explore how the corresponding values create a product of different sizes.
+</p>
+
+<slider name="a" from="0" to="14" step="0.001" showTicks="false">
+  <label>
+    <m>a</m>
+  </label>
+</slider>
+
+<slider bindValueTo="$b" from="0" to="14" step="0.001" showTicks="false">
+  <label>
+    <m>b</m>
+  </label>
+</slider>
+
+<p>When <m>a=$a</m> and <m>b=$b</m>, we get: 
+  <me>P=($a)($b) = <math simplify>$a$b</math></me>
+</p>
