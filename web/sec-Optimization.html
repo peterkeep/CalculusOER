@@ -763,7 +763,8 @@ eBookConfig.runestone_version = '8.4.6';
 <div class="para" id="ex-FirstOptimization-1-1">Find two numbers that add to get 14 but give the largest possible product.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-FirstOptimization-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
 <div class="para" id="ex-FirstOptimization-1-2">That’s it. That’s the problem. It’s not super interesting, right? Let’s think about how we’ll solve it.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-FirstOptimization-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
+</div> <div class="interactive-iframe-container"><iframe id="ex-FirstOptimization-1-3" style="width:600px; height:600px; display: block; " src="ex-FirstOptimization-1-3-if.html" data-doenet-coordinate="true"></iframe></div>
+<div class="interactive-iframe-container__opener"><a href="ex-FirstOptimization-1-3.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
 <div class="solutions">
 <details id="ex-FirstOptimization-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
@@ -1144,6 +1145,8 @@ b=14-a \longrightarrow b \amp =14-7\\
 </div>
 <div class="para" id="act-VolumeCan-2-2">Let’s say we want to construct this can in the most efficient way, where we use the least amount of material. How could we do that? What are the dimensions of the can?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#act-VolumeCan-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="interactive-iframe-container"><iframe id="act-VolumeCan-2-3" style="width:600px; height:600px; display: block; " src="act-VolumeCan-2-3-if.html" data-doenet-coordinate="true"></iframe></div>
+<div class="interactive-iframe-container__opener"><a href="act-VolumeCan-2-3.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
 </div>
 <article class="task exercise-like" id="act-VolumeCan-3"><h4 class="heading"><span class="codenumber">(a)</span></h4>
 <div class="para" id="act-VolumeCan-3-1-1">First, let’s think of our can and try to translate this to some geometric shape with variable names. Collect as much information as we can about this setup! What is the shape? What are the names of the dimensions?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#act-VolumeCan-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -1521,6 +1524,53 @@ A = 2k\pi r^2 + 2\pi r h\text{.}
 <article class="exercise exercise-like" id="ex-Optimization-2"><h3 class="heading"><span class="codenumber">2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
 <div class="para" id="ex-Optimization-2-1-1">Let’s say we’re looking at two positive numbers that add up to 7. What is the maximum product that we can get when we multiply these two numbers together?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-Optimization-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="solutions">
+<details id="ex-Optimization-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-Optimization-2-2-1">
+<div class="para">Let’s call our two numbers <span class="process-math">\(a\)</span> and <span class="process-math">\(b\text{.}\)</span> Then, we care about a product of these two numbers: <span class="process-math">\(P=ab\text{.}\)</span> We know that the two numbers have to add to 7, so we have: <span class="process-math">\(a+b=7\)</span> as the constraint. We can use this to create a function of one variable: since <span class="process-math">\(b=7-a\text{,}\)</span> we get:</div>
+<div class="displaymath process-math" id="ex-Optimization-2-2-1-6">
+\begin{align*}
+P(a) \amp =a(7-a)\\
+P(a) \amp = 7a-a^2
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-Optimization-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-Optimization-2-2-2">These numbers have to be positive, so we know that <span class="process-math">\(a,b\gt 0\text{,}\)</span> but we also know that means that <span class="process-math">\(a,b\lt 7\text{.}\)</span> Since we’re using <span class="process-math">\(a\)</span> as the input variable for our function, we can say that our domain is <span class="process-math">\(0\lt a\lt 7\)</span> or <span class="process-math">\((0,7)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-Optimization-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-Optimization-2-2-3">So, our calculus statement is: We want to find the maximum of the function <span class="process-math">\(P(a)=7a-a^2\)</span> on <span class="process-math">\((0,7)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-Optimization-2-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-Optimization-2-2-4">
+<div class="para">Now, we can do some calculus:</div>
+<div class="displaymath process-math" id="ex-Optimization-2-2-4-1">
+\begin{align*}
+P'(a) \amp = 7-2a\\
+a \amp = \frac{7}{2}
+\end{align*}
+</div>
+<div class="para">Let’s apply the Second Derivative Test:</div>
+<div class="displaymath process-math" id="ex-Optimization-2-2-4-2">
+\begin{align*}
+P''(a) \amp = -2\\
+P''\left(\frac{7}{2}\right) \amp \lt 0
+\end{align*}
+</div>
+<div class="para">Since <span class="process-math">\(P(a)\)</span> is concave down at this horizontal tangent line, there is a local maximum at <span class="process-math">\(a = \frac{7}{2}\text{,}\)</span> and so a global maximum occurs there as well.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-Optimization-2-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-Optimization-2-2-5">
+<div class="para">The maximum product is:</div>
+<div class="displaymath process-math" id="ex-Optimization-2-2-5-1">
+\begin{equation*}
+P\left(\frac{7}{2}\right) = \frac{49}{4}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-Optimization-2-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 2.1"><a tabindex="-1" href="#ex-Optimization-2-2" title="Copy heading and permalink for Solution 2.1" aria-label="Copy heading and permalink for Solution 2.1">🔗</a></div>
+</div></details>
+</div>
 <div class="autopermalink" aria-hidden="true" data-description="Exercise 2"><a tabindex="-1" href="#ex-Optimization-2" title="Copy heading and permalink for Exercise 2" aria-label="Copy heading and permalink for Exercise 2">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ex-Optimization-3"><h3 class="heading"><span class="codenumber">3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
@@ -1532,9 +1582,8 @@ A = 2k\pi r^2 + 2\pi r h\text{.}
 <div class="introduction" id="ex-Optimization-4-1">
 <div class="para" id="ex-Optimization-4-1-1">Consider a box created from an 18in square piece of material. We form the box by cutting an <span class="process-math">\(h\)</span>-inch square out of each corner, and folding the sides up along the dotted lines.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-Optimization-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<figure class="figure figure-like" id="fig-Opt-Box"><div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="external/./ApplicationsDerivatives/opt-Box.png" class="contained" alt="A square with a dotted line square set inside of it, as if to fold on. The folds are labeled b. In each corner is a small cutout square, h by h. The total width of the square is 18."></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.5.5<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Material for the box.<div class="autopermalink" aria-hidden="true" data-description="Figure 4.5.5"><a tabindex="-1" href="#fig-Opt-Box" title="Copy heading and permalink for Figure 4.5.5" aria-label="Copy heading and permalink for Figure 4.5.5">🔗</a></div></figcaption>
-</figure>
+<div class="interactive-iframe-container"><iframe id="ex-Optimization-4-1-2" style="width:600px; height:600px; display: block; " src="ex-Optimization-4-1-2-if.html" data-doenet-coordinate="true"></iframe></div>
+<div class="interactive-iframe-container__opener"><a href="ex-Optimization-4-1-2.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
 </div>
 <article class="task exercise-like" id="ex-Optimization-4-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
 <div class="para" id="ex-Optimization-4-2-1-1">What are the dimensions of the resulting open-topped box?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-Optimization-4-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -1564,17 +1613,15 @@ A = 2k\pi r^2 + 2\pi r h\text{.}
 </article>
 <article class="exercise exercise-like" id="ex-Optimization-5"><h3 class="heading"><span class="codenumber">5<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
 <div class="para" id="ex-Optimization-5-1-1">A trucking service is looking to add a route to their plan, but the road that they are considering passes through a tunnel. The top of the opening above the driving lane is formed by the curve <span class="process-math">\(y=4-\dfrac{4}{27}x^3\text{.}\)</span> The width from the center line to the edge of the tunnel is 3 meters. What are the dimensions for the largest rectangular trailer the trucking service could pull through the tunnel?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-Optimization-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div> 
-<figure class="figure figure-like" id="fig-Opt-Truck"><div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="external/./ApplicationsDerivatives/opt-Truck.png" class="contained" alt="A curve labeled y=4-4x^3/27 for x between 0 and 3. There is a rectangle spanning from the origin to the curve, touching the curve at (x,y). The height of the rectangle is labeled y, and the width is labeled x."></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.5.6<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The truck in the tunnel.<div class="autopermalink" aria-hidden="true" data-description="Figure 4.5.6"><a tabindex="-1" href="#fig-Opt-Truck" title="Copy heading and permalink for Figure 4.5.6" aria-label="Copy heading and permalink for Figure 4.5.6">🔗</a></div></figcaption>
-</figure><div class="autopermalink" aria-hidden="true" data-description="Exercise 5"><a tabindex="-1" href="#ex-Optimization-5" title="Copy heading and permalink for Exercise 5" aria-label="Copy heading and permalink for Exercise 5">🔗</a></div>
+</div> <div class="interactive-iframe-container"><iframe id="ex-Optimization-5-1-2" style="width:600px; height:600px; display: block; " src="ex-Optimization-5-1-2-if.html" data-doenet-coordinate="true"></iframe></div>
+<div class="interactive-iframe-container__opener"><a href="ex-Optimization-5-1-2.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 5"><a tabindex="-1" href="#ex-Optimization-5" title="Copy heading and permalink for Exercise 5" aria-label="Copy heading and permalink for Exercise 5">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ex-Optimization-6"><h3 class="heading"><span class="codenumber">6<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
 <div class="para" id="ex-Optimization-6-1-1">A circular area of radius 20ft. is surrounded by a paved pathway. A lamp post is placed in the middle of the circular area. What height should the light be to illuminate the walk most strongly? The intensity of illumination is <span class="process-math">\(I=\dfrac{\sin\theta}{s}\)</span> where <span class="process-math">\(s\)</span> is the distance form the light source and <span class="process-math">\(\theta\)</span> is the angle at which the light hits the surface.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-Optimization-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div> 
-<figure class="figure figure-like" id="fig-Opt-Light"><div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="external/./ApplicationsDerivatives/opt-Light.png" class="contained" alt="A lamp post stands in the middle of a circle on the ground. The post forms a right triangle, where the line connecting the light to the circle is labeled s. The radius of the circle/base of the triangle is labeled 20. The angle formed with the ground is labeled theta."></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.5.7<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>A solitary lampost.<div class="autopermalink" aria-hidden="true" data-description="Figure 4.5.7"><a tabindex="-1" href="#fig-Opt-Light" title="Copy heading and permalink for Figure 4.5.7" aria-label="Copy heading and permalink for Figure 4.5.7">🔗</a></div></figcaption>
-</figure><div class="autopermalink" aria-hidden="true" data-description="Exercise 6"><a tabindex="-1" href="#ex-Optimization-6" title="Copy heading and permalink for Exercise 6" aria-label="Copy heading and permalink for Exercise 6">🔗</a></div>
+</div> <div class="interactive-iframe-container"><iframe id="ex-Optimization-6-1-2" style="width:600px; height:600px; display: block; " src="ex-Optimization-6-1-2-if.html" data-doenet-coordinate="true"></iframe></div>
+<div class="interactive-iframe-container__opener"><a href="ex-Optimization-6-1-2.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 6"><a tabindex="-1" href="#ex-Optimization-6" title="Copy heading and permalink for Exercise 6" aria-label="Copy heading and permalink for Exercise 6">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Practice Problems"><a tabindex="-1" href="#ex-Optimization" title="Copy heading and permalink for Practice Problems" aria-label="Copy heading and permalink for Practice Problems">🔗</a></div>
 </section><div class="autopermalink" aria-hidden="true" data-description="Section 4.5: Optimization"><a tabindex="-1" href="#sec-Optimization" title="Copy heading and permalink for Section 4.5: Optimization" aria-label="Copy heading and permalink for Section 4.5: Optimization">🔗</a></div>
 </section>
