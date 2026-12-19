@@ -33,6 +33,42 @@
                 Let's say we're looking at two positive numbers that add up to 7. What is the maximum product that we can get when we multiply these two numbers together?
             </p>
         </statement>
+        <solution>
+            <p>
+                Let's call our two numbers <m>a</m> and <m>b</m>. Then, we care about a product of these two numbers: <m>P=ab</m>. We know that the two numbers have to add to 7, so we have: <m>a+b=7</m> as the constraint. We can use this to create a function of one variable: since <m>b=7-a</m>, we get:
+                <md>
+                    <mrow>P(a) \amp =a(7-a)</mrow>
+                    <mrow>P(a) \amp = 7a-a^2</mrow>
+                </md>
+                
+            </p>
+            <p>
+                These numbers have to be positive, so we know that <m>a,b\gt 0</m>, but we also know that means that <m>a,b\lt 7</m>. Since we're using <m>a</m> as the input variable for our function, we can say that our domain is <m>0\lt a\lt 7</m> or <m>(0,7)</m>.
+            </p>
+            <p>
+                So, our calculus statement is: We want to find the maximum of the function <m>P(a)=7a-a^2</m> on <m>(0,7)</m>.
+            </p>
+            <p>
+                Now, we can do some calculus:
+                <md>
+                    <mrow>P'(a) \amp = 7-2a</mrow>
+                    <mrow> a \amp = \frac{7}{2}</mrow>
+                </md>
+                Let's apply the Second Derivative Test:
+                <md>
+                    <mrow>P''(a) \amp = -2</mrow>
+                    <mrow>P''\left(\frac{7}{2}\right) \amp \lt 0</mrow>
+                </md>
+                Since <m>P(a)</m> is concave down at this horizontal tangent line, there is a local maximum at <m>a = \frac{7}{2}</m>, and so a global maximum occurs there as well.
+            </p>
+            <p>
+                The maximum product is:
+                <md>
+                    P\left(\frac{7}{2}\right) = \frac{49}{4}
+                </md>
+                
+            </p>
+        </solution>
     </exercise>
     <exercise>
         <statement>
