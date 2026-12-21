@@ -35,7 +35,7 @@
         </statement>
         <solution>
             <p>
-                Let's call our two numbers <m>a</m> and <m>b</m>. Then, we care about a product of these two numbers: <m>P=ab</m>. We know that the two numbers have to add to 7, so we have: <m>a+b=7</m> as the constraint. We can use this to create a function of one variable: since <m>b=7-a</m>, we get:
+                Let's call our two numbers <m>a</m> and <m>b</m>. Then, we care about a product of these two numbers: <m>P=ab</m>. We know that the two numbers have to add to 7, so we have: <m>a+b=7</m> as the constraint. We can use this to create a function of one variable. Since <m>b=7-a</m>, we get:
                 <md>
                     <mrow>P(a) \amp =a(7-a)</mrow>
                     <mrow>P(a) \amp = 7a-a^2</mrow>
@@ -76,6 +76,34 @@
                 Out of all of the rectangles that have an area of 24 square units, which one has the smallest perimeter? Report the dimensions and the perimeter.
             </p>
         </statement>
+        <solution>
+            <p>
+                We'll call the two dimensions of the rectangle <m>x</m> and <m>y</m>. Then, we care about the perimeter of the rectangle, <m>P=2x+2y</m>. We know that the area is 24, and so <m>xy=24</m>. We can use this to create a function of one variable. Since <m>y=\frac{24}{x}</m>, we get:
+                <md>
+                    <mrow> P(x) \amp = 2x+2\left(\frac{24}{x}\right) </mrow>
+                    <mrow> \amp = 2x + \frac{48}{x}</mrow>
+                </md>
+                The side lengths of the rectangle need to be positive, and so we can say that our domain is <m>x\gt 0</m> or <m>(0,\infty)</m>.
+            </p>
+            <p>
+                So, our calculus statement is: We want to find the minimum of the function <m>P(x) = 2x+\frac{48}{x}</m> on <m>(0,\infty)</m>.
+            </p>
+            <p>
+                Now, we can do some calculus:
+                <md>
+                    <mrow>P'(x) \amp = 2-\frac{48}{x^2}</mrow>
+                    <mrow>0 \amp = 2-\frac{48}{x^2}</mrow>
+                    <mrow>x^2 \amp = 24</mrow>
+                    <mrow>x \amp = \sqrt{24}</mrow>
+                </md>
+                We can apply the Second Derivative Test:
+                <md>
+                    <mrow>P''(x) \amp = \frac{96}{x^3}</mrow>
+                    <mrow>P''(\sqrt{24}) \amp \gt 0</mrow>
+                </md>
+                Since <m>P(x)</m> is concave up at this critical point, there is a local minimum when <m>x=\sqrt{24}</m>. The dimensions of the rectangle is <m>\sqrt{24}\times\sqrt{24}</m> and it has a perimeter of <m>2\sqrt{24}</m>.
+            </p>
+        </solution>
     </exercise>
     <exercise>
         <introduction>
@@ -94,6 +122,11 @@
                     What are the dimensions of the resulting open-topped box?
                 </p>
             </statement>
+            <solution>
+                <p>
+                    The box is <m>b\times b\times h</m>
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -101,6 +134,11 @@
                     How are the values <m>b</m> and <m>h</m> related to each other?
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <m>b+2h=18</m>
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -108,6 +146,11 @@
                     What is the largest possible value for <m>h</m>? What is the corresponding value of <m>b</m>?
                 </p>
             </statement>
+            <solution>
+                <p>
+                    When <m>h=18</m>, <m>b=0</m>.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -115,6 +158,11 @@
                     What is the smallest possible value for <m>h</m>? What is the corresponding value of <m>b</m>?
                 </p>
             </statement>
+            <solution>
+                <p>
+                    When <m>h=0</m>, <m>b=9</m>.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -122,12 +170,32 @@
                     Find the value for <m>h</m> that maximizes the volume of the box. What is the maximum volume? What are the dimensions of the box?
                 </p>
             </statement>
+            <solution>
+                <p>
+                    We're working with the function <m>V=b^2h</m>, where we know that <m>h=9-\dfrac{b}{2}</m>. So then <m>V(b) = b^2\left(9-\dfrac{b}{2}\right) = 9b^2-\dfrac{b^3}{2}</m>.
+                </p>
+                <p>
+                    We want to find the maximum of <m>V(b)=9b^2-\dfrac{b^3}{2}</m> on <m>[0,9]</m>.
+                    <md>
+                        <mrow>V'(b) \amp = 18b - \frac{3b^2}{2}</mrow>
+                        <mrow>0 \amp = b\left(18-\frac{3b}{2}\right)</mrow>
+                        <mrow>b \amp = 0, 12</mrow>
+                    </md>
+                    Now, we can check the volumes at the relevant values of <m>b</m>:
+                    <md>
+                        <mrow>V(0) \amp = 0</mrow>
+                        <mrow>V(12) \amp = 432</mrow>
+                        <mrow>V(9) \amp = 0</mrow>
+                    </md>
+                    A box with dimensions <m>3\times 3\times 12</m> gives a maximum volume of 432 cubic inches.
+                </p>
+            </solution>
         </task>
     </exercise>
     <exercise>
         <statement>
             <p>
-                A trucking service is looking to add a route to their plan, but the road that they are considering passes through a tunnel. The top of the opening above the driving lane is formed by the curve <m>y=4-\dfrac{4}{27}x^3</m>. The width from the center line to the edge of the tunnel is 3 meters. What are the dimensions for the largest rectangular trailer the trucking service could pull through the tunnel?
+                A trucking service is looking to add a route to their plan, but the road that they are considering passes through a tunnel. The top of the opening above the driving lane is formed by the curve <m>y=4-\dfrac{4x^3}{27}</m>. The width from the center line to the edge of the tunnel is 3 meters. What are the dimensions for the largest rectangular trailer the trucking service could pull through the tunnel?
             </p>
             <interactive  platform="doenetml">
                 <slate surface="doenetml">
@@ -135,6 +203,24 @@
                 </slate>   
             </interactive>
         </statement>
+        <solution>
+            <p>
+                We've labeled the sides of the rectangle (dimensions of the trailer) <m>x</m> and <m>y</m>, and we'll be working with the formula <m>A=xy</m>. We know that the side lengths are related using the curve <m>y=4-\dfrac{4x^3}{27}</m>.
+            </p>
+            <p>
+                We want to find the maximum of <m>A(x) = 4x-\frac{4x^4}{27}</m> on <m>[0,3]</m>.
+                <md>
+                    <mrow>A'(x) \amp = 4-\frac{16x^3}{27}</mrow>
+                    <mrow> 0 \amp = 4-\frac{16x^3}{27}</mrow>
+                    <mrow>x^3 \amp = \frac{27}{4}</mrow>
+                    <mrow>x \amp = \frac{3}{\sqrt[3]{4}}</mrow>
+                    <mrow> A(0) \amp 0</mrow>
+                    <mrow> A\left(\frac{3}{\sqrt[3]{4}}\right) \amp = \frac{9}{\sqrt[3]{4}}</mrow>
+                    <mrow>A(3) \amp = 0</mrow>
+                </md>
+                The largest trailer that this company can use is <m>\frac{3}{\sqrt[3]{4}}</m> meters wide and 3 meters tall.
+            </p>
+        </solution>
     </exercise>
     <exercise>
         <statement>
@@ -147,5 +233,57 @@
                 </slate>   
             </interactive>
         </statement>
+        <solution>
+            <p>
+                We are working with the function <m>I=\dfrac{\sin(\theta)}{s}</m>, but we can write this in terms of the lamppost's height, <m>h</m>. We know that <m>\sin(\theta) = \dfrac{h}{s}</m> and, using the Pythagorean Theorem, we know that <m>s = \sqrt{h^2+400}</m>.
+            </p>
+            <p>
+                So, we want to find the maximum of <m>I(h) = \dfrac{h}{h^2+400}</m> on the interval <m>[0,\infty)</m>.
+                <md>
+                    <mrow>I'(h) \amp = \frac{400-h^2}{(h^2+400)^2} </mrow>
+                    <mrow> I'(h) \amp = \frac{(20-h)(20+h)}{(h^2+400)^2}</mrow>
+                    <mrow>h \amp = 20</mrow>
+                </md>
+                Let's apply the First Derivative Test:
+            </p>
+            <tabular halign="center" top="medium">
+                    <col width="20%" top="medium"/>
+                    <col width="20%" top="medium"/>
+                    <col width="20%" top="medium"/>
+                    <col width="20%" top="medium"/>
+                    <col width="20%" top="medium"/>
+                    <row bottom="minor">
+                        <cell><p><m>h</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>(0, 20)</m></p></cell>
+                        <cell><p><m>20</m></p></cell>
+                        <cell><p><m>(20,\infty)</m></p></cell>
+                    </row>
+                    <row bottom="minor">
+                        <cell><p><m>I'</m></p></cell>
+                        <cell><p>does not exist</p></cell>
+                        <cell><p><m>\oplus</m></p></cell>
+                        <cell><p><m>0</m></p></cell>
+                        <cell><p><m>\ominus</m></p></cell>
+                    </row>
+                    <row>
+                        <cell><p><m>I</m></p></cell>
+                        <cell><p><m>(0,0)</m></p></cell>
+                        <cell><p><m>\nearrow</m></p></cell>
+                        <cell><p><m>\left(20, \frac{1}{40}\right)</m></p></cell>
+                        <cell><p><m>\searrow</m></p></cell>
+                    </row>
+                    <row bottom="medium">
+                        <cell><p></p></cell>
+                        <cell><p></p></cell>
+                        <cell><p>increasing</p></cell>
+                        <cell><p>local maximum</p></cell>
+                        <cell><p>decreasing</p></cell>
+                    </row>
+                </tabular>
+                <p>
+                    So there is a maximum at <m>h=20</m>, and so the optimal height is 20 feet tall.
+                </p>
+        </solution>
     </exercise>
 </exercises>
