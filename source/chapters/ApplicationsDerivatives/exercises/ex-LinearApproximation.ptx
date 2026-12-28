@@ -9,9 +9,23 @@
     <exercise>
         <statement>
             <p>
-                or some function <m>f(x)</m> that is differentiable everywhere, how could we use the concepts of linear approximation to find an approximate value <m>f(0.0001)</m>?
+                For some function <m>f(x)</m> that is differentiable everywhere, how could we use the concepts of linear approximation to find an approximate value <m>f(0.0001)</m>?
             </p>
         </statement>
+        <solution>
+            <p>
+                We can build a linear approximation centered at <m>x=0</m>:
+                <md>
+                    L(x)=f'(0)(x-0)+f(0)
+                </md>.
+                Then, we can evaluate this at <m>x=0.0001</m>:
+                <md>
+                    <mrow>L(x) \amp \approx f(x) \amp \text{for <m>x</m>-values near 0}</mrow>
+                    <mrow>L(0.0001) \amp \approx f(0.0001)</mrow>
+                </md>
+                
+            </p>
+        </solution>
     </exercise>
     <exercise>
         <statement>
@@ -49,6 +63,15 @@
                     <m>f(x) = \sqrt{x}</m> centered at <m>x=4</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp =\frac{1}{2\sqrt{x}}</mrow>
+                        <mrow>L(x) \amp = f'(4)(x-4)+f(4)</mrow>
+                        <mrow> \amp =\frac{1}{4}(x-4)+2</mrow>
+                    </md>
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -56,6 +79,16 @@
                     <m>f(x) = \sin{x}</m> centered at <m>x=0</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp = \cos(x)</mrow>
+                        <mrow>L(x) \amp = f'(0)(x-0)+f(0)</mrow>
+                        <mrow> \amp = 1(x-0)+0</mrow>
+                        <mrow> \amp = x</mrow>
+                    </md>
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -63,6 +96,16 @@
                     <m>f(x) = \cos{x}</m> centered at <m>x=0</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp =-\sin(x)</mrow>
+                        <mrow>L(x) \amp = f'(0)(x-0)+f(0)</mrow>
+                        <mrow> \amp = 0(x-0)+1</mrow>
+                        <mrow> \amp = 1</mrow>
+                    </md>
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -70,6 +113,16 @@
                     <m>f(x) = \ln{x}</m> centered at <m>x=1</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp = \frac{1}{x}</mrow>
+                        <mrow>L(x) \amp = f'(1)(x-1)+f(1)</mrow>
+                        <mrow> \amp = 1(x-1)+0</mrow>
+                        <mrow> \amp = x-1</mrow>
+                    </md>
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -77,6 +130,15 @@
                     <m>f(x) = \sqrt[3]{x}</m> centered at <m>x=8</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp = \frac{1}{3\sqrt[3]{x^2}}</mrow>
+                        <mrow>L(x) \amp = f'(8)(x-8)+f(8)</mrow>
+                        <mrow> \amp = \frac{1}{12}(x-8)+2</mrow>
+                    </md>
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -84,6 +146,15 @@
                     <m>f(x) = \dfrac{1}{x}</m> centered at <m>x=4</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f'(x) \amp = -\frac{1}{x^2}</mrow>
+                        <mrow>L(x) \amp = f'(4)(x-4)+f(4)</mrow>
+                        <mrow> \amp = -\frac{1}{16}(x-4)+\frac{1}{4}</mrow>
+                    </md>
+                </p>
+            </solution>
         </task>
     </exercise>
     <exercise>
@@ -98,6 +169,17 @@
                    <m>\sqrt{3.9}</m> 
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f(3.9) \amp \approx L(3.9) </mrow>
+                        <mrow>\sqrt{3.9} \amp \approx \frac{1}{4}(3.9-4)+2</mrow>
+                        <mrow> \amp \approx \frac{1}{4}(-0.1)+2</mrow>
+                        <mrow> \amp \approx 1.975</mrow>
+                    </md>
+                    
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -105,6 +187,15 @@
                     <m>\sin(-0.0002)</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f(-0.0002) \amp \approx L(-0.0002)</mrow>
+                        <mrow>\sin(-0.0002) \amp \approx -0.0002</mrow>
+                    </md>
+                    
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -112,6 +203,15 @@
                     <m>\cos(0.001)</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f(0.001) \amp \approx L(0.001)</mrow>
+                        <mrow>\cos(0.001) \amp \approx 1</mrow>
+                    </md>
+                    
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -119,6 +219,16 @@
                     <m>\ln(2)</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f(2) \amp \approx L(2)</mrow>
+                        <mrow>\ln(2) \amp \approx 2-1</mrow>
+                        <mrow> \amp \approx 1</mrow>
+                    </md>
+                    
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -126,6 +236,16 @@
                     <m>\sqrt[3]{9}</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f(9) \amp \approx L(9)</mrow>
+                        <mrow>\sqrt[3]{9} \amp \approx \frac{1}{12}(9-8)+2</mrow>
+                        <mrow> \amp \approx \frac{49}{24}</mrow>
+                    </md>
+                    
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -133,6 +253,16 @@
                     <m>\dfrac{1}{4.0001}</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>f(4.0001) \amp \approx L(4.0001)</mrow>
+                        <mrow>\frac{1}{4.0001} \amp \approx -\frac{1}{16}(4.0001-4)+\frac{1}{4}</mrow>
+                        <mrow> \amp \approx \frac{39999}{160000}</mrow>
+                    </md>
+                    
+                </p>
+            </solution>
         </task>
     </exercise>
     <exercise>
