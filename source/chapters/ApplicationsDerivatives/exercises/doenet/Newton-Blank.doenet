@@ -1,0 +1,40 @@
+<setup>
+  <derivative name="dfCheck">$f</derivative>
+  <math name="xNew" simplify displayDecimals="3">$xCurrent - $$f($xCurrent)/$$df($xCurrent)</math>
+</setup>
+
+<p>
+  <em>Instructions:</em> Input a function, <m>f(x)</m>, and an <m>x</m>-value below to compute one iteration of Newton's Method.
+</p>
+<sideBySide>
+  <p>
+    <mathInput name="f">
+      <label><m>f(x) = </m></label>
+      x^3-5
+    </mathInput>
+  </p>
+  <p>
+    <mathInput name="df">
+      <label><m>f'(x) = </m></label>
+      3x^2
+    </mathInput>
+  </p>
+</sideBySide>
+
+<feedback condition="$df != $dfCheck">
+  Careful! Your derivative isn't right, and that means that these approximations won't be correct!
+</feedback>
+
+<p>
+  <mathInput name="xCurrent">
+    <label><m>x_{\text{current}} = </m></label>
+    2
+  </mathInput>
+</p>
+
+The value computed is:
+
+<md>
+  <mrow>x_{\text{next}} \amp = $xCurrent - \frac{f($xCurrent)}{f'($xCurrent)}</mrow>
+  <mrow> \amp = $xNew.number</mrow>
+</md>

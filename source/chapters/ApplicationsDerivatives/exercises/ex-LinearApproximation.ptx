@@ -299,6 +299,19 @@
                     <m>(5.985)^2</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    We'll use <m>f(x)=x^2</m> centered at <m>x=6</m>.
+                    <md>
+                        <mrow>f'(x) \amp = 2x</mrow>
+                        <mrow>L(x) \amp = 12(x-6)+36</mrow>
+                        <mrow>f(5.985) \amp \approx L(5.985)</mrow>
+                        <mrow>(5.985)^2 \amp \approx 12(-0.015)+36</mrow>
+                        <mrow> \amp \approx 35.82</mrow>
+                    </md>
+                    Since <m>f(x)=x^2</m> is concave up at <m>x=6</m>, then we know that the approximation from the tangent line is an underapproximation.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -306,13 +319,40 @@
                     <m>(2.013)^3</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    We'll use the function <m>f(x)=x^3</m> centered at <m>x=2</m>.
+                    <md>
+                        <mrow>f'(x) \amp = 3x^2</mrow>
+                        <mrow>L(x) \amp = 12(x-2)+8</mrow>
+                        <mrow>f(2.013) \amp \approx L(2.013)</mrow>
+                        <mrow>(2.013)^3 \amp \approx 12(2.013-2)+8</mrow>
+                        <mrow> \amp \approx 36.156</mrow>
+                    </md>
+                    Since <m>f(x)=x^3</m> is concave up at <m>x=2</m>, we know that the approximation from the tangent line is an underapproximation.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
                 <p>
-                    <m>\cos(3)</m>
+                    <m>\dfrac{1}{1.003}</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    We'll use the function <m>f(x)=\dfrac{1}{x}</m> centered at <m>x=1</m>.
+                    <md>
+                        <mrow>f'(x) \amp = -\frac{1}{x^2}</mrow>
+                        <mrow>L(x) \amp = -(x-1)+1</mrow>
+                        <mrow> \amp = 2-x</mrow>
+                        <mrow>f(1.003) \amp \approx L(1.003)</mrow>
+                        <mrow>\frac{1}{1.003} \amp \approx 2-1.003</mrow>
+                        <mrow> \amp \approx 0.997</mrow>
+                    </md>
+                    Since <m>f(x)=\dfrac{1}{x}</m> is concave up at <m>x=1</m>, we know that the approximation from the tangent line is an underapproximation.
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -320,6 +360,20 @@
                     <m>e^{0.01}</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    We'll use <m>f(x) = e^x</m> centered at <m>x=0</m>.
+                    <md>
+                        <mrow>f'(x) \amp = e^x</mrow>
+                        <mrow>L(x) \amp = 1(x-0)+1</mrow>
+                        <mrow> \amp = x+1</mrow>
+                        <mrow>f(0.01) \amp \approx L(0.01)</mrow>
+                        <mrow>e^{0.01} \amp 0.01+1</mrow>
+                        <mrow> \amp \approx 1.01</mrow>
+                    </md>
+                    Since <m>f(x)=e^x</m> is concave up at <m>x=0</m>, we know that the approximation from the tangent line is an underapproximation.
+                </p>
+            </solution>
         </task>
     </exercise>
     <exercise>
@@ -332,7 +386,7 @@
     <exercise>
         <introduction>
             <p>
-                Explain how we cam use Newton's method to approximate:
+                Explain how we can use Newton's method to approximate:
             </p>
         </introduction>
         <task>
@@ -357,60 +411,91 @@
             </statement>
         </task>
     </exercise>
-    <exercise>
+    <exercisegroup>
+        <title>Newton's Method Calculations</title>
         <introduction>
             <p>
-                Use Newton's method to find a zero for each function using the initial value given. Stop approximating when you get successive approximations that are within <m>0.001</m> of each other.
+                For the following practice problems, feel free to use the calculator below to assist with the Newton's Method.
             </p>
+            <interactive platform="doenetml" width="95%" aspect="1:1">
+                <slate surface="doenetml">
+                    <xi:include parse="text" href="./doenet/Newton-Blank.doenet"/>
+                </slate>
+            </interactive>
         </introduction>
-        <task>
+        <exercise>
+            <introduction>
+                <p>
+                    Use Newton's method to find a zero for each function using the initial value given. Stop approximating when you get successive approximations that are within <m>0.001</m> of each other.
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <m>f(x) = x^3-5</m> with <m>x_0 = 2</m>
+                    </p>
+                </statement>
+                <solution>
+                    <p>
+                        <md>
+                            <mrow>x_1 \amp = 1.75</mrow>
+                            <mrow>x_2 \amp = 1.711</mrow>
+                            <mrow>x_3 \amp = 1.710</mrow>
+                        </md>
+                    </p>
+                </solution>
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>f(x) = x\cos(x)</m> with <m>x_0 = 2</m>
+                    </p>
+                </statement>
+                <solution>
+                    <p>
+                        <md>
+                            <mrow>x_1 \amp = 1.628</mrow>
+                            <mrow>x_2 \amp = 1.573</mrow>
+                            <mrow>x_3 \amp = 1.571</mrow>
+                        </md>
+                    </p>
+                </solution>
+            </task>
+        </exercise>
+        <exercise>
+            <introduction>
+                <p>
+                    Use Newton's method to find an intersection point between the two curves. Stop approximating when you get successive approximations that are within <m>0.001</m> of each other. Feel free to use a graphing utility like desmos.com to graph the curves and pick a reasonable stating value.
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <m>y=x^2</m> and <m>y=\sin(x)</m> (Note: these curves intersect at <m>x=0</m>. Find the second intersection point.)
+                    </p>
+                </statement>
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>y = e^x</m> and <m>y = \sqrt{x}+2</m>
+                    </p>
+                </statement>
+            </task>
+        </exercise>
+        <exercise>
             <statement>
                 <p>
-                    <m>f(x) = x^3-5</m> with <m>x_0 = 2</m>
+                    Find/approximate the absolute maximum and absolute minimum of <m>y=x\sin(x)</m> on <m>[0,6]</m> using Newton's method (and any other techniques or concepts we've used).
                 </p>
             </statement>
-        </task>
-        <task>
+        </exercise>
+        <exercise>
             <statement>
                 <p>
-                    <m>f(x) = x\cos(x)</m> with <m>x_0 = 2</m>
+                    Find/approximate the inflection point of <m>y=\dfrac{x^3}{10} + e^x</m>  using Newton's method (and any other techniques or concepts we've used).
                 </p>
             </statement>
-        </task>
-    </exercise>
-    <exercise>
-        <introduction>
-            <p>
-                Use Newton's method to find an intersection point between the two curves. Stop approximating when you get successive approximations that are within <m>0.001</m> of each other. Feel free to use a graphing utility like desmos.com to graph the curves and pick a reasonable stating value.
-            </p>
-        </introduction>
-        <task>
-            <statement>
-                <p>
-                     <m>y=x^2</m> and <m>y=\sin(x)</m> (Note: these curves intersect at <m>x=0</m>. Find the second intersection point.)
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                     <m>y = e^x</m> and <m>y = \sqrt{x}+2</m>
-                </p>
-            </statement>
-        </task>
-    </exercise>
-    <exercise>
-        <statement>
-            <p>
-                Find/approximate the absolute maximum and absolute minimum of <m>y=x\sin(x)</m> on <m>[0,6]</m> using Newton's method (and any other techniques or concepts we've used).
-            </p>
-        </statement>
-    </exercise>
-    <exercise>
-        <statement>
-            <p>
-                Find/approximate the inflection point of <m>y=\dfrac{x^3}{10} + e^x</m>  using Newton's method (and any other techniques or concepts we've used).
-            </p>
-        </statement>
-    </exercise>
+        </exercise>
+    </exercisegroup>
 </exercises>
