@@ -474,6 +474,11 @@
                         <m>y=x^2</m> and <m>y=\sin(x)</m> (Note: these curves intersect at <m>x=0</m>. Find the second intersection point.)
                     </p>
                 </statement>
+                <solution>
+                    <p>
+                        You can choose different starting points, but the intersection point is at <m>x\approx 0.877</m>.
+                    </p>
+                </solution>
             </task>
             <task>
                 <statement>
@@ -481,6 +486,11 @@
                         <m>y = e^x</m> and <m>y = \sqrt{x}+2</m>
                     </p>
                 </statement>
+                <solution>
+                    <p>
+                        You can choose different starting points, but the intersection point is at <m>x\approx 1.117</m>.
+                    </p>
+                </solution>
             </task>
         </exercise>
         <exercise>
@@ -489,6 +499,17 @@
                     Find/approximate the absolute maximum and absolute minimum of <m>y=x\sin(x)</m> on <m>[0,6]</m> using Newton's method (and any other techniques or concepts we've used).
                 </p>
             </statement>
+            <solution>
+                <p>
+                    To find the critical points, we'll need to find solutions to <m>y'=0</m>. We can use <m>y'=\sin(x)+x\cos(x)</m> as <m>f(x)</m>, and <m>y''=2\cos(x)-x\sin(x)</m> as <m>f'(x)</m>. Then, the critical point is at <m>x\approx 4.913</m>.
+                    <md>
+                        <mrow>f(0) \amp = 0</mrow>
+                        <mrow>f(4.913) \amp \approx -4.814</mrow>
+                        <mrow>f(6) \amp \approx -1.676</mrow>
+                    </md>
+                    Thus, the maximum is <m>0</m> and the minimum is <m>-4.814</m>.
+                </p>
+            </solution>
         </exercise>
         <exercise>
             <statement>
@@ -496,6 +517,11 @@
                     Find/approximate the inflection point of <m>y=\dfrac{x^3}{10} + e^x</m>  using Newton's method (and any other techniques or concepts we've used).
                 </p>
             </statement>
+            <solution>
+                <p>
+                    To find the inflection point, we will need to solve <m>y''=0</m>. We can use <m>y''=\frac{3x}{5} + e^x</m> as <m>f(x)</m> and so <m>f'(x) = \frac{3}{5}+e^x</m>. Then, <m>y''=0</m> when <m>x\approx -0.771</m>. Since <m>y''\lt 0</m> when <m>x\lt -0.771</m> and <m>y''\gt 0</m> when <m>x\gt -0.771</m>, there is an inflection point here.
+                </p>
+            </solution>
         </exercise>
     </exercisegroup>
 </exercises>
