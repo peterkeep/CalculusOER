@@ -46,6 +46,16 @@
                     Evaluate this limit using L'Hôpital's Rule.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>\lim_{x\to -2} \left(\frac{x+2}{x^2-4}\right)\amp \stackrel{?}{\to} \frac{0}{0}</mrow>
+                        <mrow> \amp = \lim_{x\to-2} \left(\frac{1}{2x}\right)</mrow>
+                        <mrow> \amp = -\frac{1}{4}</mrow>
+                    </md>
+                    
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -53,6 +63,17 @@
                     Evaluate this limit without using L'Hôpital's Rule. Instead, use some algebraic manipulation of the function.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                         <mrow>\lim_{x\to -2} \left(\frac{x+2}{x^2-4}\right)\amp \stackrel{?}{\to} \frac{0}{0}</mrow>
+                         <mrow> \amp = \lim_{x\to-2} \left(\frac{x+2}{(x+2)(x-2)}\right)</mrow>
+                         <mrow> \amp = \lim_{x\to-2} \left( \frac{1}{x-2}\right)</mrow>
+                         <mrow> \amp = -\frac{1}{4}</mrow>
+                    </md>
+                    
+                </p>
+            </solution>
         </task>
     </exercise>
     <exercise>
@@ -67,6 +88,15 @@
                     Evaluate this limit using L'Hôpital's Rule.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>\lim_{x\to 3} \left(\frac{2+\frac{3}{x}-x}{x-3}\right) \amp \stackrel{?}{\to} \frac{0}{0}</mrow>
+                        <mrow> \amp = \lim_{x\to 3} \left(\frac{-\frac{3}{x^2}-1}{1}\right)</mrow>
+                        <mrow> \amp = -\frac{4}{3}</mrow>
+                    </md>
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -74,6 +104,18 @@
                     Evaluate this limit without using L'Hôpital's Rule. Instead, use some algebraic manipulation of the function.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>\lim_{x\to 3} \left(\frac{2+\frac{3}{x}-x}{x-3}\right) \amp \stackrel{?}{\to} \frac{0}{0}</mrow>
+                        <mrow> \amp = \lim_{x\to 3} \left(\frac{2x+3-x^2}{x(x-3)}\right)</mrow>
+                        <mrow> \amp = \lim_{x\to 3} \left(\frac{-(x-3)(x+1)}{x(x-3)}\right)</mrow>
+                        <mrow> \amp = \lim_{x\to 3} \left(\frac{-(x+1)}{x}\right)</mrow>
+                        <mrow> \amp = - \frac{4}{3}</mrow>
+                    </md>
+                    
+                </p>
+            </solution>
         </task>
     </exercise>
     <exercise>
