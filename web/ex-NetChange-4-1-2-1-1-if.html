@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-0 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+</style>
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@doenet/standalone@latest/style.css">
+<script onload="onLoad()" type="module" src="https://cdn.jsdelivr.net/npm/@doenet/standalone@latest/doenet-standalone.js"></script><script>function onLoad() {window.renderDoenetViewerToContainer(document.querySelector(".doenetml-applet"))}</script>
+</head>
+<body class="ptx-content ignore-math">
+<div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N} \newcommand{\Z}{\mathbb Z} \newcommand{\Q}{\mathbb Q} \newcommand{\R}{\mathbb R} 
+\newcommand{\ddx}[1]{\frac{d}{dx}\left(#1\right)}
+\newcommand{\Ddx}[1]{\dfrac{d}{dx}\left(#1\right)}
+\newcommand{\dd}[2]{\frac{d#1}{d#2}}
+\newcommand{\Dd}[2]{\dfrac{d#1}{d#2}}
+\newcommand{\dydx}{\frac{dy}{dx}}
+\newcommand{\Dydx}{\dfrac{dy}{dx}}
+\newcommand{\blank}[1]{\underline{\hspace{#1}}} 
+\newcommand{\dint}{\displaystyle \int}
+\newcommand{\va}{┊}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div style="aspect-ratio: ;"><div class="doenetml-applet" data-doenet-add-virtual-keyboard="false" data-doenet-send-resize-events="true">
+<div class="doenetml-loading" style="text-align:center">
+<p><img src="https://www.doenet.org/Doenet_Logo_Frontpage.png"></p>
+<p>Waiting on the page to load...</p>
+</div>
+<script type="text/doenetml">
+                            <setup>
+  <select name="sign">
+    -1
+    1
+  </select>
+  <select name="numzeros">1 2</select>
+  <selectFromSequence name="z" numToSelect="$numzeros" from="1" to="9"/>
+  <selectFromSequence name="end" from="max($z)+1" to="10"/>
+  <repeat name="factors" for="$z" valueName="zero" indexName="a">
+    <math>(t-$z[$a])</math>
+  </repeat>
+  <function name="v" variable="t">
+    <math simplify>$sign<product>$factors</product></math>
+  </function>
+</setup>
+
+<p>Consider an object traveling along a straight line path with velocity <m>v(t) = $v</m> on the interval <m>[0,$end]</m>, where <m>t</m> is measured in seconds and <m>v</m> is measured in feet per second.</p>
+
+<p>
+  <mathInput name="disp" forAnswer="$dispAns">
+    <label>Calculate the displacement of the object on the interval.</label>
+  </mathInput>
+  <conditionalContent>
+    <case condition="$numzeros=1">
+      <answer name="dispAns">
+        <award>
+        <when>
+        $disp = $sign $end / 2 ($end - 2 $z[1])
+        </when>
+      </award>
+      </answer>
+    </case>
+    <case condition="$numzeros=2">
+      <answer name="dispAns">
+      <award>
+        <when>
+        $disp = $sign $end / 6 (6$z[1]$z[2] - 3$z[1] $end - 3$z[2] $end + 2($end)^2)
+        </when>
+      </award>
+      </answer>
+    </case>
+  </conditionalContent>
+</p>
+
+<p><mathInput name="dist" forAnswer="$distAns">
+  <label>Calculate the total distance traveled by the object on the interval.</label>
+</mathInput>
+ <conditionalContent>
+    <case condition="$numzeros=1">
+      <answer name="distAns">
+        <award>
+        <when>
+        $dist = $z[1]^2 /2 + |$end^2 / 2 + $z[1]($z[1] - $end) - $z[1]^2 /2|
+        </when>
+      </award>
+      </answer>
+    </case>
+    <case condition="$numzeros=2">
+      <answer name="distAns">
+      <award>
+        <when>
+        $dist = |min($z)^3 / 6 - min($z)^2 max($z) / 2 + min($z) max($z)^2 / 2 - max($z)^3 / 6| + |min($z)^2 max($z)/2 - min($z)^3/6| + |max($z)^3/6 - min($z) max($z)^2 / 2 - max($z) $end^2 / 2 + min($z) max($z) $end - min($z) $end^2 / 2 + $end^3 / 3|
+        </when>
+      </award>
+      </answer>
+    </case>
+  </conditionalContent>
+</p>
+                        </script>
+</div></div>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-0 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+</style>
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@doenet/standalone@latest/style.css">
+<script onload="onLoad()" type="module" src="https://cdn.jsdelivr.net/npm/@doenet/standalone@latest/doenet-standalone.js"></script><script>function onLoad() {window.renderDoenetViewerToContainer(document.querySelector(".doenetml-applet"))}</script>
+</head>
+<body class="ptx-content ignore-math">
+<div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N} \newcommand{\Z}{\mathbb Z} \newcommand{\Q}{\mathbb Q} \newcommand{\R}{\mathbb R} 
+\newcommand{\ddx}[1]{\frac{d}{dx}\left(#1\right)}
+\newcommand{\Ddx}[1]{\dfrac{d}{dx}\left(#1\right)}
+\newcommand{\dd}[2]{\frac{d#1}{d#2}}
+\newcommand{\Dd}[2]{\dfrac{d#1}{d#2}}
+\newcommand{\dydx}{\frac{dy}{dx}}
+\newcommand{\Dydx}{\dfrac{dy}{dx}}
+\newcommand{\blank}[1]{\underline{\hspace{#1}}} 
+\newcommand{\dint}{\displaystyle \int}
+\newcommand{\va}{┊}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div style="aspect-ratio: ;"><div class="doenetml-applet" data-doenet-add-virtual-keyboard="false" data-doenet-send-resize-events="true">
+<div class="doenetml-loading" style="text-align:center">
+<p><img src="https://www.doenet.org/Doenet_Logo_Frontpage.png"></p>
+<p>Waiting on the page to load...</p>
+</div>
+<script type="text/doenetml">
+                            <setup>
+  <selectFromSequence from="-3" to="5" name="c" exclude="0 1 -1" numToSelect="2"/>
+  <select name="f">
+    x^4-6x^2
+    1/(x^2+3)
+    x^(7/3)
+    x*e^x
+  </select>
+  <number name="n">1</number>
+  <math><m><substitute type="text" match="x^{\frac{7}{3}}" replacement="\sqrt[3]{x^7}">$f.latex</substitute></m></math>
+</setup>
+
+<p>
+  <me>
+    f(x)= <math><m><substitute type="text" match="x^{\frac{7}{3}}" replacement="\sqrt[3]{x^7}">$f.latex</substitute>+$c[1]x+$c[2]</m></math>
+  </me>
+  Find the intervals where <m>f(x)</m> is concave up or concave down and find the locations of any inflection points of <m>f(x)</m>. As you add intervals, write them in order (from least to greatest).
+</p>
+
+<updateValue target="$n" newValue="$n+1" disabled="$n>3">
+  <label>Add an interval</label>
+</updateValue>
+
+<updateValue target="$n" newValue="$n-1" disabled="$n<2">
+  <label>Remove an interval</label>
+</updateValue>
+
+<repeatForSequence valueName="k" from="1" to="$n" name="inputs">
+  <p>
+    <mathInput name="int"><label>On the interval</label></mathInput>, 
+    <choiceInput inline name="df2Sign">
+      <label><m>f''(x)</m> is </label>
+      <choice name="pos"><label>positive</label></choice>
+      <choice name="neg"><label>negative</label></choice>
+      <choice name="zero"><label><m>0</m></label></choice>
+    </choiceInput>
+        and so
+    <choiceInput inline name="fShape">
+      <label><m>f(x)</m> is </label>
+      <choice name="inc"><label>increasing</label></choice>
+      <choice name="dec"><label>decreasing</label></choice>
+      <choice name="cUp"><label>concave up</label></choice>
+      <choice name="cDown"><label>concave down</label></choice>
+      <choice name="const"><label>constant</label></choice>
+    </choiceInput>.
+  </p>
+</repeatForSequence>
+
+<p>List the <m>x</m>-values at which any inflection points of <m>f(x)</m> occur.</p>
+
+<p>
+  <mathInput name="inf" disabled="$noInf"><label>Inflection point(s) at <m>x=</m></label></mathInput>
+</p>
+<p>
+  <booleanInput name="noInf">
+    <label>There are no inflection points.</label>
+  </booleanInput>
+</p>
+
+<conditionalContent>
+  <case condition="$f=x^4-6x^2">
+    <answer>
+      <award matchPartial>
+        <when>
+          $n = 3
+          and 
+          $inputs[1].int = (-infinity,-1) and
+          $inputs[1].df2Sign.selectedValue = positive and
+          $inputs[1].fShape.selectedValue = concave up
+          and
+          $inputs[2].int = (-1,1) and
+          $inputs[2].dfSign.selectedValue = negative and
+          $inputs[2].fShape.selectedValue = concave down
+          and
+          $inputs[3].int = (1, infinity) and
+          $inputs[3].dfSign.selectedValue = positive and
+          $inputs[3].fShape.selectedValue = concave up
+          and
+          $inf = <math>-1, 1</math>
+        </when>
+      </award>
+    </answer>
+  </case>
+  <case condition="$f=1/(x^2+3)">
+    <answer>
+      <award matchPartial>
+        <when>
+          $n = 3
+          and 
+          $inputs[1].int = (-infinity,-1) and
+          $inputs[1].df2Sign.selectedValue = positive and
+          $inputs[1].fShape.selectedValue = concave up
+          and
+          $inputs[2].int = (-1,1) and
+          $inputs[2].dfSign.selectedValue = negative and
+          $inputs[2].fShape.selectedValue = concave down
+          and
+          $inputs[3].int = (1, infinity) and
+          $inputs[3].dfSign.selectedValue = positive and
+          $inputs[3].fShape.selectedValue = concave up
+          and
+          $inf = <math>-1, 1</math>
+        </when>
+      </award>
+    </answer>
+  </case>
+  <case condition="$f=x^(7/3)">
+    <answer>
+      <award matchPartial>
+        <when>
+          $n = 2
+          and 
+          $inputs[1].int = (-infinity,0) and
+          $inputs[1].df2Sign.selectedValue = negative and
+          $inputs[1].fShape.selectedValue = concave down
+          and
+          $inputs[2].int = (0,infinity) and
+          $inputs[2].df2Sign.selectedValue = positive and
+          $inputs[2].fShape.selectedValue = concave up
+          and
+          $inf = 0
+        </when>
+      </award>
+    </answer>
+  </case>
+  <case condition="$f=x e^x">
+    <answer>
+      <award matchPartial>
+        <when>
+          $n = 2
+          and 
+          $inputs[1].int = (-infinity,-2) and
+          $inputs[1].df2Sign.selectedValue = negative and
+          $inputs[1].fShape.selectedValue = concave down
+          and
+          $inputs[2].int = (-2,infinity) and
+          $inputs[2].df2Sign.selectedValue = positive and
+          $inputs[2].fShape.selectedValue = concave up
+          and
+          $inf = -2
+        </when>
+      </award>
+    </answer>
+  </case>
+</conditionalContent>
+
+
+
+                        </script>
+</div></div>
+</body>
+</html>

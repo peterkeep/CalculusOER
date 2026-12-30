@@ -65,14 +65,14 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.4';
+eBookConfig.runestone_version = '8.4.8';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.f8f1b0356e390ae7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script defer src="https://cdn.jsdelivr.net/npm/@doenet/standalone@latest/coordinator.js" data-iframe-selector="iframe[data-doenet-coordinate]" data-max-live-viewers="3" data-max-concurrent-boots="2" data-shared-core-workers="true"></script><link rel="icon" type="image/png" sizes="32x32" href="external/favicon/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="external/favicon/favicon-16x16.png">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
@@ -176,7 +176,7 @@ eBookConfig.enable_chatcodes =  false;
 <ul id="ptx-toc-group-sec-IndeterminateForms" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IndeterminateForms.html#subsec-FirstIndeterminateForms" class="internal"><span class="title">A First Introduction to Indeterminate Forms</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IndeterminateForms.html#subsec-WhatIfIndeterminateForms" class="internal"><span class="title">What if There Is No Algebra Trick?</span></a></div></li>
-<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-IndeterminateForms.html#exercises-" class="internal"><span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-IndeterminateForms.html#ex-IndeterminateForms" class="internal"><span class="title">Practice Problems</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-section">
@@ -1337,10 +1337,43 @@ f(x)^{g(x)} \amp = e^{\ln\left(f(x)^{g(x)}\right)}\\
 <article class="task exercise-like" id="ex-LHopitalsRule-2-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
 <div class="para" id="ex-LHopitalsRule-2-2-1-1">Evaluate this limit using L’Hôpital’s Rule.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-2-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="solutions">
+<details id="ex-LHopitalsRule-2-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LHopitalsRule-2-2-2-1">
+<div class="displaymath process-math" id="ex-LHopitalsRule-2-2-2-1-1">
+\begin{align*}
+\lim_{x\to -2} \left(\frac{x+2}{x^2-4}\right)\amp \stackrel{?}{\to} \frac{0}{0}\\
+\amp = \lim_{x\to-2} \left(\frac{1}{2x}\right)\\
+\amp = -\frac{1}{4}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 2.a.1"><a tabindex="-1" href="#ex-LHopitalsRule-2-2-2" title="Copy heading and permalink for Solution 2.a.1" aria-label="Copy heading and permalink for Solution 2.a.1">🔗</a></div>
+</div></details>
+</div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 2.a"><a tabindex="-1" href="#ex-LHopitalsRule-2-2" title="Copy heading and permalink for Task 2.a" aria-label="Copy heading and permalink for Task 2.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-LHopitalsRule-2-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
 <div class="para" id="ex-LHopitalsRule-2-3-1-1">Evaluate this limit without using L’Hôpital’s Rule. Instead, use some algebraic manipulation of the function.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-2-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LHopitalsRule-2-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LHopitalsRule-2-3-2-1">
+<div class="displaymath process-math" id="ex-LHopitalsRule-2-3-2-1-1">
+\begin{align*}
+\lim_{x\to -2} \left(\frac{x+2}{x^2-4}\right)\amp \stackrel{?}{\to} \frac{0}{0}\\
+\amp = \lim_{x\to-2} \left(\frac{x+2}{(x+2)(x-2)}\right)\\
+\amp = \lim_{x\to-2} \left( \frac{1}{x-2}\right)\\
+\amp = -\frac{1}{4}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-2-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 2.b.1"><a tabindex="-1" href="#ex-LHopitalsRule-2-3-2" title="Copy heading and permalink for Solution 2.b.1" aria-label="Copy heading and permalink for Solution 2.b.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 2.b"><a tabindex="-1" href="#ex-LHopitalsRule-2-3" title="Copy heading and permalink for Task 2.b" aria-label="Copy heading and permalink for Task 2.b">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Exercise 2"><a tabindex="-1" href="#ex-LHopitalsRule-2" title="Copy heading and permalink for Exercise 2" aria-label="Copy heading and permalink for Exercise 2">🔗</a></div>
@@ -1353,10 +1386,44 @@ f(x)^{g(x)} \amp = e^{\ln\left(f(x)^{g(x)}\right)}\\
 <article class="task exercise-like" id="ex-LHopitalsRule-3-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
 <div class="para" id="ex-LHopitalsRule-3-2-1-1">Evaluate this limit using L’Hôpital’s Rule.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-3-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="solutions">
+<details id="ex-LHopitalsRule-3-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LHopitalsRule-3-2-2-1">
+<div class="displaymath process-math" id="ex-LHopitalsRule-3-2-2-1-1">
+\begin{align*}
+\lim_{x\to 3} \left(\frac{2+\frac{3}{x}-x}{x-3}\right) \amp \stackrel{?}{\to} \frac{0}{0}\\
+\amp = \lim_{x\to 3} \left(\frac{-\frac{3}{x^2}-1}{1}\right)\\
+\amp = -\frac{4}{3}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-3-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.a.1"><a tabindex="-1" href="#ex-LHopitalsRule-3-2-2" title="Copy heading and permalink for Solution 3.a.1" aria-label="Copy heading and permalink for Solution 3.a.1">🔗</a></div>
+</div></details>
+</div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 3.a"><a tabindex="-1" href="#ex-LHopitalsRule-3-2" title="Copy heading and permalink for Task 3.a" aria-label="Copy heading and permalink for Task 3.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-LHopitalsRule-3-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
 <div class="para" id="ex-LHopitalsRule-3-3-1-1">Evaluate this limit without using L’Hôpital’s Rule. Instead, use some algebraic manipulation of the function.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-3-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LHopitalsRule-3-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LHopitalsRule-3-3-2-1">
+<div class="displaymath process-math" id="ex-LHopitalsRule-3-3-2-1-1">
+\begin{align*}
+\lim_{x\to 3} \left(\frac{2+\frac{3}{x}-x}{x-3}\right) \amp \stackrel{?}{\to} \frac{0}{0}\\
+\amp = \lim_{x\to 3} \left(\frac{2x+3-x^2}{x(x-3)}\right)\\
+\amp = \lim_{x\to 3} \left(\frac{-(x-3)(x+1)}{x(x-3)}\right)\\
+\amp = \lim_{x\to 3} \left(\frac{-(x+1)}{x}\right)\\
+\amp = - \frac{4}{3}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-3-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.b.1"><a tabindex="-1" href="#ex-LHopitalsRule-3-3-2" title="Copy heading and permalink for Solution 3.b.1" aria-label="Copy heading and permalink for Solution 3.b.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 3.b"><a tabindex="-1" href="#ex-LHopitalsRule-3-3" title="Copy heading and permalink for Task 3.b" aria-label="Copy heading and permalink for Task 3.b">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Exercise 3"><a tabindex="-1" href="#ex-LHopitalsRule-3" title="Copy heading and permalink for Exercise 3" aria-label="Copy heading and permalink for Exercise 3">🔗</a></div>
@@ -1369,10 +1436,44 @@ f(x)^{g(x)} \amp = e^{\ln\left(f(x)^{g(x)}\right)}\\
 <article class="task exercise-like" id="ex-LHopitalsRule-4-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
 <div class="para" id="ex-LHopitalsRule-4-2-1-1">Evaluate this limit using L’Hôpital’s Rule.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-4-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="solutions">
+<details id="ex-LHopitalsRule-4-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LHopitalsRule-4-2-2-1">
+<div class="displaymath process-math" id="ex-LHopitalsRule-4-2-2-1-1">
+\begin{align*}
+\lim_{x\to \infty} \left(\frac{2x^3-x^2+9x-1}{10-5x+3x^2-8x^4}\right) \amp \stackrel{?}{\to} \frac{\infty}{\infty}\\
+\amp = \lim_{x\to \infty} \left(\frac{6x^2-2x +9}{5+6x-32x^3}\right)\\
+\amp = \lim_{x\to \infty} \left(\frac{12x-2}{6-96x^2}\right)\\
+\amp = \lim_{x\to \infty} \left(\frac{12}{192x}\right)\\
+\amp = 0
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-4-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 4.a.1"><a tabindex="-1" href="#ex-LHopitalsRule-4-2-2" title="Copy heading and permalink for Solution 4.a.1" aria-label="Copy heading and permalink for Solution 4.a.1">🔗</a></div>
+</div></details>
+</div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 4.a"><a tabindex="-1" href="#ex-LHopitalsRule-4-2" title="Copy heading and permalink for Task 4.a" aria-label="Copy heading and permalink for Task 4.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-LHopitalsRule-4-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
 <div class="para" id="ex-LHopitalsRule-4-3-1-1">Evaluate this limit without using L’Hôpital’s Rule. Instead, use some algebraic manipulation of the function.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-4-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LHopitalsRule-4-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LHopitalsRule-4-3-2-1">
+<div class="displaymath process-math" id="ex-LHopitalsRule-4-3-2-1-1">
+\begin{align*}
+\lim_{x\to \infty} \left(\frac{2x^3-x^2+9x-1}{10-5x+3x^2-8x^4}\right) \amp =\lim_{x\to\infty} \left(\frac{2x^3}{-8x^4}\right)\\
+\amp = \lim_{x\to\infty} \left(- \frac{1}{4x}\right)\\
+\amp = 0
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-4-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 4.b.1"><a tabindex="-1" href="#ex-LHopitalsRule-4-3-2" title="Copy heading and permalink for Solution 4.b.1" aria-label="Copy heading and permalink for Solution 4.b.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 4.b"><a tabindex="-1" href="#ex-LHopitalsRule-4-3" title="Copy heading and permalink for Task 4.b" aria-label="Copy heading and permalink for Task 4.b">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Exercise 4"><a tabindex="-1" href="#ex-LHopitalsRule-4" title="Copy heading and permalink for Exercise 4" aria-label="Copy heading and permalink for Exercise 4">🔗</a></div>
@@ -1412,11 +1513,44 @@ f(x)^{g(x)} \amp = e^{\ln\left(f(x)^{g(x)}\right)}\\
 <div class="para" id="ex-LHopitalsRule-6-2-1-1">
 <span class="process-math">\(\displaystyle\lim_{x\to \infty}\left(\dfrac{e^{2x}+4x-2}{x^2+1}\right)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-6-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="solutions">
+<details id="ex-LHopitalsRule-6-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LHopitalsRule-6-2-2-1">
+<div class="displaymath process-math" id="ex-LHopitalsRule-6-2-2-1-1">
+\begin{align*}
+\lim_{x\to \infty}\left(\dfrac{e^{2x}+4x-2}{x^2+1}\right) \amp \stackrel{?}{\to} \frac{\infty}{\infty}\\
+\amp = \lim_{x\to \infty} \left( \frac{2e^{2x} +4}{2x} \right)\\
+\amp = \lim_{x\to\infty} \left(\frac{4e^{2x}}{2}\right)\\
+\amp = \infty
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-6-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 6.a.1"><a tabindex="-1" href="#ex-LHopitalsRule-6-2-2" title="Copy heading and permalink for Solution 6.a.1" aria-label="Copy heading and permalink for Solution 6.a.1">🔗</a></div>
+</div></details>
+</div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 6.a"><a tabindex="-1" href="#ex-LHopitalsRule-6-2" title="Copy heading and permalink for Task 6.a" aria-label="Copy heading and permalink for Task 6.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-LHopitalsRule-6-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
 <div class="para" id="ex-LHopitalsRule-6-3-1-1">
 <span class="process-math">\(\displaystyle\lim_{x\to 3}\left( \dfrac{x^3-x^2-4x-6}{x^2-5x+6} \right)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-6-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LHopitalsRule-6-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LHopitalsRule-6-3-2-1">
+<div class="displaymath process-math" id="ex-LHopitalsRule-6-3-2-1-1">
+\begin{align*}
+\lim_{x\to 3}\left( \dfrac{x^3-x^2-4x-6}{x^2-5x+6} \right) \amp \stackrel{?}{\to} \frac{0}{0} \\
+\amp = \lim_{x\to 3} \left(\frac{3x^2-2x-4}{2x-5}\right)\\
+\amp = 17
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-6-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 6.b.1"><a tabindex="-1" href="#ex-LHopitalsRule-6-3-2" title="Copy heading and permalink for Solution 6.b.1" aria-label="Copy heading and permalink for Solution 6.b.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 6.b"><a tabindex="-1" href="#ex-LHopitalsRule-6-3" title="Copy heading and permalink for Task 6.b" aria-label="Copy heading and permalink for Task 6.b">🔗</a></div>
 </article>
@@ -1424,11 +1558,44 @@ f(x)^{g(x)} \amp = e^{\ln\left(f(x)^{g(x)}\right)}\\
 <div class="para" id="ex-LHopitalsRule-6-4-1-1">
 <span class="process-math">\(\displaystyle\lim_{x\to \infty}\left( \dfrac{\ln x}{x^2} \right)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-6-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="solutions">
+<details id="ex-LHopitalsRule-6-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LHopitalsRule-6-4-2-1">
+<div class="displaymath process-math" id="ex-LHopitalsRule-6-4-2-1-1">
+\begin{align*}
+\lim_{x\to \infty}\left( \dfrac{\ln x}{x^2} \right) \amp \stackrel{?}{\to} \frac{\infty}{\infty}\\
+\amp = \lim_{x\to\infty} \left(\frac{\left(\frac{1}{x}\right)}{2x}\right)\\
+\amp = \lim_{x\to\infty} \left(\frac{1}{2x^2}\right)\\
+\amp = 0
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-6-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 6.c.1"><a tabindex="-1" href="#ex-LHopitalsRule-6-4-2" title="Copy heading and permalink for Solution 6.c.1" aria-label="Copy heading and permalink for Solution 6.c.1">🔗</a></div>
+</div></details>
+</div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 6.c"><a tabindex="-1" href="#ex-LHopitalsRule-6-4" title="Copy heading and permalink for Task 6.c" aria-label="Copy heading and permalink for Task 6.c">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-LHopitalsRule-6-5"><h4 class="heading"><span class="codenumber">(d)</span></h4>
 <div class="para" id="ex-LHopitalsRule-6-5-1-1">
-<span class="process-math">\(\displaystyle\lim_{x\to 0}\left( \dfrac{\sin(x) + x}{\cos(x)-2x} \right)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-6-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<span class="process-math">\(\displaystyle\lim_{x\to 0}\left( \dfrac{\sin(x) + x}{\cos(x)-2x-1} \right)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-6-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LHopitalsRule-6-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LHopitalsRule-6-5-2-1">
+<div class="displaymath process-math" id="ex-LHopitalsRule-6-5-2-1-1">
+\begin{align*}
+\lim_{x\to 0}\left( \dfrac{\sin(x) + x}{\cos(x)-2x-1} \right) \amp \stackrel{?}{\to} \frac{0}{0}\\
+\amp = \lim_{x\to 0} \left(\frac{\cos(x)+1}{-\sin(x)-2}\right)\\
+\amp = -1
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-6-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 6.d.1"><a tabindex="-1" href="#ex-LHopitalsRule-6-5-2" title="Copy heading and permalink for Solution 6.d.1" aria-label="Copy heading and permalink for Solution 6.d.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 6.d"><a tabindex="-1" href="#ex-LHopitalsRule-6-5" title="Copy heading and permalink for Task 6.d" aria-label="Copy heading and permalink for Task 6.d">🔗</a></div>
 </article>
@@ -1436,11 +1603,47 @@ f(x)^{g(x)} \amp = e^{\ln\left(f(x)^{g(x)}\right)}\\
 <div class="para" id="ex-LHopitalsRule-6-6-1-1">
 <span class="process-math">\(\displaystyle\lim_{x\to 0}\left( \dfrac{e^x - \frac{x^3}{6} - \frac{x^2}{2}  - x - 1}{\cos x - \sin x - \frac{x^3}{6} + \frac{x^2}{2} + x - 1} \right)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-6-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="solutions">
+<details id="ex-LHopitalsRule-6-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LHopitalsRule-6-6-2-1">
+<div class="displaymath process-math" id="ex-LHopitalsRule-6-6-2-1-1">
+\begin{align*}
+\lim_{x\to 0}\left( \dfrac{e^x - \frac{x^3}{6} - \frac{x^2}{2}  - x - 1}{\cos x - \sin x - \frac{x^3}{6} + \frac{x^2}{2} + x - 1} \right) \amp \stackrel{?}{\to} \frac{0}{0}\\
+\amp = \lim_{x\to 0} \left(\frac{e^x - \frac{x^2}{2} - x - 1}{-\sin(x)-\cos(x) - \frac{x^2}{2}+x+1}\right)\\
+\amp = \lim_{x\to0} \left(\frac{e^x - x - 1}{-\cos(x)+\sin(x) - x + 1}\right)\\
+\amp = \lim_{x\to 0} \left(\frac{e^x-1}{\sin(x)+\cos(x)-1}\right)\\
+\amp = \lim_{x\to 0} \left(\frac{e^x}{\cos(x)-\sin(x)}\right)\\
+\amp = 1
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-6-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 6.e.1"><a tabindex="-1" href="#ex-LHopitalsRule-6-6-2" title="Copy heading and permalink for Solution 6.e.1" aria-label="Copy heading and permalink for Solution 6.e.1">🔗</a></div>
+</div></details>
+</div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 6.e"><a tabindex="-1" href="#ex-LHopitalsRule-6-6" title="Copy heading and permalink for Task 6.e" aria-label="Copy heading and permalink for Task 6.e">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-LHopitalsRule-6-7"><h4 class="heading"><span class="codenumber">(f)</span></h4>
 <div class="para" id="ex-LHopitalsRule-6-7-1-1">
 <span class="process-math">\(\displaystyle\lim_{x\to \infty} \left( \frac{x^2+1}{e^{4x+1}} \right)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-6-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LHopitalsRule-6-7-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LHopitalsRule-6-7-2-1">
+<div class="displaymath process-math" id="ex-LHopitalsRule-6-7-2-1-1">
+\begin{align*}
+\lim_{x\to \infty} \left( \frac{x^2+1}{e^{4x+1}} \right) \amp \stackrel{?}{\to} \frac{\infty}{\infty}\\
+\amp = \lim_{x\to\infty} \left(\frac{2x}{4e^{4x+1}}\right)\\
+\amp = \lim_{x\to\infty} \left(\frac{2}{16e^{4x+1}}\right)\\
+\amp = 0
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-6-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 6.f.1"><a tabindex="-1" href="#ex-LHopitalsRule-6-7-2" title="Copy heading and permalink for Solution 6.f.1" aria-label="Copy heading and permalink for Solution 6.f.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 6.f"><a tabindex="-1" href="#ex-LHopitalsRule-6-7" title="Copy heading and permalink for Task 6.f" aria-label="Copy heading and permalink for Task 6.f">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Exercise 6"><a tabindex="-1" href="#ex-LHopitalsRule-6" title="Copy heading and permalink for Exercise 6" aria-label="Copy heading and permalink for Exercise 6">🔗</a></div>
@@ -1453,6 +1656,24 @@ f(x)^{g(x)} \amp = e^{\ln\left(f(x)^{g(x)}\right)}\\
 <article class="task exercise-like" id="ex-LHopitalsRule-7-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
 <div class="para" id="ex-LHopitalsRule-7-2-1-1">
 <span class="process-math">\(\displaystyle\lim_{x\to 0^+} \left(x \ln x\right)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-7-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LHopitalsRule-7-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LHopitalsRule-7-2-2-1">
+<div class="displaymath process-math" id="ex-LHopitalsRule-7-2-2-1-1">
+\begin{align*}
+\lim_{x\to 0^+} \left(x \ln x\right) \amp \stackrel{?}{\to} 0\cdot\infty\\
+\amp = \lim_{x\to 0^+} \left(\frac{\ln(x)}{\left(\frac{1}{x}\right)}\right)\\
+\amp = \lim_{x\to 0^+} \left(\frac{\left(\frac{1}{x}\right)}{\left(-\frac{1}{x^2}\right)}\right)\\
+\amp = \lim_{x\to 0^+} \left(-x\right)\\
+\amp = 0
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LHopitalsRule-7-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 7.a.1"><a tabindex="-1" href="#ex-LHopitalsRule-7-2-2" title="Copy heading and permalink for Solution 7.a.1" aria-label="Copy heading and permalink for Solution 7.a.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 7.a"><a tabindex="-1" href="#ex-LHopitalsRule-7-2" title="Copy heading and permalink for Task 7.a" aria-label="Copy heading and permalink for Task 7.a">🔗</a></div>
 </article>

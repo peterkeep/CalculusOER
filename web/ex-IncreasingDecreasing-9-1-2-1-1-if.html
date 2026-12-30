@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-0 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+</style>
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@doenet/standalone@latest/style.css">
+<script onload="onLoad()" type="module" src="https://cdn.jsdelivr.net/npm/@doenet/standalone@latest/doenet-standalone.js"></script><script>function onLoad() {window.renderDoenetViewerToContainer(document.querySelector(".doenetml-applet"))}</script>
+</head>
+<body class="ptx-content ignore-math">
+<div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N} \newcommand{\Z}{\mathbb Z} \newcommand{\Q}{\mathbb Q} \newcommand{\R}{\mathbb R} 
+\newcommand{\ddx}[1]{\frac{d}{dx}\left(#1\right)}
+\newcommand{\Ddx}[1]{\dfrac{d}{dx}\left(#1\right)}
+\newcommand{\dd}[2]{\frac{d#1}{d#2}}
+\newcommand{\Dd}[2]{\dfrac{d#1}{d#2}}
+\newcommand{\dydx}{\frac{dy}{dx}}
+\newcommand{\Dydx}{\dfrac{dy}{dx}}
+\newcommand{\blank}[1]{\underline{\hspace{#1}}} 
+\newcommand{\dint}{\displaystyle \int}
+\newcommand{\va}{┊}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div style="aspect-ratio: ;"><div class="doenetml-applet" data-doenet-add-virtual-keyboard="false" data-doenet-send-resize-events="true">
+<div class="doenetml-loading" style="text-align:center">
+<p><img src="https://www.doenet.org/Doenet_Logo_Frontpage.png"></p>
+<p>Waiting on the page to load...</p>
+</div>
+<script type="text/doenetml">
+                            <setup>
+  <selectFromSequence name="c" from="-10" to="10" exclude="0 1"/>
+  <select name="f">
+    e^(-x^2) 
+    ln(x^2+1) 
+    e^x/x^2
+    x^2*e^x
+  </select>
+  <number name="n">1</number>
+</setup>
+
+<p>
+  <me>
+    f(x)=<math>$f + $c</math>
+  </me>
+  Find the intervals where <m>f(x)</m> is increasing or decreasing and find the locations of any local maximums or minimums of <m>f(x)</m>. As you add intervals, write them in order (from least to greatest).
+</p>
+
+<updateValue target="$n" newValue="$n+1" disabled="$n>3">
+  <label>Add an interval</label>
+</updateValue>
+
+<updateValue target="$n" newValue="$n-1" disabled="$n<2">
+  <label>Remove an interval</label>
+</updateValue>
+
+<repeatForSequence valueName="k" from="1" to="$n" name="inputs">
+  <p>
+    <mathInput name="int" forAnswer="$ans"><label>On the interval</label></mathInput>, 
+    <choiceInput inline name="dfSign" forAnswer="$ans">
+      <label><m>f'(x)</m> is </label>
+      <choice name="pos"><label>positive</label></choice>
+      <choice name="neg"><label>negative</label></choice>
+      <choice name="zero"><label><m>0</m></label></choice>
+    </choiceInput>
+        and so
+    <choiceInput inline name="fShape" forAnswer="$ans">
+      <label><m>f(x)</m> is </label>
+      <choice name="inc"><label>increasing</label></choice>
+      <choice name="dec"><label>decreasing</label></choice>
+      <choice name="cUp"><label>concave up</label></choice>
+      <choice name="cDown"><label>concave down</label></choice>
+      <choice name="const"><label>constant</label></choice>
+    </choiceInput>.
+  </p>
+</repeatForSequence>
+
+<p>List the <m>x</m>-values at which any local maximums or local minimums of <m>f(x)</m> occur.</p>
+
+<p>
+  <mathInput name="max" disabled="$noMax" forAnswer="$ans"><label>Maximum(s) at <m>x=</m></label></mathInput>
+</p>
+<p>
+  <booleanInput name="noMax" forAnswer="$ans">
+    <label>There are no maximums.</label>
+  </booleanInput>
+</p>
+
+<p>
+  <mathInput name="min" disabled="$noMin" forAnswer="$ans"><label>Minimum(s) at <m>x=</m></label></mathInput>
+</p>
+<p>
+  <booleanInput name="noMin" forAnswer="$ans">
+    <label>There are no minimums.</label>
+  </booleanInput>
+</p>
+
+<conditionalContent>
+  <case condition="$f = e^(-x^2)">
+    <answer name="ans">
+      <award matchPartial>
+        <when allowedErrorInNumbers="0.05">
+          $n = 2
+          and 
+          $inputs[1].int = (-infinity,0) and
+          $inputs[1].dfSign.selectedValue = positive and
+          $inputs[1].fShape.selectedValue = increasing
+          and
+          $inputs[2].int = (0,infinity) and
+          $inputs[2].dfSign.selectedValue = negative and
+          $inputs[2].fShape.selectedValue = decreasing
+          and
+          $max = 0
+          and
+          $noMin
+        </when>
+      </award>
+    </answer>
+  </case>
+  <case condition="$f = ln(x^2+1)">
+    <answer name="ans">
+      <award matchPartial>
+        <when allowedErrorInNumbers="0.05">
+          $n = 2
+          and 
+          $inputs[1].int = (-infinity,0) and
+          $inputs[1].dfSign.selectedValue = negative and
+          $inputs[1].fShape.selectedValue = decreasing
+          and
+          $inputs[2].int = (0,infinity) and
+          $inputs[2].dfSign.selectedValue = positive and
+          $inputs[2].fShape.selectedValue = inreasing
+          and
+          $noMax 
+          and
+          $min = 0
+        </when>
+      </award>
+    </answer>
+  </case>
+  <case condition="$f = e^x/x^2">
+    <answer name="ans">
+      <award matchPartial>
+        <when allowedErrorInNumbers="0.05">
+          $n = 3
+          and 
+          $inputs[1].int = (-infinity,0) and
+          $inputs[1].dfSign.selectedValue = positive and
+          $inputs[1].fShape.selectedValue = increasing
+          and
+          $inputs[2].int = (0,2) and
+          $inputs[2].dfSign.selectedValue = negative and
+          $inputs[2].fShape.selectedValue = decreasing
+          and
+          $inputs[3].int = (2,infinity) and
+          $inputs[3].dfSign.selectedValue = positive and
+          $inputs[3].fShape.selectedValue = increasing
+          and
+          $noMax 
+          and
+          $min = 2
+        </when>
+      </award>
+    </answer>
+  </case>
+  <case condition="$f = x^2e^x">
+    <answer name="ans">
+      <award matchPartial>
+        <when allowedErrorInNumbers="0.05">
+          $n = 3
+          and 
+          $inputs[1].int = (-infinity,-2) and
+          $inputs[1].dfSign.selectedValue = positive and
+          $inputs[1].fShape.selectedValue = increasing
+          and
+          $inputs[2].int = (-2,0) and
+          $inputs[2].dfSign.selectedValue = negative and
+          $inputs[2].fShape.selectedValue = decreasing
+          and
+          $inputs[3].int = (0,infinity) and
+          $inputs[3].dfSign.selectedValue = positive and
+          $inputs[3].fShape.selectedValue = increasing
+          and
+          $max = -2
+          and
+          $min = 0
+        </when>
+      </award>
+    </answer>
+  </case>
+</conditionalContent>
+
+
+
+                        </script>
+</div></div>
+</body>
+</html>

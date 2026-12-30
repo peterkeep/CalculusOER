@@ -65,14 +65,14 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.4';
+eBookConfig.runestone_version = '8.4.8';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.f8f1b0356e390ae7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script defer src="https://cdn.jsdelivr.net/npm/@doenet/standalone@latest/coordinator.js" data-iframe-selector="iframe[data-doenet-coordinate]" data-max-live-viewers="3" data-max-concurrent-boots="2" data-shared-core-workers="true"></script><link rel="icon" type="image/png" sizes="32x32" href="external/favicon/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="external/favicon/favicon-16x16.png">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
@@ -176,7 +176,7 @@ eBookConfig.enable_chatcodes =  false;
 <ul id="ptx-toc-group-sec-IndeterminateForms" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IndeterminateForms.html#subsec-FirstIndeterminateForms" class="internal"><span class="title">A First Introduction to Indeterminate Forms</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IndeterminateForms.html#subsec-WhatIfIndeterminateForms" class="internal"><span class="title">What if There Is No Algebra Trick?</span></a></div></li>
-<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-IndeterminateForms.html#exercises-" class="internal"><span class="title">Practice Problems</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-IndeterminateForms.html#ex-IndeterminateForms" class="internal"><span class="title">Practice Problems</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-section">
@@ -1226,7 +1226,31 @@ x_n = x_{n-1} - \frac{f(x_{n-1})}{f'(x_{n-1})}
 <div class="autopermalink" aria-hidden="true" data-description="Exercise 1"><a tabindex="-1" href="#ex-LinearApproximation-1" title="Copy heading and permalink for Exercise 1" aria-label="Copy heading and permalink for Exercise 1">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ex-LinearApproximation-2"><h3 class="heading"><span class="codenumber">2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
-<div class="para" id="ex-LinearApproximation-2-1-1">or some function <span class="process-math">\(f(x)\)</span> that is differentiable everywhere, how could we use the concepts of linear approximation to find an approximate value <span class="process-math">\(f(0.0001)\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-LinearApproximation-2-1-1">For some function <span class="process-math">\(f(x)\)</span> that is differentiable everywhere, how could we use the concepts of linear approximation to find an approximate value <span class="process-math">\(f(0.0001)\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-2-2-1">
+<div class="para">We can build a linear approximation centered at <span class="process-math">\(x=0\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="ex-LinearApproximation-2-2-1-2">
+\begin{equation*}
+L(x)=f'(0)(x-0)+f(0)\text{.}
+\end{equation*}
+</div>
+<div class="para">Then, we can evaluate this at <span class="process-math">\(x=0.0001\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="ex-LinearApproximation-2-2-1-4">
+\begin{align*}
+L(x) \amp \approx f(x) \amp \text{for -values near 0}\\
+L(0.0001) \amp \approx f(0.0001)
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 2.1"><a tabindex="-1" href="#ex-LinearApproximation-2-2" title="Copy heading and permalink for Solution 2.1" aria-label="Copy heading and permalink for Solution 2.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Exercise 2"><a tabindex="-1" href="#ex-LinearApproximation-2" title="Copy heading and permalink for Exercise 2" aria-label="Copy heading and permalink for Exercise 2">🔗</a></div>
 </article>
@@ -1236,215 +1260,589 @@ x_n = x_{n-1} - \frac{f(x_{n-1})}{f'(x_{n-1})}
 <div class="autopermalink" aria-hidden="true" data-description="Exercise 3"><a tabindex="-1" href="#ex-LinearApproximation-3" title="Copy heading and permalink for Exercise 3" aria-label="Copy heading and permalink for Exercise 3">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ex-LinearApproximation-4"><h3 class="heading"><span class="codenumber">4<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
-<div class="introduction" id="ex-LinearApproximation-4-1">
-<div class="para" id="ex-LinearApproximation-4-1-1">For each of the following functions and centers, build a Linear Approximation function.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-</div>
-<article class="task exercise-like" id="ex-LinearApproximation-4-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
-<div class="para" id="ex-LinearApproximation-4-2-1-1">
-<span class="process-math">\(f(x) = \sqrt{x}\)</span> centered at <span class="process-math">\(x=4\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-4-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 4.a"><a tabindex="-1" href="#ex-LinearApproximation-4-2" title="Copy heading and permalink for Task 4.a" aria-label="Copy heading and permalink for Task 4.a">🔗</a></div>
-</article>
-<article class="task exercise-like" id="ex-LinearApproximation-4-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
-<div class="para" id="ex-LinearApproximation-4-3-1-1">
-<span class="process-math">\(f(x) = \sin{x}\)</span> centered at <span class="process-math">\(x=0\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-4-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 4.b"><a tabindex="-1" href="#ex-LinearApproximation-4-3" title="Copy heading and permalink for Task 4.b" aria-label="Copy heading and permalink for Task 4.b">🔗</a></div>
-</article>
-<article class="task exercise-like" id="ex-LinearApproximation-4-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
-<div class="para" id="ex-LinearApproximation-4-4-1-1">
-<span class="process-math">\(f(x) = \cos{x}\)</span> centered at <span class="process-math">\(x=0\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-4-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 4.c"><a tabindex="-1" href="#ex-LinearApproximation-4-4" title="Copy heading and permalink for Task 4.c" aria-label="Copy heading and permalink for Task 4.c">🔗</a></div>
-</article>
-<article class="task exercise-like" id="ex-LinearApproximation-4-5"><h4 class="heading"><span class="codenumber">(d)</span></h4>
-<div class="para" id="ex-LinearApproximation-4-5-1-1">
-<span class="process-math">\(f(x) = \ln{x}\)</span> centered at <span class="process-math">\(x=1\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-4-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 4.d"><a tabindex="-1" href="#ex-LinearApproximation-4-5" title="Copy heading and permalink for Task 4.d" aria-label="Copy heading and permalink for Task 4.d">🔗</a></div>
-</article>
-<article class="task exercise-like" id="ex-LinearApproximation-4-6"><h4 class="heading"><span class="codenumber">(e)</span></h4>
-<div class="para" id="ex-LinearApproximation-4-6-1-1">
-<span class="process-math">\(f(x) = \sqrt[3]{x}\)</span> centered at <span class="process-math">\(x=8\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-4-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 4.e"><a tabindex="-1" href="#ex-LinearApproximation-4-6" title="Copy heading and permalink for Task 4.e" aria-label="Copy heading and permalink for Task 4.e">🔗</a></div>
-</article>
-<article class="task exercise-like" id="ex-LinearApproximation-4-7"><h4 class="heading"><span class="codenumber">(f)</span></h4>
-<div class="para" id="ex-LinearApproximation-4-7-1-1">
-<span class="process-math">\(f(x) = \dfrac{1}{x}\)</span> centered at <span class="process-math">\(x=4\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-4-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 4.f"><a tabindex="-1" href="#ex-LinearApproximation-4-7" title="Copy heading and permalink for Task 4.f" aria-label="Copy heading and permalink for Task 4.f">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 4"><a tabindex="-1" href="#ex-LinearApproximation-4" title="Copy heading and permalink for Exercise 4" aria-label="Copy heading and permalink for Exercise 4">🔗</a></div>
+<div class="para" id="ex-LinearApproximation-4-1-1">Think about a function <span class="process-math">\(f(x)\)</span> that you can use to accomplish the following:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> <div class="interactive-iframe-container"><iframe id="ex-LinearApproximation-4-1-2-1-1" style="width:600px; height:600px; display: block; " src="ex-LinearApproximation-4-1-2-1-1-if.html" data-doenet-coordinate="true"></iframe></div>
+<div class="interactive-iframe-container__opener"><a href="ex-LinearApproximation-4-1-2-1-1.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div> <div class="autopermalink" aria-hidden="true" data-description="Exercise 4"><a tabindex="-1" href="#ex-LinearApproximation-4" title="Copy heading and permalink for Exercise 4" aria-label="Copy heading and permalink for Exercise 4">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ex-LinearApproximation-5"><h3 class="heading"><span class="codenumber">5<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
 <div class="introduction" id="ex-LinearApproximation-5-1">
-<div class="para" id="ex-LinearApproximation-5-1-1">Use the linear approximating functions you created above to estimate the following values. Comment on the accuracy of these approximations.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-LinearApproximation-5-1-1">For each of the following functions and centers, build a Linear Approximation function.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 <article class="task exercise-like" id="ex-LinearApproximation-5-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
 <div class="para" id="ex-LinearApproximation-5-2-1-1">
-<span class="process-math">\(\sqrt{3.9}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<span class="process-math">\(f(x) = \sqrt{x}\)</span> centered at <span class="process-math">\(x=4\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-5-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-5-2-2-1">
+<div class="displaymath process-math" id="ex-LinearApproximation-5-2-2-1-1">
+\begin{align*}
+f'(x) \amp =\frac{1}{2\sqrt{x}}\\
+L(x) \amp = f'(4)(x-4)+f(4)\\
+\amp =\frac{1}{4}(x-4)+2
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 5.a.1"><a tabindex="-1" href="#ex-LinearApproximation-5-2-2" title="Copy heading and permalink for Solution 5.a.1" aria-label="Copy heading and permalink for Solution 5.a.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 5.a"><a tabindex="-1" href="#ex-LinearApproximation-5-2" title="Copy heading and permalink for Task 5.a" aria-label="Copy heading and permalink for Task 5.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-LinearApproximation-5-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
 <div class="para" id="ex-LinearApproximation-5-3-1-1">
-<span class="process-math">\(\sin(-0.0002)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<span class="process-math">\(f(x) = \sin{x}\)</span> centered at <span class="process-math">\(x=0\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-5-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-5-3-2-1">
+<div class="displaymath process-math" id="ex-LinearApproximation-5-3-2-1-1">
+\begin{align*}
+f'(x) \amp = \cos(x)\\
+L(x) \amp = f'(0)(x-0)+f(0)\\
+\amp = 1(x-0)+0\\
+\amp = x
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 5.b.1"><a tabindex="-1" href="#ex-LinearApproximation-5-3-2" title="Copy heading and permalink for Solution 5.b.1" aria-label="Copy heading and permalink for Solution 5.b.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 5.b"><a tabindex="-1" href="#ex-LinearApproximation-5-3" title="Copy heading and permalink for Task 5.b" aria-label="Copy heading and permalink for Task 5.b">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-LinearApproximation-5-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
 <div class="para" id="ex-LinearApproximation-5-4-1-1">
-<span class="process-math">\(\cos(0.001)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<span class="process-math">\(f(x) = \cos{x}\)</span> centered at <span class="process-math">\(x=0\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-5-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-5-4-2-1">
+<div class="displaymath process-math" id="ex-LinearApproximation-5-4-2-1-1">
+\begin{align*}
+f'(x) \amp =-\sin(x)\\
+L(x) \amp = f'(0)(x-0)+f(0)\\
+\amp = 0(x-0)+1\\
+\amp = 1
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 5.c.1"><a tabindex="-1" href="#ex-LinearApproximation-5-4-2" title="Copy heading and permalink for Solution 5.c.1" aria-label="Copy heading and permalink for Solution 5.c.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 5.c"><a tabindex="-1" href="#ex-LinearApproximation-5-4" title="Copy heading and permalink for Task 5.c" aria-label="Copy heading and permalink for Task 5.c">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-LinearApproximation-5-5"><h4 class="heading"><span class="codenumber">(d)</span></h4>
 <div class="para" id="ex-LinearApproximation-5-5-1-1">
-<span class="process-math">\(\ln(2)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<span class="process-math">\(f(x) = \ln{x}\)</span> centered at <span class="process-math">\(x=1\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-5-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-5-5-2-1">
+<div class="displaymath process-math" id="ex-LinearApproximation-5-5-2-1-1">
+\begin{align*}
+f'(x) \amp = \frac{1}{x}\\
+L(x) \amp = f'(1)(x-1)+f(1)\\
+\amp = 1(x-1)+0\\
+\amp = x-1
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 5.d.1"><a tabindex="-1" href="#ex-LinearApproximation-5-5-2" title="Copy heading and permalink for Solution 5.d.1" aria-label="Copy heading and permalink for Solution 5.d.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 5.d"><a tabindex="-1" href="#ex-LinearApproximation-5-5" title="Copy heading and permalink for Task 5.d" aria-label="Copy heading and permalink for Task 5.d">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-LinearApproximation-5-6"><h4 class="heading"><span class="codenumber">(e)</span></h4>
 <div class="para" id="ex-LinearApproximation-5-6-1-1">
-<span class="process-math">\(\sqrt[3]{9}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<span class="process-math">\(f(x) = \sqrt[3]{x}\)</span> centered at <span class="process-math">\(x=8\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-5-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-5-6-2-1">
+<div class="displaymath process-math" id="ex-LinearApproximation-5-6-2-1-1">
+\begin{align*}
+f'(x) \amp = \frac{1}{3\sqrt[3]{x^2}}\\
+L(x) \amp = f'(8)(x-8)+f(8)\\
+\amp = \frac{1}{12}(x-8)+2
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 5.e.1"><a tabindex="-1" href="#ex-LinearApproximation-5-6-2" title="Copy heading and permalink for Solution 5.e.1" aria-label="Copy heading and permalink for Solution 5.e.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 5.e"><a tabindex="-1" href="#ex-LinearApproximation-5-6" title="Copy heading and permalink for Task 5.e" aria-label="Copy heading and permalink for Task 5.e">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-LinearApproximation-5-7"><h4 class="heading"><span class="codenumber">(f)</span></h4>
 <div class="para" id="ex-LinearApproximation-5-7-1-1">
-<span class="process-math">\(\dfrac{1}{4.0001}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<span class="process-math">\(f(x) = \dfrac{1}{x}\)</span> centered at <span class="process-math">\(x=4\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-5-7-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-5-7-2-1">
+<div class="displaymath process-math" id="ex-LinearApproximation-5-7-2-1-1">
+\begin{align*}
+f'(x) \amp = -\frac{1}{x^2}\\
+L(x) \amp = f'(4)(x-4)+f(4)\\
+\amp = -\frac{1}{16}(x-4)+\frac{1}{4}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-5-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 5.f.1"><a tabindex="-1" href="#ex-LinearApproximation-5-7-2" title="Copy heading and permalink for Solution 5.f.1" aria-label="Copy heading and permalink for Solution 5.f.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 5.f"><a tabindex="-1" href="#ex-LinearApproximation-5-7" title="Copy heading and permalink for Task 5.f" aria-label="Copy heading and permalink for Task 5.f">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Exercise 5"><a tabindex="-1" href="#ex-LinearApproximation-5" title="Copy heading and permalink for Exercise 5" aria-label="Copy heading and permalink for Exercise 5">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ex-LinearApproximation-6"><h3 class="heading"><span class="codenumber">6<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
 <div class="introduction" id="ex-LinearApproximation-6-1">
-<div class="para logical" id="ex-LinearApproximation-6-1-1">
-<div class="para">Approximate each of the following values using a Linear Approximation. For each one:</div>
-<ul class="disc" id="ex-LinearApproximation-6-1-1-1">
-<li id="ex-LinearApproximation-6-1-1-1-1">
-<div class="para" id="ex-LinearApproximation-6-1-1-1-1-1">Report the function <span class="process-math">\(f(x)\)</span> and center.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-1-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-LinearApproximation-6-1-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
-</li>
-<li id="ex-LinearApproximation-6-1-1-1-2">
-<div class="para" id="ex-LinearApproximation-6-1-1-1-2-1">Write out the Linear Approximation function <span class="process-math">\(L(x)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-1-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-LinearApproximation-6-1-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
-</li>
-<li id="ex-LinearApproximation-6-1-1-1-3">
-<div class="para" id="ex-LinearApproximation-6-1-1-1-3-1">Approximate the value.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-1-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-LinearApproximation-6-1-1-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
-</li>
-<li id="ex-LinearApproximation-6-1-1-1-4">
-<div class="para" id="ex-LinearApproximation-6-1-1-1-4-1">Justify whether your approximation is an over-approximation or under-approximation without referring to the actual value.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-1-1-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-LinearApproximation-6-1-1-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
-</li>
-</ul>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-LinearApproximation-6-1-1">Use the linear approximating functions you created above to estimate the following values. Comment on the accuracy of these approximations.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 <article class="task exercise-like" id="ex-LinearApproximation-6-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
 <div class="para" id="ex-LinearApproximation-6-2-1-1">
-<span class="process-math">\((5.985)^2\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<span class="process-math">\(\sqrt{3.9}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-6-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-6-2-2-1">
+<div class="displaymath process-math" id="ex-LinearApproximation-6-2-2-1-1">
+\begin{align*}
+f(3.9) \amp \approx L(3.9) \\
+\sqrt{3.9} \amp \approx \frac{1}{4}(3.9-4)+2\\
+\amp \approx \frac{1}{4}(-0.1)+2\\
+\amp \approx 1.975
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 6.a.1"><a tabindex="-1" href="#ex-LinearApproximation-6-2-2" title="Copy heading and permalink for Solution 6.a.1" aria-label="Copy heading and permalink for Solution 6.a.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 6.a"><a tabindex="-1" href="#ex-LinearApproximation-6-2" title="Copy heading and permalink for Task 6.a" aria-label="Copy heading and permalink for Task 6.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-LinearApproximation-6-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
 <div class="para" id="ex-LinearApproximation-6-3-1-1">
-<span class="process-math">\((2.013)^3\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<span class="process-math">\(\sin(-0.0002)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-6-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-6-3-2-1">
+<div class="displaymath process-math" id="ex-LinearApproximation-6-3-2-1-1">
+\begin{align*}
+f(-0.0002) \amp \approx L(-0.0002)\\
+\sin(-0.0002) \amp \approx -0.0002
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 6.b.1"><a tabindex="-1" href="#ex-LinearApproximation-6-3-2" title="Copy heading and permalink for Solution 6.b.1" aria-label="Copy heading and permalink for Solution 6.b.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 6.b"><a tabindex="-1" href="#ex-LinearApproximation-6-3" title="Copy heading and permalink for Task 6.b" aria-label="Copy heading and permalink for Task 6.b">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-LinearApproximation-6-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
 <div class="para" id="ex-LinearApproximation-6-4-1-1">
-<span class="process-math">\(\cos(3)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<span class="process-math">\(\cos(0.001)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-6-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-6-4-2-1">
+<div class="displaymath process-math" id="ex-LinearApproximation-6-4-2-1-1">
+\begin{align*}
+f(0.001) \amp \approx L(0.001)\\
+\cos(0.001) \amp \approx 1
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 6.c.1"><a tabindex="-1" href="#ex-LinearApproximation-6-4-2" title="Copy heading and permalink for Solution 6.c.1" aria-label="Copy heading and permalink for Solution 6.c.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 6.c"><a tabindex="-1" href="#ex-LinearApproximation-6-4" title="Copy heading and permalink for Task 6.c" aria-label="Copy heading and permalink for Task 6.c">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-LinearApproximation-6-5"><h4 class="heading"><span class="codenumber">(d)</span></h4>
 <div class="para" id="ex-LinearApproximation-6-5-1-1">
-<span class="process-math">\(e^{0.01}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<span class="process-math">\(\ln(2)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-6-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-6-5-2-1">
+<div class="displaymath process-math" id="ex-LinearApproximation-6-5-2-1-1">
+\begin{align*}
+f(2) \amp \approx L(2)\\
+\ln(2) \amp \approx 2-1\\
+\amp \approx 1
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 6.d.1"><a tabindex="-1" href="#ex-LinearApproximation-6-5-2" title="Copy heading and permalink for Solution 6.d.1" aria-label="Copy heading and permalink for Solution 6.d.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 6.d"><a tabindex="-1" href="#ex-LinearApproximation-6-5" title="Copy heading and permalink for Task 6.d" aria-label="Copy heading and permalink for Task 6.d">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-LinearApproximation-6-6"><h4 class="heading"><span class="codenumber">(e)</span></h4>
+<div class="para" id="ex-LinearApproximation-6-6-1-1">
+<span class="process-math">\(\sqrt[3]{9}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-6-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-6-6-2-1">
+<div class="displaymath process-math" id="ex-LinearApproximation-6-6-2-1-1">
+\begin{align*}
+f(9) \amp \approx L(9)\\
+\sqrt[3]{9} \amp \approx \frac{1}{12}(9-8)+2\\
+\amp \approx \frac{49}{24}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 6.e.1"><a tabindex="-1" href="#ex-LinearApproximation-6-6-2" title="Copy heading and permalink for Solution 6.e.1" aria-label="Copy heading and permalink for Solution 6.e.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.e"><a tabindex="-1" href="#ex-LinearApproximation-6-6" title="Copy heading and permalink for Task 6.e" aria-label="Copy heading and permalink for Task 6.e">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-LinearApproximation-6-7"><h4 class="heading"><span class="codenumber">(f)</span></h4>
+<div class="para" id="ex-LinearApproximation-6-7-1-1">
+<span class="process-math">\(\dfrac{1}{4.0001}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-6-7-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-6-7-2-1">
+<div class="displaymath process-math" id="ex-LinearApproximation-6-7-2-1-1">
+\begin{align*}
+f(4.0001) \amp \approx L(4.0001)\\
+\frac{1}{4.0001} \amp \approx -\frac{1}{16}(4.0001-4)+\frac{1}{4}\\
+\amp \approx \frac{39999}{160000}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-6-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 6.f.1"><a tabindex="-1" href="#ex-LinearApproximation-6-7-2" title="Copy heading and permalink for Solution 6.f.1" aria-label="Copy heading and permalink for Solution 6.f.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.f"><a tabindex="-1" href="#ex-LinearApproximation-6-7" title="Copy heading and permalink for Task 6.f" aria-label="Copy heading and permalink for Task 6.f">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Exercise 6"><a tabindex="-1" href="#ex-LinearApproximation-6" title="Copy heading and permalink for Exercise 6" aria-label="Copy heading and permalink for Exercise 6">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ex-LinearApproximation-7"><h3 class="heading"><span class="codenumber">7<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
-<div class="para" id="ex-LinearApproximation-7-1-1">Explain how Newton’s method uses Linear Approximation to approximate the <span class="process-math">\(x\)</span>-intercept of a function.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="introduction" id="ex-LinearApproximation-7-1">
+<div class="para logical" id="ex-LinearApproximation-7-1-1">
+<div class="para">Approximate each of the following values using a Linear Approximation. For each one:</div>
+<ul class="disc" id="ex-LinearApproximation-7-1-1-1">
+<li id="ex-LinearApproximation-7-1-1-1-1">
+<div class="para" id="ex-LinearApproximation-7-1-1-1-1-1">Report the function <span class="process-math">\(f(x)\)</span> and center.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-7-1-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Exercise 7"><a tabindex="-1" href="#ex-LinearApproximation-7" title="Copy heading and permalink for Exercise 7" aria-label="Copy heading and permalink for Exercise 7">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-LinearApproximation-7-1-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ex-LinearApproximation-7-1-1-1-2">
+<div class="para" id="ex-LinearApproximation-7-1-1-1-2-1">Write out the Linear Approximation function <span class="process-math">\(L(x)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-7-1-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-LinearApproximation-7-1-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ex-LinearApproximation-7-1-1-1-3">
+<div class="para" id="ex-LinearApproximation-7-1-1-1-3-1">Approximate the value.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-7-1-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-LinearApproximation-7-1-1-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ex-LinearApproximation-7-1-1-1-4">
+<div class="para" id="ex-LinearApproximation-7-1-1-1-4-1">Justify whether your approximation is an over-approximation or under-approximation without referring to the actual value.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-7-1-1-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ex-LinearApproximation-7-1-1-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="ex-LinearApproximation-7-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="ex-LinearApproximation-7-2-1-1">
+<span class="process-math">\((5.985)^2\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-7-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-7-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-7-2-2-1">
+<div class="para">We’ll use <span class="process-math">\(f(x)=x^2\)</span> centered at <span class="process-math">\(x=6\text{.}\)</span>
+</div>
+<div class="displaymath process-math" id="ex-LinearApproximation-7-2-2-1-3">
+\begin{align*}
+f'(x) \amp = 2x\\
+L(x) \amp = 12(x-6)+36\\
+f(5.985) \amp \approx L(5.985)\\
+(5.985)^2 \amp \approx 12(-0.015)+36\\
+\amp \approx 35.82
+\end{align*}
+</div>
+<div class="para">Since <span class="process-math">\(f(x)=x^2\)</span> is concave up at <span class="process-math">\(x=6\text{,}\)</span> then we know that the approximation from the tangent line is an underapproximation.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-7-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 7.a.1"><a tabindex="-1" href="#ex-LinearApproximation-7-2-2" title="Copy heading and permalink for Solution 7.a.1" aria-label="Copy heading and permalink for Solution 7.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 7.a"><a tabindex="-1" href="#ex-LinearApproximation-7-2" title="Copy heading and permalink for Task 7.a" aria-label="Copy heading and permalink for Task 7.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-LinearApproximation-7-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="ex-LinearApproximation-7-3-1-1">
+<span class="process-math">\((2.013)^3\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-7-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-7-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-7-3-2-1">
+<div class="para">We’ll use the function <span class="process-math">\(f(x)=x^3\)</span> centered at <span class="process-math">\(x=2\text{.}\)</span>
+</div>
+<div class="displaymath process-math" id="ex-LinearApproximation-7-3-2-1-3">
+\begin{align*}
+f'(x) \amp = 3x^2\\
+L(x) \amp = 12(x-2)+8\\
+f(2.013) \amp \approx L(2.013)\\
+(2.013)^3 \amp \approx 12(2.013-2)+8\\
+\amp \approx 36.156
+\end{align*}
+</div>
+<div class="para">Since <span class="process-math">\(f(x)=x^3\)</span> is concave up at <span class="process-math">\(x=2\text{,}\)</span> we know that the approximation from the tangent line is an underapproximation.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-7-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 7.b.1"><a tabindex="-1" href="#ex-LinearApproximation-7-3-2" title="Copy heading and permalink for Solution 7.b.1" aria-label="Copy heading and permalink for Solution 7.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 7.b"><a tabindex="-1" href="#ex-LinearApproximation-7-3" title="Copy heading and permalink for Task 7.b" aria-label="Copy heading and permalink for Task 7.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-LinearApproximation-7-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="ex-LinearApproximation-7-4-1-1">
+<span class="process-math">\(\dfrac{1}{1.003}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-7-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-7-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-7-4-2-1">
+<div class="para">We’ll use the function <span class="process-math">\(f(x)=\dfrac{1}{x}\)</span> centered at <span class="process-math">\(x=1\text{.}\)</span>
+</div>
+<div class="displaymath process-math" id="ex-LinearApproximation-7-4-2-1-3">
+\begin{align*}
+f'(x) \amp = -\frac{1}{x^2}\\
+L(x) \amp = -(x-1)+1\\
+\amp = 2-x\\
+f(1.003) \amp \approx L(1.003)\\
+\frac{1}{1.003} \amp \approx 2-1.003\\
+\amp \approx 0.997
+\end{align*}
+</div>
+<div class="para">Since <span class="process-math">\(f(x)=\dfrac{1}{x}\)</span> is concave up at <span class="process-math">\(x=1\text{,}\)</span> we know that the approximation from the tangent line is an underapproximation.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-7-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 7.c.1"><a tabindex="-1" href="#ex-LinearApproximation-7-4-2" title="Copy heading and permalink for Solution 7.c.1" aria-label="Copy heading and permalink for Solution 7.c.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 7.c"><a tabindex="-1" href="#ex-LinearApproximation-7-4" title="Copy heading and permalink for Task 7.c" aria-label="Copy heading and permalink for Task 7.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-LinearApproximation-7-5"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="para" id="ex-LinearApproximation-7-5-1-1">
+<span class="process-math">\(e^{0.01}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-7-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-7-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-7-5-2-1">
+<div class="para">We’ll use <span class="process-math">\(f(x) = e^x\)</span> centered at <span class="process-math">\(x=0\text{.}\)</span>
+</div>
+<div class="displaymath process-math" id="ex-LinearApproximation-7-5-2-1-3">
+\begin{align*}
+f'(x) \amp = e^x\\
+L(x) \amp = 1(x-0)+1\\
+\amp = x+1\\
+f(0.01) \amp \approx L(0.01)\\
+e^{0.01} \amp 0.01+1\\
+\amp \approx 1.01
+\end{align*}
+</div>
+<div class="para">Since <span class="process-math">\(f(x)=e^x\)</span> is concave up at <span class="process-math">\(x=0\text{,}\)</span> we know that the approximation from the tangent line is an underapproximation.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-7-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 7.d.1"><a tabindex="-1" href="#ex-LinearApproximation-7-5-2" title="Copy heading and permalink for Solution 7.d.1" aria-label="Copy heading and permalink for Solution 7.d.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 7.d"><a tabindex="-1" href="#ex-LinearApproximation-7-5" title="Copy heading and permalink for Task 7.d" aria-label="Copy heading and permalink for Task 7.d">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 7"><a tabindex="-1" href="#ex-LinearApproximation-7" title="Copy heading and permalink for Exercise 7" aria-label="Copy heading and permalink for Exercise 7">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ex-LinearApproximation-8"><h3 class="heading"><span class="codenumber">8<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
-<div class="introduction" id="ex-LinearApproximation-8-1">
-<div class="para" id="ex-LinearApproximation-8-1-1">Explain how we cam use Newton’s method to approximate:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-8-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-LinearApproximation-8-1-1">Explain how Newton’s method uses Linear Approximation to approximate the <span class="process-math">\(x\)</span>-intercept of a function.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-8-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-</div>
-<article class="task exercise-like" id="ex-LinearApproximation-8-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
-<div class="para" id="ex-LinearApproximation-8-2-1-1">the intersection point of two functions.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-8-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 8.a"><a tabindex="-1" href="#ex-LinearApproximation-8-2" title="Copy heading and permalink for Task 8.a" aria-label="Copy heading and permalink for Task 8.a">🔗</a></div>
-</article>
-<article class="task exercise-like" id="ex-LinearApproximation-8-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
-<div class="para" id="ex-LinearApproximation-8-3-1-1">local maximums or minimums of a function.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-8-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 8.b"><a tabindex="-1" href="#ex-LinearApproximation-8-3" title="Copy heading and permalink for Task 8.b" aria-label="Copy heading and permalink for Task 8.b">🔗</a></div>
-</article>
-<article class="task exercise-like" id="ex-LinearApproximation-8-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
-<div class="para" id="ex-LinearApproximation-8-4-1-1">inflection points of a function.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-8-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 8.c"><a tabindex="-1" href="#ex-LinearApproximation-8-4" title="Copy heading and permalink for Task 8.c" aria-label="Copy heading and permalink for Task 8.c">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 8"><a tabindex="-1" href="#ex-LinearApproximation-8" title="Copy heading and permalink for Exercise 8" aria-label="Copy heading and permalink for Exercise 8">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 8"><a tabindex="-1" href="#ex-LinearApproximation-8" title="Copy heading and permalink for Exercise 8" aria-label="Copy heading and permalink for Exercise 8">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ex-LinearApproximation-9"><h3 class="heading"><span class="codenumber">9<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
 <div class="introduction" id="ex-LinearApproximation-9-1">
-<div class="para" id="ex-LinearApproximation-9-1-1">Use Newton’s method to find a zero for each function using the initial value given. Stop approximating when you get successive approximations that are within <span class="process-math">\(0.001\)</span> of each other.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-9-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-LinearApproximation-9-1-1">Explain how we can use Newton’s method to approximate:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-9-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 <article class="task exercise-like" id="ex-LinearApproximation-9-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
-<div class="para" id="ex-LinearApproximation-9-2-1-1">
-<span class="process-math">\(f(x) = x^3-5\)</span> with <span class="process-math">\(x_0 = 2\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-9-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-LinearApproximation-9-2-1-1">the intersection point of two functions.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-9-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 9.a"><a tabindex="-1" href="#ex-LinearApproximation-9-2" title="Copy heading and permalink for Task 9.a" aria-label="Copy heading and permalink for Task 9.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-LinearApproximation-9-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
-<div class="para" id="ex-LinearApproximation-9-3-1-1">
-<span class="process-math">\(f(x) = x\cos(x)\)</span> with <span class="process-math">\(x_0 = 2\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-9-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-LinearApproximation-9-3-1-1">local maximums or minimums of a function.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-9-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 9.b"><a tabindex="-1" href="#ex-LinearApproximation-9-3" title="Copy heading and permalink for Task 9.b" aria-label="Copy heading and permalink for Task 9.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-LinearApproximation-9-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="ex-LinearApproximation-9-4-1-1">inflection points of a function.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-9-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 9.c"><a tabindex="-1" href="#ex-LinearApproximation-9-4" title="Copy heading and permalink for Task 9.c" aria-label="Copy heading and permalink for Task 9.c">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Exercise 9"><a tabindex="-1" href="#ex-LinearApproximation-9" title="Copy heading and permalink for Exercise 9" aria-label="Copy heading and permalink for Exercise 9">🔗</a></div>
 </article>
-<article class="exercise exercise-like" id="ex-LinearApproximation-10"><h3 class="heading"><span class="codenumber">10<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
-<div class="introduction" id="ex-LinearApproximation-10-1">
-<div class="para" id="ex-LinearApproximation-10-1-1">Use Newton’s method to find an intersection point between the two curves. Stop approximating when you get successive approximations that are within <span class="process-math">\(0.001\)</span> of each other. Feel free to use a graphing utility like desmos.com to graph the curves and pick a reasonable stating value.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-10-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="exercisegroup" id="ex-LinearApproximation-10">
+<h3 class="heading"><span class="title">Newton’s Method Calculations.</span></h3>
+<div class="introduction" id="ex-LinearApproximation-10-2">
+<div class="para" id="ex-LinearApproximation-10-2-1">For the following practice problems, feel free to use the calculator below to assist with the Newton’s Method.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-10-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="interactive-iframe-container"><iframe id="ex-LinearApproximation-10-2-2" style="width:570px; height:570px; display: block; " src="ex-LinearApproximation-10-2-2-if.html" data-doenet-coordinate="true"></iframe></div>
+<div class="interactive-iframe-container__opener"><a href="ex-LinearApproximation-10-2-2.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
+</div>
+<div class="exercisegroup-exercises">
+<article class="exercise exercise-like" id="ex-LinearApproximation-10-3"><h4 class="heading"><span class="codenumber">10<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4>
+<div class="introduction" id="ex-LinearApproximation-10-3-1">
+<div class="para" id="ex-LinearApproximation-10-3-1-1">Use Newton’s method to find a zero for each function using the initial value given. Stop approximating when you get successive approximations that are within <span class="process-math">\(0.001\)</span> of each other.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-10-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
-<article class="task exercise-like" id="ex-LinearApproximation-10-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
-<div class="para" id="ex-LinearApproximation-10-2-1-1">
-<span class="process-math">\(y=x^2\)</span> and <span class="process-math">\(y=\sin(x)\)</span> (Note: these curves intersect at <span class="process-math">\(x=0\text{.}\)</span> Find the second intersection point.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-10-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<article class="task exercise-like" id="ex-LinearApproximation-10-3-2"><h5 class="heading"><span class="codenumber">(a)</span></h5>
+<div class="para" id="ex-LinearApproximation-10-3-2-1-1">
+<span class="process-math">\(f(x) = x^3-5\)</span> with <span class="process-math">\(x_0 = 2\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-10-3-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 10.a"><a tabindex="-1" href="#ex-LinearApproximation-10-2" title="Copy heading and permalink for Task 10.a" aria-label="Copy heading and permalink for Task 10.a">🔗</a></div>
+<div class="solutions">
+<details id="ex-LinearApproximation-10-3-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-10-3-2-2-1">
+<div class="displaymath process-math" id="ex-LinearApproximation-10-3-2-2-1-1">
+\begin{align*}
+x_1 \amp = 1.75\\
+x_2 \amp = 1.711\\
+x_3 \amp = 1.710
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-10-3-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 10.a.1"><a tabindex="-1" href="#ex-LinearApproximation-10-3-2-2" title="Copy heading and permalink for Solution 10.a.1" aria-label="Copy heading and permalink for Solution 10.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 10.a"><a tabindex="-1" href="#ex-LinearApproximation-10-3-2" title="Copy heading and permalink for Task 10.a" aria-label="Copy heading and permalink for Task 10.a">🔗</a></div>
 </article>
-<article class="task exercise-like" id="ex-LinearApproximation-10-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
-<div class="para" id="ex-LinearApproximation-10-3-1-1">
-<span class="process-math">\(y = e^x\)</span> and <span class="process-math">\(y = \sqrt{x}+2\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-10-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<article class="task exercise-like" id="ex-LinearApproximation-10-3-3"><h5 class="heading"><span class="codenumber">(b)</span></h5>
+<div class="para" id="ex-LinearApproximation-10-3-3-1-1">
+<span class="process-math">\(f(x) = x\cos(x)\)</span> with <span class="process-math">\(x_0 = 2\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-10-3-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 10.b"><a tabindex="-1" href="#ex-LinearApproximation-10-3" title="Copy heading and permalink for Task 10.b" aria-label="Copy heading and permalink for Task 10.b">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 10"><a tabindex="-1" href="#ex-LinearApproximation-10" title="Copy heading and permalink for Exercise 10" aria-label="Copy heading and permalink for Exercise 10">🔗</a></div>
+<div class="solutions">
+<details id="ex-LinearApproximation-10-3-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-10-3-3-2-1">
+<div class="displaymath process-math" id="ex-LinearApproximation-10-3-3-2-1-1">
+\begin{align*}
+x_1 \amp = 1.628\\
+x_2 \amp = 1.573\\
+x_3 \amp = 1.571
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-10-3-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 10.b.1"><a tabindex="-1" href="#ex-LinearApproximation-10-3-3-2" title="Copy heading and permalink for Solution 10.b.1" aria-label="Copy heading and permalink for Solution 10.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 10.b"><a tabindex="-1" href="#ex-LinearApproximation-10-3-3" title="Copy heading and permalink for Task 10.b" aria-label="Copy heading and permalink for Task 10.b">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 10"><a tabindex="-1" href="#ex-LinearApproximation-10-3" title="Copy heading and permalink for Exercise 10" aria-label="Copy heading and permalink for Exercise 10">🔗</a></div>
 </article>
-<article class="exercise exercise-like" id="ex-LinearApproximation-11"><h3 class="heading"><span class="codenumber">11<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
-<div class="para" id="ex-LinearApproximation-11-1-1">Find/approximate the absolute maximum and absolute minimum of <span class="process-math">\(y=x\sin(x)\)</span> on <span class="process-math">\([0,6]\)</span> using Newton’s method (and any other techniques or concepts we’ve used).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-11-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<article class="exercise exercise-like" id="ex-LinearApproximation-10-4"><h4 class="heading"><span class="codenumber">11<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4>
+<div class="introduction" id="ex-LinearApproximation-10-4-1">
+<div class="para" id="ex-LinearApproximation-10-4-1-1">Use Newton’s method to find an intersection point between the two curves. Stop approximating when you get successive approximations that are within <span class="process-math">\(0.001\)</span> of each other. Feel free to use a graphing utility like desmos.com to graph the curves and pick a reasonable stating value.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-10-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Exercise 11"><a tabindex="-1" href="#ex-LinearApproximation-11" title="Copy heading and permalink for Exercise 11" aria-label="Copy heading and permalink for Exercise 11">🔗</a></div>
+</div>
+<article class="task exercise-like" id="ex-LinearApproximation-10-4-2"><h5 class="heading"><span class="codenumber">(a)</span></h5>
+<div class="para" id="ex-LinearApproximation-10-4-2-1-1">
+<span class="process-math">\(y=x^2\)</span> and <span class="process-math">\(y=\sin(x)\)</span> (Note: these curves intersect at <span class="process-math">\(x=0\text{.}\)</span> Find the second intersection point.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-10-4-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-10-4-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-LinearApproximation-10-4-2-2-1">You can choose different starting points, but the intersection point is at <span class="process-math">\(x\approx 0.877\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-10-4-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 11.a.1"><a tabindex="-1" href="#ex-LinearApproximation-10-4-2-2" title="Copy heading and permalink for Solution 11.a.1" aria-label="Copy heading and permalink for Solution 11.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 11.a"><a tabindex="-1" href="#ex-LinearApproximation-10-4-2" title="Copy heading and permalink for Task 11.a" aria-label="Copy heading and permalink for Task 11.a">🔗</a></div>
 </article>
-<article class="exercise exercise-like" id="ex-LinearApproximation-12"><h3 class="heading"><span class="codenumber">12<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
-<div class="para" id="ex-LinearApproximation-12-1-1">Find/approximate the inflection point of <span class="process-math">\(y=\dfrac{x^3}{10} + e^x\)</span>  using Newton’s method (and any other techniques or concepts we’ve used).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-12-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<article class="task exercise-like" id="ex-LinearApproximation-10-4-3"><h5 class="heading"><span class="codenumber">(b)</span></h5>
+<div class="para" id="ex-LinearApproximation-10-4-3-1-1">
+<span class="process-math">\(y = e^x\)</span> and <span class="process-math">\(y = \sqrt{x}+2\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-10-4-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Exercise 12"><a tabindex="-1" href="#ex-LinearApproximation-12" title="Copy heading and permalink for Exercise 12" aria-label="Copy heading and permalink for Exercise 12">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Practice Problems"><a tabindex="-1" href="#ex-LinearApproximation" title="Copy heading and permalink for Practice Problems" aria-label="Copy heading and permalink for Practice Problems">🔗</a></div>
+<div class="solutions">
+<details id="ex-LinearApproximation-10-4-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-LinearApproximation-10-4-3-2-1">You can choose different starting points, but the intersection point is at <span class="process-math">\(x\approx 1.117\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-10-4-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 11.b.1"><a tabindex="-1" href="#ex-LinearApproximation-10-4-3-2" title="Copy heading and permalink for Solution 11.b.1" aria-label="Copy heading and permalink for Solution 11.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 11.b"><a tabindex="-1" href="#ex-LinearApproximation-10-4-3" title="Copy heading and permalink for Task 11.b" aria-label="Copy heading and permalink for Task 11.b">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 11"><a tabindex="-1" href="#ex-LinearApproximation-10-4" title="Copy heading and permalink for Exercise 11" aria-label="Copy heading and permalink for Exercise 11">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ex-LinearApproximation-10-5"><h4 class="heading"><span class="codenumber">12<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4>
+<div class="para" id="ex-LinearApproximation-10-5-1-1">Find/approximate the absolute maximum and absolute minimum of <span class="process-math">\(y=x\sin(x)\)</span> on <span class="process-math">\([0,6]\)</span> using Newton’s method (and any other techniques or concepts we’ve used).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-10-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-10-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-LinearApproximation-10-5-2-1">
+<div class="para">To find the critical points, we’ll need to find solutions to <span class="process-math">\(y'=0\text{.}\)</span> We can use <span class="process-math">\(y'=\sin(x)+x\cos(x)\)</span> as <span class="process-math">\(f(x)\text{,}\)</span> and <span class="process-math">\(y''=2\cos(x)-x\sin(x)\)</span> as <span class="process-math">\(f'(x)\text{.}\)</span> Then, the critical point is at <span class="process-math">\(x\approx 4.913\text{.}\)</span>
+</div>
+<div class="displaymath process-math" id="ex-LinearApproximation-10-5-2-1-7">
+\begin{align*}
+f(0) \amp = 0\\
+f(4.913) \amp \approx -4.814\\
+f(6) \amp \approx -1.676
+\end{align*}
+</div>
+<div class="para">Thus, the maximum is <span class="process-math">\(0\)</span> and the minimum is <span class="process-math">\(-4.814\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-10-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 12.1"><a tabindex="-1" href="#ex-LinearApproximation-10-5-2" title="Copy heading and permalink for Solution 12.1" aria-label="Copy heading and permalink for Solution 12.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 12"><a tabindex="-1" href="#ex-LinearApproximation-10-5" title="Copy heading and permalink for Exercise 12" aria-label="Copy heading and permalink for Exercise 12">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ex-LinearApproximation-10-6"><h4 class="heading"><span class="codenumber">13<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4>
+<div class="para" id="ex-LinearApproximation-10-6-1-1">Find/approximate the inflection point of <span class="process-math">\(y=\dfrac{x^3}{10} + e^x\)</span>  using Newton’s method (and any other techniques or concepts we’ve used).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-10-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-LinearApproximation-10-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-LinearApproximation-10-6-2-1">To find the inflection point, we will need to solve <span class="process-math">\(y''=0\text{.}\)</span> We can use <span class="process-math">\(y''=\frac{3x}{5} + e^x\)</span> as <span class="process-math">\(f(x)\)</span> and so <span class="process-math">\(f'(x) = \frac{3}{5}+e^x\text{.}\)</span> Then, <span class="process-math">\(y''=0\)</span> when <span class="process-math">\(x\approx -0.771\text{.}\)</span> Since <span class="process-math">\(y''\lt 0\)</span> when <span class="process-math">\(x\lt -0.771\)</span> and <span class="process-math">\(y''\gt 0\)</span> when <span class="process-math">\(x\gt -0.771\text{,}\)</span> there is an inflection point here.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-LinearApproximation-10-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 13.1"><a tabindex="-1" href="#ex-LinearApproximation-10-6-2" title="Copy heading and permalink for Solution 13.1" aria-label="Copy heading and permalink for Solution 13.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 13"><a tabindex="-1" href="#ex-LinearApproximation-10-6" title="Copy heading and permalink for Exercise 13" aria-label="Copy heading and permalink for Exercise 13">🔗</a></div>
+</article>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise Group 10–13: Newton’s Method Calculations"><a tabindex="-1" href="#ex-LinearApproximation-10" title="Copy heading and permalink for Exercise Group 10–13: Newton’s Method Calculations" aria-label="Copy heading and permalink for Exercise Group 10–13: Newton’s Method Calculations">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Practice Problems"><a tabindex="-1" href="#ex-LinearApproximation" title="Copy heading and permalink for Practice Problems" aria-label="Copy heading and permalink for Practice Problems">🔗</a></div>
 </section><div class="autopermalink" aria-hidden="true" data-description="Section 4.6: Linear Approximations"><a tabindex="-1" href="#sec-LinearApproximation" title="Copy heading and permalink for Section 4.6: Linear Approximations" aria-label="Copy heading and permalink for Section 4.6: Linear Approximations">🔗</a></div>
 </section>
 </div>
