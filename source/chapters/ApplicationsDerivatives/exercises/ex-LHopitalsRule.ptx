@@ -130,6 +130,18 @@
                     Evaluate this limit using L'Hôpital's Rule.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>\lim_{x\to \infty} \left(\frac{2x^3-x^2+9x-1}{10-5x+3x^2-8x^4}\right) \amp \stackrel{?}{\to} \frac{\infty}{\infty}</mrow>
+                        <mrow> \amp = \lim_{x\to \infty} \left(\frac{6x^2-2x +9}{5+6x-32x^3}\right)</mrow>
+                        <mrow> \amp = \lim_{x\to \infty} \left(\frac{12x-2}{6-96x^2}\right)</mrow>
+                        <mrow> \amp = \lim_{x\to \infty} \left(\frac{12}{192x}\right)</mrow>
+                        <mrow> \amp = 0</mrow>
+                    </md>
+                    
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -137,6 +149,16 @@
                     Evaluate this limit without using L'Hôpital's Rule. Instead, use some algebraic manipulation of the function.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow> \lim_{x\to \infty} \left(\frac{2x^3-x^2+9x-1}{10-5x+3x^2-8x^4}\right) \amp =\lim_{x\to\infty} \left(\frac{2x^3}{-8x^4}\right)</mrow>
+                        <mrow> \amp = \lim_{x\to\infty} \left(- \frac{1}{4x}\right)</mrow>
+                        <mrow> \amp = 0</mrow>
+                    </md>
+                    
+                </p>
+            </solution>
         </task>
     </exercise>
     <exercise>
@@ -186,6 +208,17 @@
                     <m>\displaystyle\lim_{x\to \infty}\left(\dfrac{e^{2x}+4x-2}{x^2+1}\right)</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>\lim_{x\to \infty}\left(\dfrac{e^{2x}+4x-2}{x^2+1}\right) \amp \stackrel{?}{\to} \frac{\infty}{\infty}</mrow>
+                        <mrow> \amp = \lim_{x\to \infty} \left( \frac{2e^{2x} +4}{2x} \right)</mrow>
+                        <mrow> \amp = \lim_{x\to\infty} \left(\frac{4e^{2x}}{2}\right)</mrow>
+                        <mrow> \amp = \infty</mrow>
+                    </md>
+                    
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -193,6 +226,16 @@
                     <m>\displaystyle\lim_{x\to 3}\left( \dfrac{x^3-x^2-4x-6}{x^2-5x+6} \right)</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>\lim_{x\to 3}\left( \dfrac{x^3-x^2-4x-6}{x^2-5x+6} \right) \amp \stackrel{?}{\to} \frac{0}{0} </mrow>
+                        <mrow> \amp = \lim_{x\to 3} \left(\frac{3x^2-2x-4}{2x-5}\right)</mrow>
+                        <mrow> \amp = 17</mrow>
+                    </md>
+                    
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -200,13 +243,34 @@
                     <m>\displaystyle\lim_{x\to \infty}\left( \dfrac{\ln x}{x^2} \right)</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>\lim_{x\to \infty}\left( \dfrac{\ln x}{x^2} \right) \amp \stackrel{?}{\to} \frac{\infty}{\infty}</mrow>
+                        <mrow> \amp = \lim_{x\to\infty} \left(\frac{\left(\frac{1}{x}\right)}{2x}\right)</mrow>
+                        <mrow> \amp = \lim_{x\to\infty} \left(\frac{1}{2x^2}\right)</mrow>
+                        <mrow> \amp = 0</mrow>
+                    </md>
+                    
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
                 <p>
-                    <m>\displaystyle\lim_{x\to 0}\left( \dfrac{\sin(x) + x}{\cos(x)-2x} \right)</m>
+                    <m>\displaystyle\lim_{x\to 0}\left( \dfrac{\sin(x) + x}{\cos(x)-2x-1} \right)</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>\lim_{x\to 0}\left( \dfrac{\sin(x) + x}{\cos(x)-2x-1} \right) \amp \stackrel{?}{\to} \frac{0}{0}</mrow>
+                        <mrow> \amp = \lim_{x\to 0} \left(\frac{\cos(x)+1}{-\sin(x)-2}\right)</mrow>
+                        <mrow> \amp = -1</mrow>
+                    </md>
+                    
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -214,6 +278,19 @@
                     <m>\displaystyle\lim_{x\to 0}\left( \dfrac{e^x - \frac{x^3}{6} - \frac{x^2}{2}  - x - 1}{\cos x - \sin x - \frac{x^3}{6} + \frac{x^2}{2} + x - 1} \right)</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>\lim_{x\to 0}\left( \dfrac{e^x - \frac{x^3}{6} - \frac{x^2}{2}  - x - 1}{\cos x - \sin x - \frac{x^3}{6} + \frac{x^2}{2} + x - 1} \right) \amp \stackrel{?}{\to} \frac{0}{0}</mrow>
+                        <mrow> \amp = \lim_{x\to 0} \left(\frac{e^x - \frac{x^2}{2} - x - 1}{-\sin(x)-\cos(x) - \frac{x^2}{2}+x+1}\right)</mrow>
+                        <mrow> \amp = \lim_{x\to0} \left(\frac{e^x - x - 1}{-\cos(x)+\sin(x) - x + 1}\right)</mrow>
+                        <mrow> \amp = \lim_{x\to 0} \left(\frac{e^x-1}{\sin(x)+\cos(x)-1}\right)</mrow>
+                        <mrow> \amp = \lim_{x\to 0} \left(\frac{e^x}{\cos(x)-\sin(x)}\right)</mrow>
+                        <mrow> \amp = 1</mrow>
+                    </md>
+                    
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
@@ -221,6 +298,17 @@
                     <m>\displaystyle\lim_{x\to \infty} \left( \frac{x^2+1}{e^{4x+1}} \right)</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>\lim_{x\to \infty} \left( \frac{x^2+1}{e^{4x+1}} \right) \amp \stackrel{?}{\to} \frac{\infty}{\infty}</mrow>
+                        <mrow> \amp = \lim_{x\to\infty} \left(\frac{2x}{4e^{4x+1}}\right)</mrow>
+                        <mrow> \amp = \lim_{x\to\infty} \left(\frac{2}{16e^{4x+1}}\right)</mrow>
+                        <mrow> \amp = 0</mrow>
+                    </md>
+                    
+                </p>
+            </solution>
         </task>
     </exercise>
     <exercise>
@@ -235,6 +323,18 @@
                     <m>\displaystyle\lim_{x\to 0^+} \left(x \ln x\right)</m>
                 </p>
             </statement>
+            <solution>
+                <p>
+                    <md>
+                        <mrow>\lim_{x\to 0^+} \left(x \ln x\right) \amp \stackrel{?}{\to} 0\cdot\infty</mrow>
+                        <mrow> \amp = \lim_{x\to 0^+} \left(\frac{\ln(x)}{\left(\frac{1}{x}\right)}\right)</mrow>
+                        <mrow> \amp = \lim_{x\to 0^+} \left(\frac{\left(\frac{1}{x}\right)}{\left(-\frac{1}{x^2}\right)}\right)</mrow>
+                        <mrow> \amp = \lim_{x\to 0^+} \left(-x\right)</mrow>
+                        <mrow> \amp = 0</mrow>
+                    </md>
+                    
+                </p>
+            </solution>
         </task>
         <task>
             <statement>
