@@ -28,6 +28,16 @@
     <xsl:apply-imports/>
 </xsl:template>
 
+<xsl:template match="activity | exploration">
+    <xsl:variable name="true-serial">
+        <xsl:apply-templates select="." mode="serial-number"/>
+    </xsl:variable>
+    <xsl:text>\makeatletter\setcounter{\tcb@cnt@activity}{</xsl:text>
+    <xsl:value-of select="$true-serial - 1"/>
+    <xsl:text>}\makeatother&#xa;</xsl:text>
+    <xsl:apply-imports/>
+</xsl:template>
+
 <!-- We pull activities from each introduction -->
 <!-- We want to leave the introductions to activities, so we're skipping over them -->
 <xsl:template match="introduction[not((parent::activity) | (parent::exploration) | (parent::exercise) | (parent::exercisegroup))]">
